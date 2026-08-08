@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "manifests" / "source_file_manifest.csv"
 SKIP = {OUTPUT.resolve()}
+SKIP_TOP_LEVEL = {".git", "__pycache__"}
 
 
 def sha256(path: Path) -> str:
@@ -23,7 +24,13 @@ def category(path: Path) -> str:
 
 
 rows = []
-for path in sorted(p for p in ROOT.rglob("*") if p.is_file() and p.resolve() not in SKIP):
+for path in sorted(
+    p
+    for p in ROOT.rglob("*")
+    if p.is_file()
+    and p.resolve() not in SKIP
+    and p.relative_to(ROOT).parts[0] not in SKIP_TOP_LEVEL
+):
     relative = path.relative_to(ROOT).as_posix()
     rows.append(
         {

@@ -245,9 +245,10 @@ def build_inventory() -> list[dict]:
         counts = ", ".join(f"{DISPLAY.get(str(k), str(k))}={int(v):,}" for k, v in e["surface_counts"].items()) or "n/a"
         score_range = "n/a" if e["score_minimum"] is None else f"{e['score_minimum']:.8g} to {e['score_maximum']:.8g}"
         miss = "n/a" if e["missing_scores"] is None else f"{e['missing_scores']}/{e['nonfinite_scores']}"
+        rows_display = "n/a" if e["rows"] is None else f"{e['rows']:,}"
         lines.append(
             f"| {e['classification']} | `{e['absolute_path']}` | {e['type']} | {e['bytes']:,} | "
-            f"{'n/a' if e['rows'] is None else f'{e['rows']:,}'} | {', '.join(e['columns']) or 'n/a'} | {counts} | "
+            f"{rows_display} | {', '.join(e['columns']) or 'n/a'} | {counts} | "
             f"{score_range} | {miss} | {e['modified_utc']} | `{e['sha256']}` | {e['basis']} |"
         )
     (OUT / "Supplementary_Fig2_data_inventory.md").write_text("\n".join(lines), encoding="utf-8")
