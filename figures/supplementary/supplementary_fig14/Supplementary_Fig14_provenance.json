@@ -1,0 +1,83 @@
+{
+  "evaluation_design": {
+    "grammar_training_peptides": 120,
+    "evaluation_peptides": 64,
+    "sequence_overlap": 0,
+    "evaluation_design": "external sequence-disjoint held-out panel",
+    "selection_reproduced": true,
+    "truth_used_during_selection": false,
+    "candidate_mutations_per_peptide_surface": 228,
+    "historical_selection_direction": "argmax predicted delta_y"
+  },
+  "inputs": [
+    {
+      "role": "complete matched counterfactuals",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figures\\supplementary_fig12\\Supplementary_Fig12_complete_counterfactuals.csv.gz",
+      "sha256": "096cfe77b170174a2bf85b582090d8664a59a951ceec6c66ded11a65fc2d1906"
+    },
+    {
+      "role": "counterfactual training/evaluation registry",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure5_revision\\data\\counterfactual_effects_raw.parquet",
+      "sha256": "4eeaf7174901648cbcc82102e10a283934ca84d9daf2d9af45a82614cede23b2"
+    },
+    {
+      "role": "fitted grammar rules",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure5_revision\\data\\fig5b_grammar_models.pkl",
+      "sha256": "9f330af9eb06d3d9649151593145ae3aa21948ae24fc4d5c7c7cfcb50150002e"
+    },
+    {
+      "role": "historical selected edits",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure5_revision\\data\\fig5d_selected_edits.csv",
+      "sha256": "10f48da2be55588bb6470d508d4e671a3dbeac36b643a36e6548f5c19fc3fcb2"
+    },
+    {
+      "role": "frozen predictor",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\best_train32_model_calibrated.pt",
+      "sha256": "a52652f1f08c69a619d4b1fa74c93d1fdeefe5e9245b2e9bf89002c217ad3d93"
+    }
+  ],
+  "surface_training_statistics": {
+    "PE": {
+      "mean": -24.98294448852539,
+      "std": 10.174259185791016
+    },
+    "PP": {
+      "mean": -19.440759658813477,
+      "std": 10.243202209472656
+    },
+    "PET": {
+      "mean": -27.72627830505371,
+      "std": 14.111384391784668
+    }
+  },
+  "score_direction": {
+    "delta_y": "mutant minus wild type; negative is favourable",
+    "raw_improvement": "negative delta_y; positive is improvement",
+    "affinity": "negative surface-standardized raw prediction",
+    "delta_affinity": "mutant affinity minus wild-type affinity",
+    "delta_margin": "mutant target-to-off-target margin minus wild-type margin"
+  },
+  "off_target_surfaces": "other two surfaces among PE, PP and PET",
+  "six_surface_margin": "not available for the matched 64-peptide counterfactual panel",
+  "bootstrap": {
+    "replicates": 500,
+    "seed": 42,
+    "unit": "unique peptide sequence",
+    "pairing": "all surfaces, methods and controls share each sampled peptide draw"
+  },
+  "matched_random": {
+    "primary_seed": 42,
+    "sensitivity_draws": 100,
+    "matching": [
+      "peptide",
+      "target surface",
+      "position",
+      "source residue",
+      "region"
+    ],
+    "rule_selected_replacement_excluded": true,
+    "admissible_alternatives_per_decision": 18,
+    "primary_display_control": "strict control matched to conditional grammar",
+    "paired_advantage_controls": "strict method-specific controls"
+  }
+}

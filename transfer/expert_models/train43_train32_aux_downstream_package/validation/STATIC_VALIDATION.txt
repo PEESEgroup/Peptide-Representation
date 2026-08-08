@@ -1,0 +1,11 @@
+Train43 package static validation
+- Python source files compiled successfully in the build environment.
+- Shell scripts passed `bash -n` syntax checks.
+- Legacy-v1 synthetic exported checkpoint loaded 69 matching tensors into the downstream-safe v1 branch.
+- Hierarchical-v2 synthetic exported checkpoint loaded 188 matching tensors into the downstream-safe v2 branch.
+- Dummy forward passes for both branches returned [batch, 256] fused representations.
+- Surface Atlas v2 mapped PE/PP/PET/PVC/NYLON/PMMA to synthetic_polymer / organic_synthetic while retaining six distinct descriptor vectors.
+
+A full Train32 integration run cannot be executed in this artifact container because the user's
+project modules, dataset, sequence cache, and trained checkpoints live on the server. Run
+scripts/run_train43_debug.sh there before starting the full grid.

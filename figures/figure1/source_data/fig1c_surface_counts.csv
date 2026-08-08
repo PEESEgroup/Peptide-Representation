@@ -1,0 +1,7 @@
+surface,all_pair_count,test_pair_count,unique_sequence_count,cross_surface_sequence_count_global,surface_sequences_with_counterpart,counterpart_fraction
+PE,715508,107189,715508,52,0,0.0
+PP,433487,64920,433487,52,0,0.0
+PET,381065,57130,381065,52,0,0.0
+PVC,208608,31387,208608,52,46,0.00022050928056450376
+NYLON,142614,21622,142614,52,43,0.0003015131754245726
+PMMA,196071,29355,196071,52,32,0.000163206185514431

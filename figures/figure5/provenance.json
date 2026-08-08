@@ -1,0 +1,39 @@
+{
+  "figure": "Figure 5",
+  "functional_model_name": "descriptor-aware surface-conditioned motif pooling",
+  "actual_run_name": "k1_default",
+  "checkpoint": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\best_train32_model_calibrated.pt",
+  "config": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\train32_config.json",
+  "strict_prediction_parity_passed": false,
+  "strict_prediction_parity_threshold": 1e-05,
+  "maximum_absolute_historical_prediction_difference": 0.008093390319824145,
+  "new_counterfactual_predictions": 0,
+  "reused_counterfactual_rows": 71136,
+  "grammar_training_sequences": 120,
+  "external_validation_sequences": 64,
+  "sequence_overlap": 0,
+  "paired_surfaces": ["PE", "PP", "PET"],
+  "descriptor_surfaces": ["PE", "PP", "PET", "PVC", "NYLON", "PMMA"],
+  "canonical_amino_acids": "ACDEFGHIKLMNPQRSTVWY",
+  "motif_definition": "outcome-independent physicochemical class of a clipped local 3-mer",
+  "region_definition": "exact first residue, interior, exact last residue; no positional tail-width parameter was present",
+  "controlled_cse": {
+    "charge_bin_width": 1.0,
+    "hydrophobic_fraction_bin_width": 0.05,
+    "length_bin_width": 25,
+    "minimum_sequences_per_stratum": 5,
+    "hydrophobic_set": "AVILMFWY"
+  },
+  "bootstrap": {
+    "panels_a_b_d": "1000 sequence-cluster replicates",
+    "panel_c": "2000 surface-cluster replicates"
+  },
+  "descriptor_transfer_supported": false,
+  "full_grammar_improved_grouped_cv": false,
+  "full_grammar_improved_external_target_metrics": true,
+  "developability_included": false,
+  "alternative_evaluator_included": false,
+  "pet_md_included": false,
+  "software_backend": "Python; pandas, NumPy, SciPy, scikit-learn, matplotlib, pyarrow",
+  "build_date": "2026-07-24"
+}

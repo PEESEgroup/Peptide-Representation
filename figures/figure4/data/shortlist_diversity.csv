@@ -1,0 +1,5 @@
+generator,top_n,mean_pairwise_normalized_edit_distance,ci_low,ci_high,bootstrap_unit,bootstrap_replicates,distance_definition
+Affinity-only GFlowNet,100,0.8764022876344623,0.871819283113628,0.8809811700027494,sequence,1000,Levenshtein distance / max sequence length
+Response-profile GFlowNet,100,0.878328478067783,0.8723916510079405,0.8837431153179931,sequence,1000,Levenshtein distance / max sequence length
+Calibrated response-profile GFlowNet,100,0.877189700789077,0.8723307975400846,0.8818592197506705,sequence,1000,Levenshtein distance / max sequence length
+CARGO-Flow,100,0.803165453695311,0.7722521196037496,0.8278111155335731,sequence,1000,Levenshtein distance / max sequence length

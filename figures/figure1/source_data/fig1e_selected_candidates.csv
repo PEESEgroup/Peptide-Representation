@@ -1,0 +1,4 @@
+Sequence,method,display_method,target_surface,common_target_pred,common_selectivity_gap,diversity_to_archive,novelty_to_reference,length,reward,round,common_target_score_direction,candidate_id,selection_reason
+WYMTFGFQNYM,cargo_flow,CARGO-Flow,PET,-16.65478022203125,10.997792182309375,0.0909090909090909,0.7272727272727273,11.0,42.54760103040613,44,lower is better,C1,lowest common target score
+AVGVTVECMDT,cargo_flow,CARGO-Flow,PET,-15.06461267203125,8.482699286309376,0.8181818181818182,0.9090909090909092,11.0,42.07668189345703,49,lower is better,C2,highest archive diversity
+WVGDKMFQSHGQVPKWMK,calibrated_response_profile,Calibrated response,PET,-16.06293232203125,9.429952228309377,0.0,0.7222222222222222,18.0,18.661947120373352,final,lower is better,C3,calibrated-response comparator

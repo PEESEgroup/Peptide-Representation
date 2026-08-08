@@ -1,0 +1,7 @@
+surface,top_evidence_definition,enrichment,ci_low,ci_high,n_samples,n_sequences,bootstrap_unit,bootstrap_replicates
+PE,within-sample evidence decile 10,1.8637633596072714,1.4740505111500355,2.9095206794352757,20,20,sequence,2000
+PP,within-sample evidence decile 10,2.5337514871653766,1.5581887866547843,3.208389798322557,20,20,sequence,2000
+PET,within-sample evidence decile 10,2.9697929185325522,2.2963730539978564,4.154387158689065,20,20,sequence,2000
+PVC,within-sample evidence decile 10,1.6809578321236245,1.270462812312749,1.9843432923290119,20,20,sequence,2000
+NYLON,within-sample evidence decile 10,1.4786228165922153,1.2150986000308075,1.7833615433547336,20,20,sequence,2000
+PMMA,within-sample evidence decile 10,2.552624895310999,1.5805051243173889,3.562989283082149,20,20,sequence,2000

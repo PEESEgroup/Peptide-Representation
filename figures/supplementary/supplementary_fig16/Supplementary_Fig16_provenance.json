@@ -1,0 +1,111 @@
+{
+    "generated_utc":  "2026-07-31T19:06:16.750931+00:00",
+    "backend":  "Python/matplotlib",
+    "figure_contract":  {
+                            "core_question":  "Whether generated-set performance is accompanied by training-library memorization, diversity loss, 3-mer collapse, hydropathy shift, or amino-acid-composition shift.",
+                            "archetype":  "quantitative grid",
+                            "final_size_mm":  [
+                                                  180,
+                                                  225
+                                              ]
+                        },
+    "inputs":  {
+                   "figure4_cargo_advantage_20260726\\data\\equal_budget_candidates.csv":  "1e465fdd620cf421ce3f964c22ffcd26e3b6301e0905d4b02142e9aea42e8c3e",
+                   "figure4_revision\\data\\candidate_profiles_wide.csv":  "d2e30e97677f7f625cf7c62e3e8260c252e53686da47a4e91361f3df715a7cfc",
+                   "figure4_revision\\reports\\generator_mapping.csv":  "a095fc997690f862f05f75f86ad0f3069dd5b7c8f66528291ce56add5705300e",
+                   "sequence_surface_dataset_real5d_6surface.csv":  "dbb95ec4537e716e4e24df8a242f26095c84588e2e8473c1a5d5e4b573f343ac",
+                   "figure4_revision\\data\\training_identity_reference.csv":  "785b3fbc944fa8d5f4ee3f62b49dbd6fc2b9d3c95544fa92858ccda75e314852"
+               },
+    "generators":  [
+                       {
+                           "display_name":  "Affinity-only GFlowNet",
+                           "actual_run_name":  "seq2surface_runs_transf_6suf_real5d_train42_cargo_flow_PET\\train32_target_only",
+                           "num_generated":  5042,
+                           "num_valid":  5042,
+                           "seed":  42,
+                           "verified":  true
+                       },
+                       {
+                           "display_name":  "Response-profile GFlowNet",
+                           "actual_run_name":  "seq2surface_runs_transf_6suf_real5d_train42_cargo_flow_PET\\response_profile",
+                           "num_generated":  5032,
+                           "num_valid":  5032,
+                           "seed":  42,
+                           "verified":  true
+                       },
+                       {
+                           "display_name":  "Calibrated response-profile GFlowNet",
+                           "actual_run_name":  "seq2surface_runs_transf_6suf_real5d_train42_cargo_flow_PET\\calibrated_response_profile",
+                           "num_generated":  5033,
+                           "num_valid":  5033,
+                           "seed":  42,
+                           "verified":  true
+                       },
+                       {
+                           "display_name":  "CARGO-Flow",
+                           "actual_run_name":  "seq2surface_runs_transf_6suf_real5d_train42_cargo_flow_PET\\cargo_flow",
+                           "num_generated":  5095,
+                           "num_valid":  5095,
+                           "seed":  42,
+                           "verified":  true
+                       }
+                   ],
+    "matched_budget":  5032,
+    "generation_seeds":  [
+                             42
+                         ],
+    "training_unique_sequences":  1454098,
+    "full_atlas_unique_sequences":  2077284,
+    "split_rule":  "unique sequences shuffled with pandas sample(frac=1, random_state=42); 70% train, 15% validation, 15% test",
+    "ranking_metric":  "min(target_affinity_z, off_target_margin_z), descending",
+    "nearest_search":  "established Figure 4 aligned positional identity to the locked 4,998-sequence surface-stratified training reference; full training partition used for exact-match audit; secondary atlas identity uses a locked 5,000-sequence atlas reference plus exact full-atlas matching",
+    "distance_definition":  "one minus aligned positional identity, divided by maximum sequence length (frozen Figure 4 implementation)",
+    "pair_sampling":  {
+                          "pairs_per_method":  1000000,
+                          "seed":  1616,
+                          "without_replacement":  true
+                      },
+    "bootstrap":  {
+                      "replicates":  500,
+                      "unit":  "sequence",
+                      "scope":  "candidate-set sampling variability only"
+                  },
+    "gravy_scale":  "Kyte-Doolittle",
+    "top_3mer_dominance_definition":  "frequency of the single most common overlapping 3-mer",
+    "residue_classes":  {
+                            "hydrophobic":  [
+                                                "A",
+                                                "F",
+                                                "I",
+                                                "L",
+                                                "M",
+                                                "V",
+                                                "W",
+                                                "Y"
+                                            ],
+                            "aromatic":  [
+                                             "F",
+                                             "H",
+                                             "W",
+                                             "Y"
+                                         ],
+                            "positive":  [
+                                             "H",
+                                             "K",
+                                             "R"
+                                         ],
+                            "negative":  [
+                                             "D",
+                                             "E"
+                                         ],
+                            "polar":  [
+                                          "C",
+                                          "N",
+                                          "Q",
+                                          "S",
+                                          "T",
+                                          "Y"
+                                      ]
+                        },
+    "cluster_metrics":  "not computed; no verified fixed sequence-clustering threshold was found"
+}

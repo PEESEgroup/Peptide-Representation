@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "Peptide–material interface foundation model"
+type: software
+version: "1.0.0"
+date-released: "YYYY-MM-DD"
+authors:
+  - family-names: "REPLACE_WITH_FINAL_AUTHOR"
+    given-names: "REPLACE_WITH_FINAL_GIVEN_NAMES"
+repository-code: "https://github.com/REPLACE_OWNER/REPLACE_REPOSITORY"
+doi: "REPLACE_WITH_SOFTWARE_OR_PAPER_DOI"
+

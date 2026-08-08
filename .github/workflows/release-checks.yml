@@ -1,0 +1,19 @@
+name: release-checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check Python syntax
+        run: python tests/syntax_check.py
+      - name: Check release integrity
+        run: python tests/test_release_integrity.py
+

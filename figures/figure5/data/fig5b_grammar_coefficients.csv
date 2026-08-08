@@ -1,0 +1,1251 @@
+model_code,model,feature,coefficient,alpha
+G0,Universal edit,cat__edit_W>G,7.242560564296218,100.0
+G0,Universal edit,cat__edit_W>S,7.191319261797555,100.0
+G0,Universal edit,cat__edit_W>D,6.954845141181614,100.0
+G0,Universal edit,cat__edit_W>T,6.943014993943749,100.0
+G0,Universal edit,cat__edit_W>A,6.916488842099682,100.0
+G0,Universal edit,cat__edit_W>N,6.500495320546352,100.0
+G0,Universal edit,cat__edit_W>Q,6.2125855722002505,100.0
+G0,Universal edit,cat__edit_W>E,5.943198688335356,100.0
+G0,Universal edit,cat__edit_W>V,5.852603940988725,100.0
+G0,Universal edit,cat__edit_W>K,5.330272812677048,100.0
+G0,Universal edit,cat__edit_W>I,5.278242268116551,100.0
+G0,Universal edit,cat__edit_W>L,5.161243476178351,100.0
+G0,Universal edit,cat__edit_W>P,4.984823119840888,100.0
+G0,Universal edit,cat__edit_R>S,4.554938086766903,100.0
+G0,Universal edit,cat__edit_R>G,4.411385715299398,100.0
+G0,Universal edit,cat__edit_W>M,4.368753344168083,100.0
+G0,Universal edit,cat__edit_R>D,4.199219773488483,100.0
+G0,Universal edit,cat__edit_W>C,4.095382073390768,100.0
+G0,Universal edit,cat__edit_R>A,4.0658319580698095,100.0
+G0,Universal edit,cat__edit_G>W,-4.040256844250593,100.0
+G0,Universal edit,cat__edit_R>T,3.9620539618145623,100.0
+G0,Universal edit,cat__edit_W>H,3.961919861818084,100.0
+G0,Universal edit,cat__edit_W>Y,3.903054413173223,100.0
+G0,Universal edit,cat__edit_W>R,3.902286118869227,100.0
+G0,Universal edit,cat__edit_R>N,3.690203433169361,100.0
+G0,Universal edit,cat__edit_A>W,-3.640478617439118,100.0
+G0,Universal edit,cat__edit_D>W,-3.371313308537633,100.0
+G0,Universal edit,cat__edit_R>V,3.2927875434439016,100.0
+G0,Universal edit,cat__edit_T>W,-3.255329725582866,100.0
+G0,Universal edit,cat__edit_R>Q,3.1722705586417086,100.0
+G0,Universal edit,cat__edit_S>W,-3.1557997129329314,100.0
+G0,Universal edit,cat__edit_E>W,-3.090758732369138,100.0
+G0,Universal edit,cat__edit_G>F,-3.0542227745873083,100.0
+G0,Universal edit,cat__edit_W>F,3.052117480515554,100.0
+G0,Universal edit,cat__edit_M>S,3.012278824715167,100.0
+G0,Universal edit,cat__edit_R>E,3.010697141508489,100.0
+G0,Universal edit,cat__edit_G>R,-3.0052023522204045,100.0
+G0,Universal edit,cat__edit_Y>W,-2.847637879095194,100.0
+G0,Universal edit,cat__edit_M>G,2.823272954088747,100.0
+G0,Universal edit,cat__edit_F>S,2.822443110758935,100.0
+G0,Universal edit,cat__edit_M>D,2.817977858369137,100.0
+G0,Universal edit,cat__edit_F>G,2.70708971565796,100.0
+G0,Universal edit,cat__edit_L>W,-2.6856870598817997,100.0
+G0,Universal edit,cat__edit_G>H,-2.650422462161416,100.0
+G0,Universal edit,cat__edit_F>D,2.6454517800766597,100.0
+G0,Universal edit,cat__edit_D>F,-2.6341864346744828,100.0
+G0,Universal edit,cat__edit_F>T,2.5815154411264145,100.0
+G0,Universal edit,cat__edit_N>R,-2.560855217486432,100.0
+G0,Universal edit,cat__edit_R>P,2.4559558195085405,100.0
+G0,Universal edit,cat__edit_S>F,-2.452937572814755,100.0
+G0,Universal edit,cat__edit_R>I,2.447257415124463,100.0
+G0,Universal edit,cat__edit_K>W,-2.40885204755643,100.0
+G0,Universal edit,cat__edit_G>M,-2.4042117504529035,100.0
+G0,Universal edit,cat__edit_N>W,-2.4003031862404085,100.0
+G0,Universal edit,cat__edit_R>L,2.375805044738035,100.0
+G0,Universal edit,cat__edit_G>Y,-2.3680225907316577,100.0
+G0,Universal edit,cat__edit_E>R,-2.3433272767494695,100.0
+G0,Universal edit,cat__edit_F>A,2.3355934654974218,100.0
+G0,Universal edit,cat__edit_M>T,2.315432370029481,100.0
+G0,Universal edit,cat__edit_D>R,-2.2837296520173824,100.0
+G0,Universal edit,cat__edit_M>A,2.2655987037163454,100.0
+G0,Universal edit,cat__edit_I>W,-2.2418717298515984,100.0
+G0,Universal edit,cat__edit_R>Y,2.231143596718194,100.0
+G0,Universal edit,cat__edit_V>W,-2.1882110587020938,100.0
+G0,Universal edit,cat__edit_L>R,-2.160052401504438,100.0
+G0,Universal edit,cat__edit_A>H,-2.142727607165328,100.0
+G0,Universal edit,cat__edit_F>N,2.1367927548883863,100.0
+G0,Universal edit,cat__edit_A>R,-2.1121498205217795,100.0
+G0,Universal edit,cat__edit_A>Y,-2.0999277337992215,100.0
+G0,Universal edit,cat__edit_V>R,-2.072501550284941,100.0
+G0,Universal edit,cat__edit_G>C,-2.0539580159738544,100.0
+G0,Universal edit,cat__edit_S>R,-2.04446751110602,100.0
+G0,Universal edit,cat__edit_S>M,-2.028335962293557,100.0
+G0,Universal edit,cat__edit_T>R,-2.0253465122391985,100.0
+G0,Universal edit,cat__edit_S>H,-1.991514125880423,100.0
+G0,Universal edit,cat__edit_R>K,1.9900969518358194,100.0
+G0,Universal edit,cat__edit_G>L,-1.9704225841713965,100.0
+G0,Universal edit,cat__edit_A>M,-1.9636559298394216,100.0
+G0,Universal edit,cat__edit_A>F,-1.9577219383895081,100.0
+G0,Universal edit,cat__edit_G>P,-1.935719403079248,100.0
+G0,Universal edit,cat__edit_D>M,-1.9322915960824858,100.0
+G0,Universal edit,cat__edit_M>N,1.9282708237337964,100.0
+G0,Universal edit,cat__edit_Q>W,-1.9025452939579184,100.0
+G0,Universal edit,cat__edit_D>C,-1.8919507424881397,100.0
+G0,Universal edit,cat__edit_D>Y,-1.8773531144817193,100.0
+G0,Universal edit,cat__edit_A>C,-1.8710165550726068,100.0
+G0,Universal edit,cat__edit_R>H,1.8583661157273499,100.0
+G0,Universal edit,cat__edit_G>K,-1.78317983845368,100.0
+G0,Universal edit,cat__edit_M>V,1.740700416135434,100.0
+G0,Universal edit,cat__edit_G>I,-1.7214282063353512,100.0
+G0,Universal edit,cat__edit_S>C,-1.7115847538001199,100.0
+G0,Universal edit,cat__edit_H>W,-1.6853522214062544,100.0
+G0,Universal edit,cat__edit_Q>R,-1.6660154018266256,100.0
+G0,Universal edit,cat__edit_H>S,1.6611847175172787,100.0
+G0,Universal edit,cat__edit_G>E,-1.6373235735246783,100.0
+G0,Universal edit,cat__edit_R>M,1.6194799072664843,100.0
+G0,Universal edit,cat__edit_V>C,-1.6145952888878152,100.0
+G0,Universal edit,cat__edit_S>Y,-1.6096753879287036,100.0
+G0,Universal edit,cat__edit_T>F,-1.5965736357842462,100.0
+G0,Universal edit,cat__edit_T>H,-1.5781422385674888,100.0
+G0,Universal edit,cat__edit_D>H,-1.577787771142162,100.0
+G0,Universal edit,cat__edit_G>Q,-1.5645007574508363,100.0
+G0,Universal edit,cat__edit_S>K,-1.557529360902562,100.0
+G0,Universal edit,cat__edit_V>M,-1.5565977599613838,100.0
+G0,Universal edit,cat__edit_E>H,-1.5537155991645526,100.0
+G0,Universal edit,cat__edit_A>I,-1.5521084463079247,100.0
+G0,Universal edit,cat__edit_N>H,-1.5202780765587696,100.0
+G0,Universal edit,cat__edit_M>P,1.5132889467395467,100.0
+G0,Universal edit,cat__edit_S>L,-1.480562575738522,100.0
+G0,Universal edit,cat__edit_R>C,1.460406996867592,100.0
+G0,Universal edit,cat__edit_L>M,-1.4600431253625588,100.0
+G0,Universal edit,cat__edit_A>L,-1.4478997363148995,100.0
+G0,Universal edit,cat__edit_T>M,-1.442058732138722,100.0
+G0,Universal edit,cat__edit_V>F,-1.4356429942447206,100.0
+G0,Universal edit,cat__edit_F>Q,1.4268130960298295,100.0
+G0,Universal edit,cat__edit_A>P,-1.425497674396074,100.0
+G0,Universal edit,cat__edit_A>Q,-1.4116159196932212,100.0
+G0,Universal edit,cat__edit_N>Y,-1.4093380398500293,100.0
+G0,Universal edit,cat__edit_I>F,-1.4085519671512006,100.0
+G0,Universal edit,cat__edit_M>Q,1.3975333820460534,100.0
+G0,Universal edit,cat__edit_F>E,1.3929601194566887,100.0
+G0,Universal edit,cat__edit_S>I,-1.3860223866932555,100.0
+G0,Universal edit,cat__edit_V>H,-1.3814792755204746,100.0
+G0,Universal edit,cat__edit_I>S,1.363108943477018,100.0
+G0,Universal edit,cat__edit_R>F,1.3537617890467029,100.0
+G0,Universal edit,cat__edit_G>V,-1.34836484127729,100.0
+G0,Universal edit,cat__edit_M>E,1.3334679470611677,100.0
+G0,Universal edit,cat__edit_Y>S,1.3235112104392466,100.0
+G0,Universal edit,cat__edit_I>D,1.322788602081781,100.0
+G0,Universal edit,cat__edit_D>P,-1.3158288024871982,100.0
+G0,Universal edit,cat__edit_G>N,-1.3094189369184261,100.0
+G0,Universal edit,cat__edit_E>Y,-1.3070323222322913,100.0
+G0,Universal edit,cat__edit_V>I,-1.3061066633466034,100.0
+G0,Universal edit,cat__edit_E>M,-1.2920043749527792,100.0
+G0,Universal edit,cat__edit_G>T,-1.2855275748557569,100.0
+G0,Universal edit,cat__edit_Y>D,1.2814710490050778,100.0
+G0,Universal edit,cat__edit_K>R,-1.2724551023897153,100.0
+G0,Universal edit,cat__edit_T>C,-1.271304929610113,100.0
+G0,Universal edit,cat__edit_F>V,1.259411057264257,100.0
+G0,Universal edit,cat__edit_E>F,-1.257212273998871,100.0
+G0,Universal edit,cat__edit_I>G,1.2516335270859118,100.0
+G0,Universal edit,cat__edit_S>P,-1.2497038991169793,100.0
+G0,Universal edit,cat__edit_L>F,-1.2495497738552335,100.0
+G0,Universal edit,cat__edit_D>V,-1.248710193921101,100.0
+G0,Universal edit,cat__edit_T>Y,-1.2479071941090512,100.0
+G0,Universal edit,cat__edit_K>S,1.2474871776700645,100.0
+G0,Universal edit,cat__edit_N>F,-1.2315469757264506,100.0
+G0,Universal edit,cat__edit_H>D,1.2274306507520187,100.0
+G0,Universal edit,cat__edit_D>G,-1.2076897204309343,100.0
+G0,Universal edit,cat__edit_G>A,-1.2039096487399557,100.0
+G0,Universal edit,cat__edit_Q>Y,-1.2028509428499319,100.0
+G0,Universal edit,cat__edit_F>P,1.198808241759332,100.0
+G0,Universal edit,cat__edit_I>R,-1.1925903456408093,100.0
+G0,Universal edit,cat__edit_I>H,-1.1917066223385415,100.0
+G0,Universal edit,cat__edit_D>E,-1.1896314015557528,100.0
+G0,Universal edit,cat__edit_I>T,1.1752636853037615,100.0
+G0,Universal edit,cat__edit_H>G,1.1700804023618694,100.0
+G0,Universal edit,cat__edit_Q>M,-1.1549756233271469,100.0
+G0,Universal edit,cat__edit_L>Y,-1.1549559567156178,100.0
+G0,Universal edit,cat__edit_S>V,-1.1542329971607728,100.0
+G0,Universal edit,cat__edit_A>E,-1.148422320455855,100.0
+G0,Universal edit,cat__edit_F>I,1.1479997323973756,100.0
+G0,Universal edit,cat__edit_Y>M,-1.1388516833256428,100.0
+G0,Universal edit,cat__edit_S>E,-1.130218180278967,100.0
+G0,Universal edit,cat__edit_H>T,1.1221473591674949,100.0
+G0,Universal edit,cat__edit_S>Q,-1.1217715389851322,100.0
+G0,Universal edit,cat__edit_D>K,-1.1189126352328795,100.0
+G0,Universal edit,cat__edit_L>C,-1.1162029206990391,100.0
+G0,Universal edit,cat__edit_Y>G,1.1076531203940787,100.0
+G0,Universal edit,cat__edit_K>G,1.1049567141710888,100.0
+G0,Universal edit,cat__edit_N>I,-1.094346320059991,100.0
+G0,Universal edit,cat__edit_A>K,-1.0935406725797687,100.0
+G0,Universal edit,cat__edit_I>M,-1.0809365987213377,100.0
+G0,Universal edit,cat__edit_N>M,-1.0798377611334329,100.0
+G0,Universal edit,cat__edit_N>L,-1.076023988009798,100.0
+G0,Universal edit,cat__edit_N>C,-1.0714914984645214,100.0
+G0,Universal edit,cat__edit_V>Q,-1.0564947863756016,100.0
+G0,Universal edit,cat__edit_Q>F,-1.0552343665659791,100.0
+G0,Universal edit,cat__edit_D>I,-1.044839605898326,100.0
+G0,Universal edit,cat__edit_F>L,1.023441100114371,100.0
+G0,Universal edit,cat__edit_E>K,-1.0175398688351442,100.0
+G0,Universal edit,cat__edit_L>K,-1.0133575830979606,100.0
+G0,Universal edit,cat__edit_T>L,-1.0060419659889195,100.0
+G0,Universal edit,cat__edit_T>P,-1.0042919502377534,100.0
+G0,Universal edit,cat__edit_K>M,-0.9962717675748126,100.0
+G0,Universal edit,cat__edit_F>K,0.9928749848431613,100.0
+G0,Universal edit,cat__edit_H>A,0.9809976893255967,100.0
+G0,Universal edit,cat__edit_Y>T,0.9759073792099157,100.0
+G0,Universal edit,cat__edit_Y>F,-0.9583475709288027,100.0
+G0,Universal edit,cat__edit_G>S,-0.9569557419560012,100.0
+G0,Universal edit,cat__edit_T>K,-0.9504960856985392,100.0
+G0,Universal edit,cat__edit_G>D,-0.9390574380762302,100.0
+G0,Universal edit,cat__edit_N>K,-0.9311596542189589,100.0
+G0,Universal edit,cat__edit_A>T,-0.9311462291910717,100.0
+G0,Universal edit,cat__edit_L>H,-0.9232921039841917,100.0
+G0,Universal edit,cat__edit_T>I,-0.9116121444840737,100.0
+G0,Universal edit,cat__edit_S>N,-0.908793685354892,100.0
+G0,Universal edit,cat__edit_H>N,0.8960539807377477,100.0
+G0,Universal edit,cat__edit_M>I,0.8946123035552784,100.0
+G0,Universal edit,cat__edit_F>W,-0.8923676232339024,100.0
+G0,Universal edit,cat__edit_L>Q,-0.8795225162808787,100.0
+G0,Universal edit,cat__edit_K>F,-0.8792464025931045,100.0
+G0,Universal edit,cat__edit_V>L,-0.8673800778146301,100.0
+G0,Universal edit,cat__edit_E>C,-0.8629792461768505,100.0
+G0,Universal edit,cat__edit_E>L,-0.8594200256734457,100.0
+G0,Universal edit,cat__edit_M>Y,0.8522870489017931,100.0
+G0,Universal edit,cat__edit_K>D,0.8516870353053048,100.0
+G0,Universal edit,cat__edit_A>V,-0.8475732212143997,100.0
+G0,Universal edit,cat__edit_Q>C,-0.8376413714966943,100.0
+G0,Universal edit,cat__edit_A>N,-0.8375784736338336,100.0
+G0,Universal edit,cat__edit_D>Q,-0.8286005262564299,100.0
+G0,Universal edit,cat__edit_Y>R,-0.8248881590742859,100.0
+G0,Universal edit,cat__edit_Y>A,0.8115656683559681,100.0
+G0,Universal edit,cat__edit_N>Q,-0.8104312839966622,100.0
+G0,Universal edit,cat__edit_Y>N,0.8103685156630188,100.0
+G0,Universal edit,cat__edit_L>I,-0.8077248977584792,100.0
+G0,Universal edit,cat__edit_N>P,-0.8014543291754953,100.0
+G0,Universal edit,cat__edit_V>P,-0.8001573507695697,100.0
+G0,Universal edit,cat__edit_D>A,-0.7862263241661647,100.0
+G0,Universal edit,cat__edit_Q>H,-0.7832627798044277,100.0
+G0,Universal edit,cat__edit_F>C,0.7816586304073723,100.0
+G0,Universal edit,cat__edit_V>K,-0.7792491406943473,100.0
+G0,Universal edit,cat__edit_N>V,-0.7601668953710133,100.0
+G0,Universal edit,cat__edit_Q>S,0.7599625696582532,100.0
+G0,Universal edit,cat__edit_I>Q,0.7385366477527372,100.0
+G0,Universal edit,cat__edit_Y>H,-0.7332097518171886,100.0
+G0,Universal edit,cat__edit_Y>V,0.7233330042059413,100.0
+G0,Universal edit,cat__edit_Q>I,-0.7160415969197123,100.0
+G0,Universal edit,cat__edit_S>A,-0.7094145251596139,100.0
+G0,Universal edit,cat__edit_E>P,-0.7031802117852469,100.0
+G0,Universal edit,cat__edit_E>I,-0.6994607029756986,100.0
+G0,Universal edit,cat__edit_Y>C,-0.696031890591647,100.0
+G0,Universal edit,cat__edit_V>Y,-0.6861347582310816,100.0
+G0,Universal edit,cat__edit_D>T,-0.6796958914371602,100.0
+G0,Universal edit,cat__edit_L>P,-0.6685396443384403,100.0
+G0,Universal edit,cat__edit_K>A,0.6682206910044036,100.0
+G0,Universal edit,cat__edit_M>L,0.6624550475469362,100.0
+G0,Universal edit,cat__edit_I>Y,-0.6596700377836247,100.0
+G0,Universal edit,cat__edit_D>S,-0.6572606742176098,100.0
+G0,Universal edit,cat__edit_V>E,-0.6553712443534752,100.0
+G0,Universal edit,cat__edit_V>A,-0.646023393954311,100.0
+G0,Universal edit,cat__edit_S>T,-0.6432106920097233,100.0
+G0,Universal edit,cat__edit_S>D,-0.6396841158211619,100.0
+G0,Universal edit,cat__edit_T>Q,-0.6372679853437301,100.0
+G0,Universal edit,cat__edit_L>S,0.6314804552766896,100.0
+G0,Universal edit,cat__edit_E>D,0.6237541261259996,100.0
+G0,Universal edit,cat__edit_H>Q,0.6218858382389828,100.0
+G0,Universal edit,cat__edit_K>L,-0.6207920172332398,100.0
+G0,Universal edit,cat__edit_M>R,-0.6168326356445544,100.0
+G0,Universal edit,cat__edit_I>A,0.600235973088685,100.0
+G1,+ Surface,cat__edit_W>G,7.2291510188244725,100.0
+G1,+ Surface,cat__edit_W>S,7.177957143578765,100.0
+G1,+ Surface,cat__edit_W>D,6.941701895579054,100.0
+G1,+ Surface,cat__edit_W>T,6.929882697933775,100.0
+G1,+ Surface,cat__edit_W>A,6.903381097817551,100.0
+G1,+ Surface,cat__edit_W>N,6.487772606093954,100.0
+G1,+ Surface,cat__edit_W>Q,6.200129337478047,100.0
+G1,+ Surface,cat__edit_W>E,5.930991789193282,100.0
+G1,+ Surface,cat__edit_W>V,5.840480893345155,100.0
+G1,+ Surface,cat__edit_W>K,5.318633217431111,100.0
+G1,+ Surface,cat__edit_W>I,5.266650830619892,100.0
+G1,+ Surface,cat__edit_W>L,5.1497603288896086,100.0
+G1,+ Surface,cat__edit_W>P,4.973503261392581,100.0
+G1,+ Surface,cat__edit_R>S,4.540696839286601,100.0
+G1,+ Surface,cat__edit_R>G,4.396916819962787,100.0
+G1,+ Surface,cat__edit_W>M,4.3580036995056695,100.0
+G1,+ Surface,cat__edit_R>D,4.184414421698099,100.0
+G1,+ Surface,cat__edit_W>C,4.084885452125084,100.0
+G1,+ Surface,cat__edit_R>A,4.050815077553515,100.0
+G1,+ Surface,cat__edit_G>W,-4.023947248149937,100.0
+G1,+ Surface,cat__edit_W>H,3.951546768756411,100.0
+G1,+ Surface,cat__edit_R>T,3.946872508340416,100.0
+G1,+ Surface,cat__edit_W>Y,3.892735804021742,100.0
+G1,+ Surface,cat__edit_W>R,3.8919682208255164,100.0
+G1,+ Surface,cat__edit_R>N,3.674590874381873,100.0
+G1,+ Surface,cat__edit_A>W,-3.6527966686269253,100.0
+G1,+ Surface,cat__edit_D>W,-3.3637652396793256,100.0
+G1,+ Surface,cat__edit_R>V,3.2765447556017944,100.0
+G1,+ Surface,cat__edit_T>W,-3.2611156983027185,100.0
+G1,+ Surface,cat__edit_R>Q,3.155836652861538,100.0
+G1,+ Surface,cat__edit_S>W,-3.140781807083319,100.0
+G1,+ Surface,cat__edit_E>W,-3.097825361996408,100.0
+G1,+ Surface,cat__edit_W>F,3.0425864704138705,100.0
+G1,+ Surface,cat__edit_G>F,-3.0408870031245185,100.0
+G1,+ Surface,cat__edit_M>S,3.0081623952936534,100.0
+G1,+ Surface,cat__edit_R>E,2.994007009783244,100.0
+G1,+ Surface,cat__edit_G>R,-2.992014423661098,100.0
+G1,+ Surface,cat__edit_Y>W,-2.868911325142335,100.0
+G1,+ Surface,cat__edit_F>S,2.8532785429018035,100.0
+G1,+ Surface,cat__edit_M>G,2.819795867993136,100.0
+G1,+ Surface,cat__edit_M>D,2.8145186838023952,100.0
+G1,+ Surface,cat__edit_F>G,2.737424999937038,100.0
+G1,+ Surface,cat__edit_L>W,-2.7090726727330305,100.0
+G1,+ Surface,cat__edit_F>D,2.6755198153356057,100.0
+G1,+ Surface,cat__edit_G>H,-2.63830453027924,100.0
+G1,+ Surface,cat__edit_D>F,-2.6381497647697807,100.0
+G1,+ Surface,cat__edit_F>T,2.6113062619755327,100.0
+G1,+ Surface,cat__edit_N>R,-2.5840592955212918,100.0
+G1,+ Surface,cat__edit_S>F,-2.4404083187475436,100.0
+G1,+ Surface,cat__edit_R>P,2.4383859693121375,100.0
+G1,+ Surface,cat__edit_R>I,2.429673770846561,100.0
+G1,+ Surface,cat__edit_N>W,-2.423740130805844,100.0
+G1,+ Surface,cat__edit_K>W,-2.398938954593565,100.0
+G1,+ Surface,cat__edit_G>M,-2.392836376564526,100.0
+G1,+ Surface,cat__edit_F>A,2.3643180208008863,100.0
+G1,+ Surface,cat__edit_R>L,2.3581080900440106,100.0
+G1,+ Surface,cat__edit_G>Y,-2.3567563613628386,100.0
+G1,+ Surface,cat__edit_E>R,-2.349620177566045,100.0
+G1,+ Surface,cat__edit_M>T,2.31367313791885,100.0
+G1,+ Surface,cat__edit_D>R,-2.2931659176197248,100.0
+G1,+ Surface,cat__edit_M>A,2.264008042147237,100.0
+G1,+ Surface,cat__edit_I>W,-2.2189223664777367,100.0
+G1,+ Surface,cat__edit_R>Y,2.2132172353749042,100.0
+G1,+ Surface,cat__edit_L>R,-2.1839524768841962,100.0
+G1,+ Surface,cat__edit_F>N,2.1646553524606134,100.0
+G1,+ Surface,cat__edit_V>W,-2.164547396395881,100.0
+G1,+ Surface,cat__edit_A>H,-2.141337149631828,100.0
+G1,+ Surface,cat__edit_A>R,-2.110479492801575,100.0
+G1,+ Surface,cat__edit_A>Y,-2.0981455406345737,100.0
+G1,+ Surface,cat__edit_V>R,-2.049539951589485,100.0
+G1,+ Surface,cat__edit_G>C,-2.0436389881257835,100.0
+G1,+ Surface,cat__edit_T>R,-2.0360655955270186,100.0
+G1,+ Surface,cat__edit_S>R,-2.033384543144016,100.0
+G1,+ Surface,cat__edit_S>M,-2.017310111944545,100.0
+G1,+ Surface,cat__edit_S>H,-1.9806186520641462,100.0
+G1,+ Surface,cat__edit_R>K,1.971788334515728,100.0
+G1,+ Surface,cat__edit_A>M,-1.9606264778178366,100.0
+G1,+ Surface,cat__edit_G>L,-1.9603554946009902,100.0
+G1,+ Surface,cat__edit_A>F,-1.9546381741538206,100.0
+G1,+ Surface,cat__edit_D>M,-1.9472161213220651,100.0
+G1,+ Surface,cat__edit_Q>W,-1.9373699421422286,100.0
+G1,+ Surface,cat__edit_M>N,1.9278212289897168,100.0
+G1,+ Surface,cat__edit_G>P,-1.9257569763984106,100.0
+G1,+ Surface,cat__edit_D>C,-1.9075052537943236,100.0
+G1,+ Surface,cat__edit_D>Y,-1.893135590776994,100.0
+G1,+ Surface,cat__edit_A>C,-1.8671391999828775,100.0
+G1,+ Surface,cat__edit_R>H,1.839848597348062,100.0
+G1,+ Surface,cat__edit_G>K,-1.7736774627279648,100.0
+G1,+ Surface,cat__edit_M>V,1.7408853090283638,100.0
+G1,+ Surface,cat__edit_G>I,-1.7121120701430073,100.0
+G1,+ Surface,cat__edit_S>C,-1.701680436984642,100.0
+G1,+ Surface,cat__edit_Q>R,-1.6990185616144522,100.0
+G1,+ Surface,cat__edit_H>S,1.672664615334297,100.0
+G1,+ Surface,cat__edit_H>W,-1.6636449747484967,100.0
+G1,+ Surface,cat__edit_G>E,-1.6282610922889988,100.0
+G1,+ Surface,cat__edit_T>F,-1.609012404336996,100.0
+G1,+ Surface,cat__edit_R>M,1.6005835589681805,100.0
+G1,+ Surface,cat__edit_S>Y,-1.6001319056361603,100.0
+G1,+ Surface,cat__edit_D>H,-1.5982484328382511,100.0
+G1,+ Surface,cat__edit_V>C,-1.5944120212704445,100.0
+G1,+ Surface,cat__edit_T>H,-1.5906549301782171,100.0
+G1,+ Surface,cat__edit_E>H,-1.5591911068949589,100.0
+G1,+ Surface,cat__edit_G>Q,-1.5556579058317208,100.0
+G1,+ Surface,cat__edit_S>K,-1.5481705141106334,100.0
+G1,+ Surface,cat__edit_A>I,-1.5453122118047875,100.0
+G1,+ Surface,cat__edit_N>H,-1.5449914197628252,100.0
+G1,+ Surface,cat__edit_V>M,-1.5367663904302644,100.0
+G1,+ Surface,cat__edit_M>P,1.5142430961889521,100.0
+G1,+ Surface,cat__edit_L>M,-1.4846283316340076,100.0
+G1,+ Surface,cat__edit_S>L,-1.471476248287374,100.0
+G1,+ Surface,cat__edit_T>M,-1.4551172157378334,100.0
+G1,+ Surface,cat__edit_F>Q,1.4515973723319884,100.0
+G1,+ Surface,cat__edit_R>C,1.441258387971439,100.0
+G1,+ Surface,cat__edit_A>L,-1.4401497077565584,100.0
+G1,+ Surface,cat__edit_N>Y,-1.4342122917716489,100.0
+G1,+ Surface,cat__edit_F>E,1.417597616429975,100.0
+G1,+ Surface,cat__edit_A>P,-1.4175426058417102,100.0
+G1,+ Surface,cat__edit_V>F,-1.4165455137493344,100.0
+G1,+ Surface,cat__edit_A>Q,-1.403533795203587,100.0
+G1,+ Surface,cat__edit_I>S,1.4034568725653747,100.0
+G1,+ Surface,cat__edit_M>Q,1.3988790936595208,100.0
+G1,+ Surface,cat__edit_I>F,-1.3815807878603228,100.0
+G1,+ Surface,cat__edit_S>I,-1.3772708014291548,100.0
+G1,+ Surface,cat__edit_I>D,1.3629419348122185,100.0
+G1,+ Surface,cat__edit_V>H,-1.3627104315948901,100.0
+G1,+ Surface,cat__edit_D>P,-1.3403803667193177,100.0
+G1,+ Surface,cat__edit_G>V,-1.340173843719226,100.0
+G1,+ Surface,cat__edit_M>E,1.3350303705055573,100.0
+G1,+ Surface,cat__edit_R>F,1.3344440603185503,100.0
+G1,+ Surface,cat__edit_Y>S,1.328511288424521,100.0
+G1,+ Surface,cat__edit_E>Y,-1.3122524674715363,100.0
+G1,+ Surface,cat__edit_G>N,-1.3013453980704521,100.0
+G1,+ Surface,cat__edit_E>M,-1.2972089635069424,100.0
+G1,+ Surface,cat__edit_K>S,1.291972326230372,100.0
+G1,+ Surface,cat__edit_I>G,1.2914434470881222,100.0
+G1,+ Surface,cat__edit_V>I,-1.2877951402495231,100.0
+G1,+ Surface,cat__edit_Y>D,1.286206321497176,100.0
+G1,+ Surface,cat__edit_T>C,-1.2850482578303837,100.0
+G1,+ Surface,cat__edit_F>V,1.2834695138191097,100.0
+G1,+ Surface,cat__edit_G>T,-1.27752609104454,100.0
+G1,+ Surface,cat__edit_L>F,-1.274340999536036,100.0
+G1,+ Surface,cat__edit_D>V,-1.274309921105639,100.0
+G1,+ Surface,cat__edit_E>F,-1.2623808463395203,100.0
+G1,+ Surface,cat__edit_T>Y,-1.2617443639484713,100.0
+G1,+ Surface,cat__edit_N>F,-1.256679097872125,100.0
+G1,+ Surface,cat__edit_K>R,-1.2517969510641012,100.0
+G1,+ Surface,cat__edit_S>P,-1.2414349821141453,100.0
+G1,+ Surface,cat__edit_H>D,1.2402361440227436,100.0
+G1,+ Surface,cat__edit_D>G,-1.2339300470188503,100.0
+G1,+ Surface,cat__edit_Q>Y,-1.2322873285607576,100.0
+G1,+ Surface,cat__edit_F>P,1.2226039373552358,100.0
+G1,+ Surface,cat__edit_D>E,-1.2161537372799176,100.0
+G1,+ Surface,cat__edit_I>T,1.2147050247694153,100.0
+G1,+ Surface,cat__edit_G>A,-1.196154320114489,100.0
+G1,+ Surface,cat__edit_Q>M,-1.1840433269310167,100.0
+G1,+ Surface,cat__edit_H>G,1.1830611636804576,100.0
+G1,+ Surface,cat__edit_L>Y,-1.1798397656642352,100.0
+G1,+ Surface,cat__edit_F>I,1.1715751330691684,100.0
+G1,+ Surface,cat__edit_I>R,-1.1645768799123204,100.0
+G1,+ Surface,cat__edit_I>H,-1.1636888915336658,100.0
+G1,+ Surface,cat__edit_Y>M,-1.1493617080188319,100.0
+G1,+ Surface,cat__edit_K>G,1.1480941838633032,100.0
+G1,+ Surface,cat__edit_D>K,-1.1465393560520862,100.0
+G1,+ Surface,cat__edit_S>V,-1.146302117757005,100.0
+G1,+ Surface,cat__edit_L>C,-1.1411246590052035,100.0
+G1,+ Surface,cat__edit_A>E,-1.1379312563455575,100.0
+G1,+ Surface,cat__edit_H>T,1.1352746086207415,100.0
+G1,+ Surface,cat__edit_S>E,-1.122372331087279,100.0
+G1,+ Surface,cat__edit_N>I,-1.1196774396299247,100.0
+G1,+ Surface,cat__edit_S>Q,-1.1139555971503954,100.0
+G1,+ Surface,cat__edit_Y>G,1.1112935364265795,100.0
+G1,+ Surface,cat__edit_N>M,-1.1051899240857164,100.0
+G1,+ Surface,cat__edit_N>L,-1.1013816825029101,100.0
+G1,+ Surface,cat__edit_N>C,-1.0968557669331056,100.0
+G1,+ Surface,cat__edit_Q>F,-1.0835339746864232,100.0
+G1,+ Surface,cat__edit_A>K,-1.082547291633502,100.0
+G1,+ Surface,cat__edit_D>I,-1.0736230939208553,100.0
+G1,+ Surface,cat__edit_I>M,-1.0523842632376177,100.0
+G1,+ Surface,cat__edit_F>L,1.0464764409656557,100.0
+G1,+ Surface,cat__edit_V>Q,-1.0396977750764846,100.0
+G1,+ Surface,cat__edit_L>K,-1.03837998081002,100.0
+G1,+ Surface,cat__edit_E>K,-1.0224603362243496,100.0
+G1,+ Surface,cat__edit_T>L,-1.0208491880208577,100.0
+G1,+ Surface,cat__edit_T>P,-1.0191061910819021,100.0
+G1,+ Surface,cat__edit_F>K,1.0157777974992948,100.0
+G1,+ Surface,cat__edit_H>A,0.9945563061710383,100.0
+G1,+ Surface,cat__edit_Y>T,0.9787179460035438,100.0
+G1,+ Surface,cat__edit_K>M,-0.9730021994691495,100.0
+G1,+ Surface,cat__edit_Y>F,-0.9677206237628689,100.0
+G1,+ Surface,cat__edit_T>K,-0.9655260863554975,100.0
+G1,+ Surface,cat__edit_N>K,-0.956727461624079,100.0
+G1,+ Surface,cat__edit_G>S,-0.949945212759891,100.0
+G1,+ Surface,cat__edit_L>H,-0.9484026528738402,100.0
+G1,+ Surface,cat__edit_G>D,-0.9321008891823134,100.0
+G1,+ Surface,cat__edit_T>I,-0.9267980974981438,100.0
+G1,+ Surface,cat__edit_A>T,-0.9186664959551288,100.0
+G1,+ Surface,cat__edit_H>N,0.9098721939825151,100.0
+G1,+ Surface,cat__edit_L>Q,-0.9046759044551972,100.0
+G1,+ Surface,cat__edit_S>N,-0.9017318426311987,100.0
+G1,+ Surface,cat__edit_M>I,0.8976592281200828,100.0
+G1,+ Surface,cat__edit_K>D,0.8924297454088898,100.0
+G1,+ Surface,cat__edit_F>W,-0.8776388228149872,100.0
+G1,+ Surface,cat__edit_E>C,-0.8677397149389571,100.0
+G1,+ Surface,cat__edit_Q>C,-0.8642653219989677,100.0
+G1,+ Surface,cat__edit_E>L,-0.8641768099887359,100.0
+G1,+ Surface,cat__edit_D>Q,-0.8607609286248878,100.0
+G1,+ Surface,cat__edit_M>Y,0.855477145575433,100.0
+G1,+ Surface,cat__edit_K>F,-0.8548703158699824,100.0
+G1,+ Surface,cat__edit_V>L,-0.8517305137474314,100.0
+G1,+ Surface,cat__edit_N>Q,-0.8361741972319443,100.0
+G1,+ Surface,cat__edit_A>V,-0.8343285669062258,100.0
+G1,+ Surface,cat__edit_Y>R,-0.8334205684814575,100.0
+G1,+ Surface,cat__edit_L>I,-0.832948557525012,100.0
+G1,+ Surface,cat__edit_N>P,-0.8272102626902983,100.0
+G1,+ Surface,cat__edit_A>N,-0.8242423401122018,100.0
+G1,+ Surface,cat__edit_D>A,-0.8190484665455996,100.0
+G1,+ Surface,cat__edit_Y>A,0.813341068149576,100.0
+G1,+ Surface,cat__edit_Y>N,0.81213637474797,100.0
+G1,+ Surface,cat__edit_Q>H,-0.8094679672789415,100.0
+G1,+ Surface,cat__edit_F>C,0.8036456537330172,100.0
+G1,+ Surface,cat__edit_N>V,-0.785982712659268,100.0
+G1,+ Surface,cat__edit_V>P,-0.7849156583727275,100.0
+G1,+ Surface,cat__edit_I>Q,0.7758702299928537,100.0
+G1,+ Surface,cat__edit_V>K,-0.7641343081697896,100.0
+G1,+ Surface,cat__edit_Q>S,0.7456415759398773,100.0
+G1,+ Surface,cat__edit_Q>I,-0.7417291221084185,100.0
+G1,+ Surface,cat__edit_Y>H,-0.7411646908955327,100.0
+G1,+ Surface,cat__edit_Y>V,0.7245526379570921,100.0
+G1,+ Surface,cat__edit_D>T,-0.7141816745755017,100.0
+G1,+ Surface,cat__edit_E>P,-0.7077752592021571,100.0
+G1,+ Surface,cat__edit_K>A,0.7072286581684742,100.0
+G1,+ Surface,cat__edit_E>I,-0.7040519000179615,100.0
+G1,+ Surface,cat__edit_Y>C,-0.7037526511715925,100.0
+G1,+ Surface,cat__edit_S>A,-0.7030586321151983,100.0
+G1,+ Surface,cat__edit_L>P,-0.6938995310380095,100.0
+G1,+ Surface,cat__edit_D>S,-0.6920968186644076,100.0
+G1,+ Surface,cat__edit_V>Y,-0.6715848941387637,100.0
+G1,+ Surface,cat__edit_M>L,0.6662872820690269,100.0
+G1,+ Surface,cat__edit_T>Q,-0.653554254245069,100.0
+G1,+ Surface,cat__edit_V>E,-0.6410080368629181,100.0
+G1,+ Surface,cat__edit_S>T,-0.6370892094961444,100.0
+G1,+ Surface,cat__edit_I>A,0.6369020806334994,100.0
+G1,+ Surface,cat__edit_H>Q,0.6365419365229789,100.0
+G1,+ Surface,cat__edit_S>D,-0.6335751199953942,100.0
+G1,+ Surface,cat__edit_V>A,-0.631716904236509,100.0
+G1,+ Surface,cat__edit_I>Y,-0.6290845613185898,100.0
+G1,+ Surface,cat__edit_D>N,-0.6281494793438632,100.0
+G1,+ Surface,cat__edit_E>D,0.6205326994196203,100.0
+G1,+ Surface,cat__edit_I>N,0.6199393939047727,100.0
+G1,+ Surface,cat__edit_M>R,-0.6086730009234851,100.0
+G2,+ Region,cat__edit_W>G,7.2423644287934685,100.0
+G2,+ Region,cat__edit_W>S,7.1911673076519005,100.0
+G2,+ Region,cat__edit_W>D,6.954897080127208,100.0
+G2,+ Region,cat__edit_W>T,6.943077133097655,100.0
+G2,+ Region,cat__edit_W>A,6.9165738526742935,100.0
+G2,+ Region,cat__edit_W>N,6.500939009714747,100.0
+G2,+ Region,cat__edit_W>Q,6.213277503368397,100.0
+G2,+ Region,cat__edit_W>E,5.944122890689672,100.0
+G2,+ Region,cat__edit_W>V,5.85360625608976,100.0
+G2,+ Region,cat__edit_W>K,5.331725492951783,100.0
+G2,+ Region,cat__edit_W>I,5.279739810249918,100.0
+G2,+ Region,cat__edit_W>L,5.162841897195631,100.0
+G2,+ Region,cat__edit_W>P,4.986573654297554,100.0
+G2,+ Region,cat__edit_R>S,4.533097840745542,100.0
+G2,+ Region,cat__edit_R>G,4.38931238067219,100.0
+G2,+ Region,cat__edit_W>M,4.371035067283624,100.0
+G2,+ Region,cat__edit_R>D,4.176801941148845,100.0
+G2,+ Region,cat__edit_W>C,4.097899503116879,100.0
+G2,+ Region,cat__edit_R>A,4.043197541499515,100.0
+G2,+ Region,cat__edit_G>W,-4.027925007665378,100.0
+G2,+ Region,cat__edit_W>H,3.9645523655438852,100.0
+G2,+ Region,cat__edit_R>T,3.9392510390174706,100.0
+G2,+ Region,cat__edit_W>Y,3.9057376719594936,100.0
+G2,+ Region,cat__edit_W>R,3.904970040095434,100.0
+G2,+ Region,cat__edit_A>W,-3.671893678216195,100.0
+G2,+ Region,cat__edit_R>N,3.666959101706756,100.0
+G2,+ Region,cat__edit_D>W,-3.371582520164528,100.0
+G2,+ Region,cat__edit_R>V,3.2688979205470288,100.0
+G2,+ Region,cat__edit_T>W,-3.2563187636380415,100.0
+G2,+ Region,cat__edit_R>Q,3.148185250116789,100.0
+G2,+ Region,cat__edit_S>W,-3.1337312163847724,100.0
+G2,+ Region,cat__edit_E>W,-3.0999474417795208,100.0
+G2,+ Region,cat__edit_W>F,3.055534435493219,100.0
+G2,+ Region,cat__edit_G>F,-3.044877737536445,100.0
+G2,+ Region,cat__edit_M>S,2.999674881694052,100.0
+G2,+ Region,cat__edit_G>R,-2.996005803116562,100.0
+G2,+ Region,cat__edit_R>E,2.986349483276934,100.0
+G2,+ Region,cat__edit_Y>W,-2.8790692168125,100.0
+G2,+ Region,cat__edit_F>S,2.8457312944192465,100.0
+G2,+ Region,cat__edit_M>G,2.811307679573465,100.0
+G2,+ Region,cat__edit_M>D,2.8060304764772948,100.0
+G2,+ Region,cat__edit_F>G,2.7298806144054937,100.0
+G2,+ Region,cat__edit_L>W,-2.7051277496688564,100.0
+G2,+ Region,cat__edit_F>D,2.6679769595933682,100.0
+G2,+ Region,cat__edit_D>F,-2.6456008800730344,100.0
+G2,+ Region,cat__edit_G>H,-2.6423005781660374,100.0
+G2,+ Region,cat__edit_F>T,2.6037649930665765,100.0
+G2,+ Region,cat__edit_N>R,-2.5733548892524234,100.0
+G2,+ Region,cat__edit_S>F,-2.4332879987098783,100.0
+G2,+ Region,cat__edit_R>P,2.4307074176666355,100.0
+G2,+ Region,cat__edit_R>I,2.421994889524586,100.0
+G2,+ Region,cat__edit_N>W,-2.413021617214706,100.0
+G2,+ Region,cat__edit_G>M,-2.396835664256718,100.0
+G2,+ Region,cat__edit_K>W,-2.394073680609415,100.0
+G2,+ Region,cat__edit_G>Y,-2.3607561252562252,100.0
+G2,+ Region,cat__edit_F>A,2.356782855418999,100.0
+G2,+ Region,cat__edit_E>R,-2.351852088935089,100.0
+G2,+ Region,cat__edit_R>L,2.3504265006201264,100.0
+G2,+ Region,cat__edit_M>T,2.3051831363226007,100.0
+G2,+ Region,cat__edit_D>R,-2.300442944748831,100.0
+G2,+ Region,cat__edit_M>A,2.255517862626577,100.0
+G2,+ Region,cat__edit_R>Y,2.205530163166595,100.0
+G2,+ Region,cat__edit_I>W,-2.205396868882656,100.0
+G2,+ Region,cat__edit_L>R,-2.1800536205756966,100.0
+G2,+ Region,cat__edit_A>H,-2.1607748682066013,100.0
+G2,+ Region,cat__edit_F>N,2.1571251211051217,100.0
+G2,+ Region,cat__edit_V>W,-2.137797903978803,100.0
+G2,+ Region,cat__edit_A>R,-2.1299241672232117,100.0
+G2,+ Region,cat__edit_A>Y,-2.1175929953412784,100.0
+G2,+ Region,cat__edit_G>C,-2.047642884691124,100.0
+G2,+ Region,cat__edit_T>R,-2.0311552396400967,100.0
+G2,+ Region,cat__edit_S>R,-2.0262236997293925,100.0
+G2,+ Region,cat__edit_V>R,-2.022761332010877,100.0
+G2,+ Region,cat__edit_S>M,-2.0101476681560015,100.0
+G2,+ Region,cat__edit_A>M,-1.9801049316877928,100.0
+G2,+ Region,cat__edit_A>F,-1.9741179778904723,100.0
+G2,+ Region,cat__edit_S>H,-1.973452555265758,100.0
+G2,+ Region,cat__edit_G>L,-1.9643604903814738,100.0
+G2,+ Region,cat__edit_R>K,1.9640921264470472,100.0
+G2,+ Region,cat__edit_D>M,-1.954318572832972,100.0
+G2,+ Region,cat__edit_Q>W,-1.9414006706214713,100.0
+G2,+ Region,cat__edit_G>P,-1.9297624288265869,100.0
+G2,+ Region,cat__edit_M>N,1.9193298450851797,100.0
+G2,+ Region,cat__edit_D>C,-1.9145876661280952,100.0
+G2,+ Region,cat__edit_D>Y,-1.900210751790396,100.0
+G2,+ Region,cat__edit_A>C,-1.8866387274940317,100.0
+G2,+ Region,cat__edit_R>H,1.8321473965754758,100.0
+G2,+ Region,cat__edit_G>K,-1.7776849223738642,100.0
+G2,+ Region,cat__edit_M>V,1.7323932554288863,100.0
+G2,+ Region,cat__edit_G>I,-1.7161203423582272,100.0
+G2,+ Region,cat__edit_Q>R,-1.703078125254339,100.0
+G2,+ Region,cat__edit_S>C,-1.6944865690359783,100.0
+G2,+ Region,cat__edit_H>W,-1.6766521228886135,100.0
+G2,+ Region,cat__edit_H>S,1.6604749999631352,100.0
+G2,+ Region,cat__edit_G>E,-1.6322704712092908,100.0
+G2,+ Region,cat__edit_D>H,-1.6051747858209895,100.0
+G2,+ Region,cat__edit_T>F,-1.6040625097448424,100.0
+G2,+ Region,cat__edit_S>Y,-1.5929279274932975,100.0
+G2,+ Region,cat__edit_R>M,1.592873304217488,100.0
+G2,+ Region,cat__edit_T>H,-1.5857033359599406,100.0
+G2,+ Region,cat__edit_V>C,-1.5675181345039941,100.0
+G2,+ Region,cat__edit_A>I,-1.5648842846572322,100.0
+G2,+ Region,cat__edit_E>H,-1.5615390480379252,100.0
+G2,+ Region,cat__edit_G>Q,-1.5596682430033844,100.0
+G2,+ Region,cat__edit_S>K,-1.5409613626801597,100.0
+G2,+ Region,cat__edit_N>H,-1.5341955804740208,100.0
+G2,+ Region,cat__edit_V>M,-1.5098579041428535,100.0
+G2,+ Region,cat__edit_M>P,1.5057502306473751,100.0
+G2,+ Region,cat__edit_L>M,-1.480790824317202,100.0
+G2,+ Region,cat__edit_S>L,-1.464259461158862,100.0
+G2,+ Region,cat__edit_A>L,-1.4597454860471017,100.0
+G2,+ Region,cat__edit_T>M,-1.4501530727648597,100.0
+G2,+ Region,cat__edit_F>Q,1.4440847619315003,100.0
+G2,+ Region,cat__edit_A>P,-1.43714348016206,100.0
+G2,+ Region,cat__edit_R>C,1.433542104230387,100.0
+G2,+ Region,cat__edit_N>Y,-1.4234067044476542,100.0
+G2,+ Region,cat__edit_A>Q,-1.4231378273509256,100.0
+G2,+ Region,cat__edit_I>S,1.416128514616493,100.0
+G2,+ Region,cat__edit_F>E,1.4100858462250743,100.0
+G2,+ Region,cat__edit_M>Q,1.3903858148282513,100.0
+G2,+ Region,cat__edit_V>F,-1.3896065799295896,100.0
+G2,+ Region,cat__edit_I>D,1.3756231269137145,100.0
+G2,+ Region,cat__edit_S>I,-1.3700446351855562,100.0
+G2,+ Region,cat__edit_I>F,-1.3682526657198555,100.0
+G2,+ Region,cat__edit_D>P,-1.347176592505745,100.0
+G2,+ Region,cat__edit_G>V,-1.3441870249519867,100.0
+G2,+ Region,cat__edit_V>H,-1.3357578633262057,100.0
+G2,+ Region,cat__edit_R>F,1.3267237346389418,100.0
+G2,+ Region,cat__edit_M>E,1.3265368629372603,100.0
+G2,+ Region,cat__edit_Y>S,1.3172501805200691,100.0
+G2,+ Region,cat__edit_E>Y,-1.3146366575779687,100.0
+G2,+ Region,cat__edit_G>N,-1.305359091779498,100.0
+G2,+ Region,cat__edit_I>G,1.304141492582401,100.0
+G2,+ Region,cat__edit_E>M,-1.2995953619005303,100.0
+G2,+ Region,cat__edit_K>S,1.2957640990385026,100.0
+G2,+ Region,cat__edit_G>T,-1.2815400991321244,100.0
+G2,+ Region,cat__edit_D>V,-1.2810728059593308,100.0
+G2,+ Region,cat__edit_T>C,-1.2800683690287067,100.0
+G2,+ Region,cat__edit_F>V,1.2759610581627125,100.0
+G2,+ Region,cat__edit_Y>D,1.2749563326842717,100.0
+G2,+ Region,cat__edit_L>F,-1.270521939910304,100.0
+G2,+ Region,cat__edit_E>F,-1.264772357270983,100.0
+G2,+ Region,cat__edit_V>I,-1.2608235986891887,100.0
+G2,+ Region,cat__edit_T>Y,-1.2567623175565694,100.0
+G2,+ Region,cat__edit_K>R,-1.2472653232166784,100.0
+G2,+ Region,cat__edit_N>F,-1.2458578884733496,100.0
+G2,+ Region,cat__edit_D>G,-1.2406725550966158,100.0
+G2,+ Region,cat__edit_Q>Y,-1.2364033561911334,100.0
+G2,+ Region,cat__edit_S>P,-1.2341952920263861,100.0
+G2,+ Region,cat__edit_H>D,1.2279405659296034,100.0
+G2,+ Region,cat__edit_I>T,1.2274211587969501,100.0
+G2,+ Region,cat__edit_D>E,-1.2228872749512973,100.0
+G2,+ Region,cat__edit_F>P,1.215096985797544,100.0
+G2,+ Region,cat__edit_G>A,-1.2001694021853928,100.0
+G2,+ Region,cat__edit_Q>M,-1.188165191001417,100.0
+G2,+ Region,cat__edit_L>Y,-1.1760289962647892,100.0
+G2,+ Region,cat__edit_H>G,1.1707515753707207,100.0
+G2,+ Region,cat__edit_F>I,1.1640694425257117,100.0
+G2,+ Region,cat__edit_Y>M,-1.1599715520483187,100.0
+G2,+ Region,cat__edit_A>E,-1.15759515987577,100.0
+G2,+ Region,cat__edit_D>K,-1.153237764425028,100.0
+G2,+ Region,cat__edit_K>G,1.1519278036147176,100.0
+G2,+ Region,cat__edit_I>R,-1.151299909232713,100.0
+G2,+ Region,cat__edit_I>H,-1.150412130167812,100.0
+G2,+ Region,cat__edit_S>V,-1.1390529562202694,100.0
+G2,+ Region,cat__edit_L>C,-1.1373172859317286,100.0
+G2,+ Region,cat__edit_H>T,1.1229533106438934,100.0
+G2,+ Region,cat__edit_S>E,-1.1151207870956994,100.0
+G2,+ Region,cat__edit_N>I,-1.1088441747382978,100.0
+G2,+ Region,cat__edit_S>Q,-1.1067032151869263,100.0
+G2,+ Region,cat__edit_A>K,-1.1022236796624358,100.0
+G2,+ Region,cat__edit_Y>G,1.1000895202597096,100.0
+G2,+ Region,cat__edit_N>M,-1.094355384361782,100.0
+G2,+ Region,cat__edit_N>L,-1.09054680767187,100.0
+G2,+ Region,cat__edit_Q>F,-1.0876679981297288,100.0
+G2,+ Region,cat__edit_N>C,-1.0860204938430695,100.0
+G2,+ Region,cat__edit_D>I,-1.0802847067770056,100.0
+G2,+ Region,cat__edit_I>M,-1.0391337382395416,100.0
+G2,+ Region,cat__edit_F>L,1.0389738418376053,100.0
+G2,+ Region,cat__edit_L>K,-1.0345816211281933,100.0
+G2,+ Region,cat__edit_E>K,-1.0248870659041862,100.0
+G2,+ Region,cat__edit_T>L,-1.0158448383572574,100.0
+G2,+ Region,cat__edit_T>P,-1.014101680042989,100.0
+G2,+ Region,cat__edit_V>Q,-1.012663399566201,100.0
+G2,+ Region,cat__edit_F>K,1.0082759569903614,100.0
+G2,+ Region,cat__edit_H>A,0.9822005264351276,100.0
+G2,+ Region,cat__edit_Y>F,-0.9783782088495269,100.0
+G2,+ Region,cat__edit_K>M,-0.9685516590472796,100.0
+G2,+ Region,cat__edit_Y>T,0.9675487749206917,100.0
+G2,+ Region,cat__edit_T>K,-0.9605166146044044,100.0
+G2,+ Region,cat__edit_G>S,-0.9539635444156475,100.0
+G2,+ Region,cat__edit_N>K,-0.945879857911154,100.0
+G2,+ Region,cat__edit_L>H,-0.9446121865535997,100.0
+G2,+ Region,cat__edit_A>T,-0.9383798255355468,100.0
+G2,+ Region,cat__edit_G>D,-0.9361194563559363,100.0
+G2,+ Region,cat__edit_T>I,-0.9217850401175155,100.0
+G2,+ Region,cat__edit_L>Q,-0.9008892741127982,100.0
+G2,+ Region,cat__edit_H>N,0.8974956631637518,100.0
+G2,+ Region,cat__edit_K>D,0.8963377251365986,100.0
+G2,+ Region,cat__edit_S>N,-0.8944583316238764,100.0
+G2,+ Region,cat__edit_M>I,0.8891641536766695,100.0
+G2,+ Region,cat__edit_F>W,-0.8850938735676894,100.0
+G2,+ Region,cat__edit_E>C,-0.870189156585466,100.0
+G2,+ Region,cat__edit_Q>C,-0.8684258720216904,100.0
+G2,+ Region,cat__edit_D>Q,-0.8673151254787878,100.0
+G2,+ Region,cat__edit_E>L,-0.8666267746461902,100.0
+G2,+ Region,cat__edit_A>V,-0.8540609077071786,100.0
+G2,+ Region,cat__edit_K>F,-0.8504541340946148,100.0
+G2,+ Region,cat__edit_M>Y,0.8469819200153835,100.0
+G2,+ Region,cat__edit_Y>R,-0.8441134518963737,100.0
+G2,+ Region,cat__edit_A>N,-0.8439769545222433,100.0
+G2,+ Region,cat__edit_L>I,-0.8291682195442325,100.0
+G2,+ Region,cat__edit_D>A,-0.8255816141636511,100.0
+G2,+ Region,cat__edit_N>Q,-0.8253159854064182,100.0
+G2,+ Region,cat__edit_V>L,-0.8246485330339147,100.0
+G2,+ Region,cat__edit_N>P,-0.8163512620812617,100.0
+G2,+ Region,cat__edit_Q>H,-0.8136351465501401,100.0
+G2,+ Region,cat__edit_Y>A,0.8022153633728891,100.0
+G2,+ Region,cat__edit_Y>N,0.8010109866030451,100.0
+G2,+ Region,cat__edit_F>C,0.7961490553938146,100.0
+G2,+ Region,cat__edit_I>Q,0.7886898047419924,100.0
+G2,+ Region,cat__edit_N>V,-0.7751200842223568,100.0
+G2,+ Region,cat__edit_V>P,-0.7578167559104632,100.0
+G2,+ Region,cat__edit_Y>H,-0.751881822090868,100.0
+G2,+ Region,cat__edit_Q>I,-0.7459044962576081,100.0
+G2,+ Region,cat__edit_Q>S,0.741286263361457,100.0
+G2,+ Region,cat__edit_V>K,-0.73703014255482,100.0
+G2,+ Region,cat__edit_D>T,-0.7206619035757863,100.0
+G2,+ Region,cat__edit_Y>C,-0.7144796154415035,100.0
+G2,+ Region,cat__edit_Y>V,0.7134502696053078,100.0
+G2,+ Region,cat__edit_K>A,0.7111905036138403,100.0
+G2,+ Region,cat__edit_E>P,-0.7102481825756469,100.0
+G2,+ Region,cat__edit_E>I,-0.7065253699560207,100.0
+G2,+ Region,cat__edit_D>S,-0.6985659030494484,100.0
+G2,+ Region,cat__edit_S>A,-0.6957653411591763,100.0
+G2,+ Region,cat__edit_L>P,-0.6901313912883789,100.0
+G2,+ Region,cat__edit_M>L,0.6577913787393207,100.0
+G2,+ Region,cat__edit_I>A,0.6497544125063215,100.0
+G2,+ Region,cat__edit_T>Q,-0.648515898592474,100.0
+G2,+ Region,cat__edit_V>Y,-0.6444572891565725,100.0
+G2,+ Region,cat__edit_D>N,-0.6345862941729935,100.0
+G2,+ Region,cat__edit_I>N,0.6327957241673675,100.0
+G2,+ Region,cat__edit_S>T,-0.6297893506098424,100.0
+G2,+ Region,cat__edit_S>D,-0.6262749112455656,100.0
+G2,+ Region,cat__edit_H>Q,0.6240984285738909,100.0
+G2,+ Region,cat__edit_E>D,0.6178647891992949,100.0
+G2,+ Region,cat__edit_M>R,-0.6171734717779945,100.0
+G2,+ Region,cat__edit_I>Y,-0.6159338151601631,100.0
+G2,+ Region,cat__edit_V>E,-0.6138726878858702,100.0
+G2,+ Region,cat__edit_L>S,0.6085023854801318,100.0
+G3,+ Motif,cat__edit_W>G,6.987784692221427,100.0
+G3,+ Motif,cat__edit_W>S,6.9365494337158795,100.0
+G3,+ Motif,cat__edit_W>D,6.700103205598486,100.0
+G3,+ Motif,cat__edit_W>T,6.688274453745307,100.0
+G3,+ Motif,cat__edit_W>A,6.661751430703028,100.0
+G3,+ Motif,cat__edit_W>N,6.245806976247058,100.0
+G3,+ Motif,cat__edit_W>Q,5.957931187313588,100.0
+G3,+ Motif,cat__edit_W>E,5.688576078060013,100.0
+G3,+ Motif,cat__edit_W>V,5.597992016507898,100.0
+G3,+ Motif,cat__edit_W>K,5.0757224979833815,100.0
+G3,+ Motif,cat__edit_W>I,5.0236980905083515,100.0
+G3,+ Motif,cat__edit_W>L,4.90671309876371,100.0
+G3,+ Motif,cat__edit_W>P,4.73031355148781,100.0
+G3,+ Motif,cat__edit_R>S,4.663757002782452,100.0
+G3,+ Motif,cat__edit_R>G,4.5197052758493985,100.0
+G3,+ Motif,cat__edit_R>D,4.30680130218598,100.0
+G3,+ Motif,cat__edit_R>A,4.172949489314771,100.0
+G3,+ Motif,cat__edit_W>M,4.1143164422246885,100.0
+G3,+ Motif,cat__edit_R>T,4.068810495124744,100.0
+G3,+ Motif,cat__edit_G>W,-3.9597924625394443,100.0
+G3,+ Motif,cat__edit_W>C,3.840977416023463,100.0
+G3,+ Motif,cat__edit_R>N,3.7960143182404877,100.0
+G3,+ Motif,cat__edit_W>H,3.707530946530861,100.0
+G3,+ Motif,cat__edit_A>W,-3.664986849016729,100.0
+G3,+ Motif,cat__edit_W>Y,3.6486724411592695,100.0
+G3,+ Motif,cat__edit_W>R,3.647904237476808,100.0
+G3,+ Motif,cat__edit_R>V,3.3972159936962965,100.0
+G3,+ Motif,cat__edit_R>Q,3.2762797833916855,100.0
+G3,+ Motif,cat__edit_T>W,-3.2637331610835005,100.0
+G3,+ Motif,cat__edit_D>W,-3.172497408929318,100.0
+G3,+ Motif,cat__edit_Y>W,-3.1296769695501143,100.0
+G3,+ Motif,cat__edit_S>W,-3.118380249557762,100.0
+G3,+ Motif,cat__edit_R>E,3.1141443235133175,100.0
+G3,+ Motif,cat__edit_M>S,3.0363594824008517,100.0
+G3,+ Motif,cat__edit_G>F,-2.9764974840346414,100.0
+G3,+ Motif,cat__edit_E>W,-2.9336825910646676,100.0
+G3,+ Motif,cat__edit_G>R,-2.927613234858525,100.0
+G3,+ Motif,cat__edit_M>G,2.847905176839718,100.0
+G3,+ Motif,cat__edit_M>D,2.8426255334963035,100.0
+G3,+ Motif,cat__edit_W>F,2.797835877865925,100.0
+G3,+ Motif,cat__edit_L>W,-2.711139937278932,100.0
+G3,+ Motif,cat__edit_F>S,2.5764976042902914,100.0
+G3,+ Motif,cat__edit_G>H,-2.5738188832205338,100.0
+G3,+ Motif,cat__edit_R>P,2.5574733008175756,100.0
+G3,+ Motif,cat__edit_R>I,2.54874463851629,100.0
+G3,+ Motif,cat__edit_N>R,-2.539415218325199,100.0
+G3,+ Motif,cat__edit_R>L,2.4770437168080437,100.0
+G3,+ Motif,cat__edit_F>G,2.4604939701263935,100.0
+G3,+ Motif,cat__edit_D>F,-2.443170529628023,100.0
+G3,+ Motif,cat__edit_S>F,-2.4165592685201736,100.0
+G3,+ Motif,cat__edit_F>D,2.398508585790439,100.0
+G3,+ Motif,cat__edit_N>W,-2.378739776245425,100.0
+G3,+ Motif,cat__edit_M>T,2.341546595027118,100.0
+G3,+ Motif,cat__edit_F>T,2.334211842145652,100.0
+G3,+ Motif,cat__edit_R>Y,2.3318790553338795,100.0
+G3,+ Motif,cat__edit_G>M,-2.328292117031059,100.0
+G3,+ Motif,cat__edit_G>Y,-2.292203486703752,100.0
+G3,+ Motif,cat__edit_M>A,2.2918583554635434,100.0
+G3,+ Motif,cat__edit_K>W,-2.2747349590062718,100.0
+G3,+ Motif,cat__edit_I>W,-2.230813254905729,100.0
+G3,+ Motif,cat__edit_E>R,-2.1865509436239057,100.0
+G3,+ Motif,cat__edit_L>R,-2.186397088585874,100.0
+G3,+ Motif,cat__edit_A>H,-2.1570164242236136,100.0
+G3,+ Motif,cat__edit_V>W,-2.146264770289804,100.0
+G3,+ Motif,cat__edit_A>R,-2.126230000046421,100.0
+G3,+ Motif,cat__edit_A>Y,-2.1139245199095704,100.0
+G3,+ Motif,cat__edit_D>R,-2.096422146563744,100.0
+G3,+ Motif,cat__edit_R>K,2.08999391535496,100.0
+G3,+ Motif,cat__edit_F>A,2.086903621449099,100.0
+G3,+ Motif,cat__edit_T>R,-2.0363904791130536,100.0
+G3,+ Motif,cat__edit_V>R,-2.030956872677178,100.0
+G3,+ Motif,cat__edit_S>R,-2.008694278972281,100.0
+G3,+ Motif,cat__edit_S>M,-1.9925866260386431,100.0
+G3,+ Motif,cat__edit_Q>W,-1.9879650698132296,100.0
+G3,+ Motif,cat__edit_G>C,-1.9790113478245617,100.0
+G3,+ Motif,cat__edit_A>M,-1.976722909832192,100.0
+G3,+ Motif,cat__edit_A>F,-1.970748429730984,100.0
+G3,+ Motif,cat__edit_R>H,1.957804845695077,100.0
+G3,+ Motif,cat__edit_S>H,-1.9558193343038424,100.0
+G3,+ Motif,cat__edit_M>N,1.9555148802168305,100.0
+G3,+ Motif,cat__edit_G>L,-1.895707968006624,100.0
+G3,+ Motif,cat__edit_F>N,1.886982285065141,100.0
+G3,+ Motif,cat__edit_A>C,-1.8834514405683205,100.0
+G3,+ Motif,cat__edit_G>P,-1.8611011884277964,100.0
+G3,+ Motif,cat__edit_M>V,1.7684918486537733,100.0
+G3,+ Motif,cat__edit_H>S,1.767249157960987,100.0
+G3,+ Motif,cat__edit_Q>R,-1.7495625033062439,100.0
+G3,+ Motif,cat__edit_D>M,-1.7487028736800658,100.0
+G3,+ Motif,cat__edit_R>M,1.718087657344305,100.0
+G3,+ Motif,cat__edit_G>K,-1.7089853614657007,100.0
+G3,+ Motif,cat__edit_D>C,-1.7087888915644494,100.0
+G3,+ Motif,cat__edit_D>Y,-1.6943457300726867,100.0
+G3,+ Motif,cat__edit_S>C,-1.6763046253431306,100.0
+G3,+ Motif,cat__edit_G>I,-1.6474052683993792,100.0
+G3,+ Motif,cat__edit_T>F,-1.6085380934582887,100.0
+G3,+ Motif,cat__edit_T>H,-1.5901462648161873,100.0
+G3,+ Motif,cat__edit_H>W,-1.5797569235545994,100.0
+G3,+ Motif,cat__edit_V>C,-1.574639937036882,100.0
+G3,+ Motif,cat__edit_S>Y,-1.5745462191772077,100.0
+G3,+ Motif,cat__edit_G>E,-1.5635342687492706,100.0
+G3,+ Motif,cat__edit_A>I,-1.562367366549945,100.0
+G3,+ Motif,cat__edit_R>C,1.5584614023617198,100.0
+G3,+ Motif,cat__edit_M>P,1.5417440211942355,100.0
+G3,+ Motif,cat__edit_S>K,-1.5224774367577316,100.0
+G3,+ Motif,cat__edit_V>M,-1.516843709062906,100.0
+G3,+ Motif,cat__edit_N>H,-1.4980382214782615,100.0
+G3,+ Motif,cat__edit_G>Q,-1.4909137462246884,100.0
+G3,+ Motif,cat__edit_L>M,-1.4875754720505592,100.0
+G3,+ Motif,cat__edit_A>L,-1.4574476224820707,100.0
+G3,+ Motif,cat__edit_T>M,-1.4543549028363885,100.0
+G3,+ Motif,cat__edit_R>F,1.4514452228400163,100.0
+G3,+ Motif,cat__edit_S>L,-1.4456246635210712,100.0
+G3,+ Motif,cat__edit_A>P,-1.4348927074152478,100.0
+G3,+ Motif,cat__edit_M>Q,1.4263262593710222,100.0
+G3,+ Motif,cat__edit_A>Q,-1.4209162350960551,100.0
+G3,+ Motif,cat__edit_Y>M,-1.4148657101284356,100.0
+G3,+ Motif,cat__edit_K>S,1.404983770521582,100.0
+G3,+ Motif,cat__edit_D>H,-1.3979502725856472,100.0
+G3,+ Motif,cat__edit_E>H,-1.3972559934623825,100.0
+G3,+ Motif,cat__edit_V>F,-1.396308759672794,100.0
+G3,+ Motif,cat__edit_I>F,-1.3955298364862845,100.0
+G3,+ Motif,cat__edit_N>Y,-1.3870129089725078,100.0
+G3,+ Motif,cat__edit_I>S,1.3826622858592381,100.0
+G3,+ Motif,cat__edit_M>E,1.3624477828954822,100.0
+G3,+ Motif,cat__edit_S>I,-1.3512245181211895,100.0
+G3,+ Motif,cat__edit_V>H,-1.3423330353057155,100.0
+G3,+ Motif,cat__edit_I>D,1.3422469325939859,100.0
+G3,+ Motif,cat__edit_H>D,1.3334342843046305,100.0
+G3,+ Motif,cat__edit_T>C,-1.283967675044558,100.0
+G3,+ Motif,cat__edit_Q>Y,-1.2827310396806164,100.0
+G3,+ Motif,cat__edit_L>F,-1.2774392507407268,100.0
+G3,+ Motif,cat__edit_H>G,1.2760759961274792,100.0
+G3,+ Motif,cat__edit_G>V,-1.2753782311886235,100.0
+G3,+ Motif,cat__edit_I>G,1.2709241859836797,100.0
+G3,+ Motif,cat__edit_V>I,-1.2672220304606505,100.0
+G3,+ Motif,cat__edit_K>G,1.2615419332743891,100.0
+G3,+ Motif,cat__edit_T>Y,-1.2606201698669537,100.0
+G3,+ Motif,cat__edit_G>N,-1.236540514148606,100.0
+G3,+ Motif,cat__edit_Q>M,-1.2344766776474294,100.0
+G3,+ Motif,cat__edit_Y>F,-1.2337251525347925,100.0
+G3,+ Motif,cat__edit_H>T,1.2281362333203996,100.0
+G3,+ Motif,cat__edit_S>P,-1.2151079609421995,100.0
+G3,+ Motif,cat__edit_G>T,-1.2127155195884436,100.0
+G3,+ Motif,cat__edit_N>F,-1.2090851829625193,100.0
+G3,+ Motif,cat__edit_I>T,1.194374384379033,100.0
+G3,+ Motif,cat__edit_L>Y,-1.1830059246966964,100.0
+G3,+ Motif,cat__edit_I>R,-1.1790593175608146,100.0
+G3,+ Motif,cat__edit_I>H,-1.1781735118306538,100.0
+G3,+ Motif,cat__edit_F>Q,1.173000520263659,100.0
+G3,+ Motif,cat__edit_F>W,-1.159253259366636,100.0
+G3,+ Motif,cat__edit_A>E,-1.1559268203519795,100.0
+G3,+ Motif,cat__edit_E>Y,-1.1506716656223308,100.0
+G3,+ Motif,cat__edit_L>C,-1.1443186384024093,100.0
+G3,+ Motif,cat__edit_F>E,1.1389567168167625,100.0
+G3,+ Motif,cat__edit_D>P,-1.138763253514111,100.0
+G3,+ Motif,cat__edit_E>M,-1.1356497463223394,100.0
+G3,+ Motif,cat__edit_Q>F,-1.133945741010906,100.0
+G3,+ Motif,cat__edit_G>A,-1.1313243188431692,100.0
+G3,+ Motif,cat__edit_K>R,-1.1310716209719933,100.0
+G3,+ Motif,cat__edit_S>V,-1.1197784813088487,100.0
+G3,+ Motif,cat__edit_E>F,-1.1008716011049051,100.0
+G3,+ Motif,cat__edit_A>K,-1.1006707054881875,100.0
+G3,+ Motif,cat__edit_Y>R,-1.0997951718909267,100.0
+G3,+ Motif,cat__edit_S>E,-1.0957992378962043,100.0
+G3,+ Motif,cat__edit_S>Q,-1.0873651087249918,100.0
+G3,+ Motif,cat__edit_H>A,1.0869667760614845,100.0
+G3,+ Motif,cat__edit_D>V,-1.0723548683849515,100.0
+G3,+ Motif,cat__edit_N>I,-1.07177906586293,100.0
+G3,+ Motif,cat__edit_I>M,-1.067142466934332,100.0
+G3,+ Motif,cat__edit_N>M,-1.0572593547052875,100.0
+G3,+ Motif,cat__edit_Y>S,1.0561793073604695,100.0
+G3,+ Motif,cat__edit_N>L,-1.053442650065201,100.0
+G3,+ Motif,cat__edit_N>C,-1.0489066765508377,100.0
+G3,+ Motif,cat__edit_L>K,-1.0416477917078892,100.0
+G3,+ Motif,cat__edit_D>G,-1.031768457851235,100.0
+G3,+ Motif,cat__edit_T>L,-1.019274178689257,100.0
+G3,+ Motif,cat__edit_V>Q,-1.0184765198591992,100.0
+G3,+ Motif,cat__edit_T>P,-1.0175279198767586,100.0
+G3,+ Motif,cat__edit_Y>D,1.0139909151826223,100.0
+G3,+ Motif,cat__edit_D>E,-1.013901225197459,100.0
+G3,+ Motif,cat__edit_Y>H,-1.007793512818818,100.0
+G3,+ Motif,cat__edit_K>D,1.006652787728491,100.0
+G3,+ Motif,cat__edit_F>V,1.0046548478519062,100.0
+G3,+ Motif,cat__edit_H>N,1.0020111594288865,100.0
+G3,+ Motif,cat__edit_Y>C,-0.9704845649887096,100.0
+G3,+ Motif,cat__edit_T>K,-0.9638475444487151,100.0
+G3,+ Motif,cat__edit_L>H,-0.9517351207570046,100.0
+G3,+ Motif,cat__edit_D>K,-0.9439307778035225,100.0
+G3,+ Motif,cat__edit_F>P,0.9437104184921831,100.0
+G3,+ Motif,cat__edit_A>T,-0.9371682166892442,100.0
+G3,+ Motif,cat__edit_T>I,-0.9250470793870762,100.0
+G3,+ Motif,cat__edit_M>I,0.9248728268140592,100.0
+G3,+ Motif,cat__edit_Q>C,-0.9146300003616664,100.0
+G3,+ Motif,cat__edit_N>K,-0.9084669640349964,100.0
+G3,+ Motif,cat__edit_L>Q,-0.9080397940286277,100.0
+G3,+ Motif,cat__edit_F>I,0.892615505097757,100.0
+G3,+ Motif,cat__edit_G>S,-0.8850564220901417,100.0
+G3,+ Motif,cat__edit_M>Y,0.8826710875401174,100.0
+G3,+ Motif,cat__edit_S>N,-0.8747027420353825,100.0
+G3,+ Motif,cat__edit_D>I,-0.8706415609257881,100.0
+G3,+ Motif,cat__edit_G>D,-0.8672078376748567,100.0
+G3,+ Motif,cat__edit_E>K,-0.8612953328468245,100.0
+G3,+ Motif,cat__edit_Q>H,-0.8598208779050603,100.0
+G3,+ Motif,cat__edit_K>M,-0.8531223041005799,100.0
+G3,+ Motif,cat__edit_A>V,-0.8530249756062137,100.0
+G3,+ Motif,cat__edit_A>N,-0.8429620321320435,100.0
+G3,+ Motif,cat__edit_Y>G,0.8395601164031062,100.0
+G3,+ Motif,cat__edit_L>I,-0.8363639897939428,100.0
+G3,+ Motif,cat__edit_V>L,-0.8300182008317403,100.0
+G3,+ Motif,cat__edit_K>A,0.8220133159026205,100.0
+G3,+ Motif,cat__edit_Q>I,-0.7920674858117848,100.0
+G3,+ Motif,cat__edit_N>Q,-0.7876457940598042,100.0
+G3,+ Motif,cat__motif_id_aromatic-rich,0.7824294059757626,100.0
+G3,+ Motif,cat__edit_E>D,0.7793403096192755,100.0
+G3,+ Motif,cat__edit_N>P,-0.7786619389616977,100.0
+G3,+ Motif,cat__edit_F>L,0.7673547444702535,100.0
+G3,+ Motif,cat__edit_V>P,-0.7630287940544822,100.0
+G3,+ Motif,cat__edit_I>Q,0.756618232215186,100.0
+G3,+ Motif,cat__edit_V>K,-0.7421931533228184,100.0
+G3,+ Motif,cat__edit_N>V,-0.7373427689244831,100.0
+G3,+ Motif,cat__edit_F>K,0.736616330133779,100.0
+G3,+ Motif,cat__edit_K>F,-0.7353486510483664,100.0
+G3,+ Motif,cat__edit_H>Q,0.7278045819881555,100.0
+G3,+ Motif,cat__edit_Y>T,0.7073498487155716,100.0
+G3,+ Motif,cat__edit_E>C,-0.7067967072298142,100.0
+G3,+ Motif,cat__edit_E>S,0.706356039237198,100.0
+G3,+ Motif,cat__edit_E>L,-0.7032389143936681,100.0
+G3,+ Motif,cat__edit_L>P,-0.6974148828207454,100.0
+G3,+ Motif,cat__edit_Q>S,0.6956226252202228,100.0
+G3,+ Motif,cat__edit_M>L,0.693393062100789,100.0
+G3,+ Motif,cat__edit_S>A,-0.675618924854428,100.0
+G3,+ Motif,cat__edit_H>V,0.6707094653020718,100.0
+G3,+ Motif,cat__edit_R>W,0.6584004228384367,100.0
+G3,+ Motif,cat__edit_D>Q,-0.6566906404937539,100.0
+G3,+ Motif,cat__edit_T>Q,-0.651291883048348,100.0
+G3,+ Motif,cat__edit_V>Y,-0.6494019572818762,100.0
+G3,+ Motif,cat__edit_I>Y,-0.6448832228410586,100.0
+G3,+ Motif,cat__edit_H>E,0.6303005132514462,100.0
+G3,+ Motif,cat__edit_V>E,-0.6187452190679781,100.0
+G3,+ Motif,cat__edit_I>A,0.6179916623511067,100.0
+G3,+ Motif,cat__edit_D>A,-0.6147648259980629,100.0
+G3,+ Motif,cat__edit_Q>K,-0.6133958411960823,100.0
+G3,+ Motif,cat__edit_E>G,0.6111903954710685,100.0
+G3,+ Motif,cat__edit_S>T,-0.6095131603272729,100.0
+G3,+ Motif,cat__edit_V>A,-0.6094298136923088,100.0
+G3,+ Motif,cat__edit_S>D,-0.6059918081031449,100.0
+G3,+ Motif,cat__edit_I>N,0.6010706693917645,100.0
+G3,+ Motif,cat__edit_L>S,0.6003995583657639,100.0
+G3,+ Motif,cat__edit_M>R,-0.5821613487211165,100.0
+G3,+ Motif,cat__edit_Q>L,-0.5707746977834802,100.0
+G4,Full conditional grammar,cat__edit_region_R>S|C-terminal residue,6.11664993306884,100.0
+G4,Full conditional grammar,cat__edit_region_R>G|C-terminal residue,5.658649145536313,100.0
+G4,Full conditional grammar,cat__edit_region_R>A|C-terminal residue,5.463113317056292,100.0
+G4,Full conditional grammar,cat__edit_region_D>W|N-terminal residue,-5.457134567366059,100.0
+G4,Full conditional grammar,cat__edit_region_R>T|C-terminal residue,5.3436065180346235,100.0
+G4,Full conditional grammar,cat__edit_region_R>W|N-terminal residue,-5.025320055741203,100.0
+G4,Full conditional grammar,cat__edit_W>T,4.60796306303567,100.0
+G4,Full conditional grammar,cat__edit_W>G,4.5534284177418165,100.0
+G4,Full conditional grammar,cat__edit_W>S,4.53634459276466,100.0
+G4,Full conditional grammar,cat__edit_region_R>D|C-terminal residue,4.449339127205161,100.0
+G4,Full conditional grammar,cat__edit_W>D,4.328106754812478,100.0
+G4,Full conditional grammar,cat__edit_region_R>E|C-terminal residue,4.222511691411714,100.0
+G4,Full conditional grammar,cat__edit_W>A,4.216620376568899,100.0
+G4,Full conditional grammar,cat__edit_region_R>V|C-terminal residue,4.12251089307015,100.0
+G4,Full conditional grammar,cat__edit_W>V,4.070533313907123,100.0
+G4,Full conditional grammar,cat__edit_W>N,4.014372436139498,100.0
+G4,Full conditional grammar,cat__edit_W>Q,3.9873563783498187,100.0
+G4,Full conditional grammar,cat__edit_W>E,3.8439953388410624,100.0
+G4,Full conditional grammar,cat__edit_surface_D>I|PVC,-3.80478458328603,100.0
+G4,Full conditional grammar,cat__edit_region_I>C|C-terminal residue,-3.693976678741999,100.0
+G4,Full conditional grammar,cat__edit_surface_N>R|PET,-3.6256640303526964,100.0
+G4,Full conditional grammar,cat__edit_surface_I>G|PVC,3.5778497719505338,100.0
+G4,Full conditional grammar,cat__edit_region_R>A|N-terminal residue,-3.552356203023695,100.0
+G4,Full conditional grammar,cat__edit_surface_R>A|PVC,3.5302582695400977,100.0
+G4,Full conditional grammar,cat__edit_region_R>W|C-terminal residue,3.5147431336621913,100.0
+G4,Full conditional grammar,cat__edit_surface_R>S|PVC,3.4698669420586805,100.0
+G4,Full conditional grammar,cat__edit_region_R>S|N-terminal residue,-3.449717324110739,100.0
+G4,Full conditional grammar,cat__edit_surface_D>Q|PVC,-3.4452424673728843,100.0
+G4,Full conditional grammar,cat__edit_surface_W>N|PET,3.365817336329994,100.0
+G4,Full conditional grammar,cat__edit_region_I>W|C-terminal residue,-3.340925530242249,100.0
+G4,Full conditional grammar,cat__edit_surface_W>L|PMMA,3.320127704365192,100.0
+G4,Full conditional grammar,cat__edit_W>I,3.2946405852655127,100.0
+G4,Full conditional grammar,cat__edit_D>W,-3.2938308533147413,100.0
+G4,Full conditional grammar,cat__edit_W>L,3.293148902639723,100.0
+G4,Full conditional grammar,cat__edit_surface_V>W|PMMA,-3.2918144629177934,100.0
+G4,Full conditional grammar,cat__edit_region_M>W|C-terminal residue,-3.2236985026254232,100.0
+G4,Full conditional grammar,cat__edit_R>S,3.198094184944732,100.0
+G4,Full conditional grammar,cat__edit_W>K,3.186778910374924,100.0
+G4,Full conditional grammar,cat__edit_surface_M>Y|PET,3.1774753223890975,100.0
+G4,Full conditional grammar,cat__edit_R>G,3.16813269544566,100.0
+G4,Full conditional grammar,cat__edit_region_R>E|N-terminal residue,-3.1662884796631556,100.0
+G4,Full conditional grammar,cat__edit_I>W,-3.1557328031786303,100.0
+G4,Full conditional grammar,cat__edit_surface_D>Y|PVC,-3.150880426760846,100.0
+G4,Full conditional grammar,cat__edit_region_R>N|C-terminal residue,3.133334199264887,100.0
+G4,Full conditional grammar,cat__edit_surface_R>W|PMMA,-3.1208216150686505,100.0
+G4,Full conditional grammar,cat__edit_surface_W>V|PMMA,3.120061825094663,100.0
+G4,Full conditional grammar,cat__edit_region_R>T|N-terminal residue,-3.1128453657845614,100.0
+G4,Full conditional grammar,cat__edit_W>P,3.0983888015463013,100.0
+G4,Full conditional grammar,cat__edit_surface_W>K|PMMA,3.07686713395002,100.0
+G4,Full conditional grammar,cat__edit_surface_R>G|PVC,3.0704266339741317,100.0
+G4,Full conditional grammar,cat__edit_surface_R>D|PVC,3.0633289305785576,100.0
+G4,Full conditional grammar,cat__edit_region_D>Y|N-terminal residue,-3.0411890296248436,100.0
+G4,Full conditional grammar,cat__edit_region_A>R|C-terminal residue,-3.027238408322659,100.0
+G4,Full conditional grammar,cat__edit_surface_I>Y|PMMA,-2.9896676310315256,100.0
+G4,Full conditional grammar,cat__edit_surface_D>R|PVC,-2.9736892011067373,100.0
+G4,Full conditional grammar,cat__edit_region_R>G|N-terminal residue,-2.9672093233914474,100.0
+G4,Full conditional grammar,cat__edit_surface_I>F|PMMA,-2.956913421128993,100.0
+G4,Full conditional grammar,cat__edit_surface_W>N|PVC,-2.9536616061133176,100.0
+G4,Full conditional grammar,cat__edit_R>D,2.9465867538494295,100.0
+G4,Full conditional grammar,cat__edit_surface_K>W|PVC,2.928992469881795,100.0
+G4,Full conditional grammar,cat__edit_region_D>M|N-terminal residue,-2.9208115229762783,100.0
+G4,Full conditional grammar,cat__edit_surface_R>N|PMMA,-2.9198833706818488,100.0
+G4,Full conditional grammar,cat__edit_surface_W>R|PMMA,2.904296540770185,100.0
+G4,Full conditional grammar,cat__edit_surface_D>W|PVC,-2.8874280877692535,100.0
+G4,Full conditional grammar,cat__edit_surface_I>W|PMMA,-2.8866601012946878,100.0
+G4,Full conditional grammar,cat__edit_surface_D>L|PVC,-2.848468418401856,100.0
+G4,Full conditional grammar,cat__edit_surface_R>P|PVC,2.847842435303166,100.0
+G4,Full conditional grammar,cat__edit_surface_M>W|PET,2.832450852251069,100.0
+G4,Full conditional grammar,cat__edit_region_M>V|N-terminal residue,2.8319873767505728,100.0
+G4,Full conditional grammar,cat__edit_region_I>R|C-terminal residue,-2.7891137901358696,100.0
+G4,Full conditional grammar,cat__edit_region_W>N|N-terminal residue,2.7826124431728876,100.0
+G4,Full conditional grammar,cat__edit_R>T,2.7641485196735576,100.0
+G4,Full conditional grammar,cat__edit_surface_W>S|PET,2.762681252682027,100.0
+G4,Full conditional grammar,cat__edit_surface_Y>R|PVC,-2.7392879747053653,100.0
+G4,Full conditional grammar,cat__edit_region_R>H|N-terminal residue,-2.735834389881172,100.0
+G4,Full conditional grammar,cat__edit_surface_D>N|PVC,-2.716055091118277,100.0
+G4,Full conditional grammar,cat__edit_surface_R>F|PMMA,-2.714199043630619,100.0
+G4,Full conditional grammar,cat__edit_A>W,-2.7129776299633837,100.0
+G4,Full conditional grammar,cat__edit_surface_D>V|PVC,-2.70991035133783,100.0
+G4,Full conditional grammar,cat__edit_surface_L>W|PP,-2.706315796505478,100.0
+G4,Full conditional grammar,cat__edit_surface_W>I|PMMA,2.7046516322432637,100.0
+G4,Full conditional grammar,cat__edit_region_R>K|C-terminal residue,2.700007964992184,100.0
+G4,Full conditional grammar,cat__edit_surface_W>Q|PET,2.691934790931717,100.0
+G4,Full conditional grammar,cat__edit_surface_D>P|PVC,-2.6848653779010814,100.0
+G4,Full conditional grammar,cat__edit_W>M,2.676039245067305,100.0
+G4,Full conditional grammar,cat__edit_R>A,2.672379752523443,100.0
+G4,Full conditional grammar,cat__edit_surface_R>F|PVC,2.655866710161464,100.0
+G4,Full conditional grammar,cat__edit_surface_D>T|PVC,-2.6549261593769233,100.0
+G4,Full conditional grammar,cat__edit_region_I>W|interior,2.645992067295334,100.0
+G4,Full conditional grammar,cat__edit_surface_R>A|PMMA,-2.643426281344882,100.0
+G4,Full conditional grammar,cat__edit_region_A>H|C-terminal residue,-2.642875732849585,100.0
+G4,Full conditional grammar,cat__edit_surface_I>S|PVC,2.634499576132453,100.0
+G4,Full conditional grammar,cat__edit_surface_D>F|PVC,-2.628018587622818,100.0
+G4,Full conditional grammar,cat__edit_region_R>P|N-terminal residue,-2.614506379231088,100.0
+G4,Full conditional grammar,cat__edit_region_D>F|N-terminal residue,-2.6096885104018823,100.0
+G4,Full conditional grammar,cat__edit_region_W>Q|N-terminal residue,2.608166123985108,100.0
+G4,Full conditional grammar,cat__edit_surface_F>R|PVC,-2.6071827444690565,100.0
+G4,Full conditional grammar,cat__edit_surface_I>D|PVC,2.6048466667642316,100.0
+G4,Full conditional grammar,cat__edit_surface_W>T|PET,2.5899595884128823,100.0
+G4,Full conditional grammar,cat__edit_surface_R>V|PVC,2.584472113463712,100.0
+G4,Full conditional grammar,cat__edit_region_R>I|C-terminal residue,2.5823857904753442,100.0
+G4,Full conditional grammar,cat__edit_W>C,2.5703205219364627,100.0
+G4,Full conditional grammar,cat__edit_surface_A>W|PMMA,-2.565853585743267,100.0
+G4,Full conditional grammar,cat__edit_surface_W>A|PMMA,2.5657933356631224,100.0
+G4,Full conditional grammar,cat__edit_surface_Y>P|PMMA,2.560014127866778,100.0
+G4,Full conditional grammar,cat__edit_surface_W>M|PMMA,2.55696442244781,100.0
+G4,Full conditional grammar,cat__edit_W>Y,2.5538390988589925,100.0
+G4,Full conditional grammar,cat__edit_surface_M>V|PET,2.547916783616732,100.0
+G4,Full conditional grammar,cat__edit_region_W>K|N-terminal residue,2.544716768682069,100.0
+G4,Full conditional grammar,cat__edit_region_M>R|C-terminal residue,-2.543581598255914,100.0
+G4,Full conditional grammar,cat__edit_surface_R>T|PVC,2.5433226953214576,100.0
+G4,Full conditional grammar,cat__edit_surface_M>R|PET,2.542195018071393,100.0
+G4,Full conditional grammar,cat__edit_surface_M>K|PET,2.5270176820710546,100.0
+G4,Full conditional grammar,cat__edit_region_M>F|N-terminal residue,2.5045220653368845,100.0
+G4,Full conditional grammar,cat__edit_surface_W>Q|PVC,-2.499675615662614,100.0
+G4,Full conditional grammar,cat__edit_region_K>D|C-terminal residue,2.480661728665209,100.0
+G4,Full conditional grammar,cat__edit_region_K>S|C-terminal residue,2.4785474698760015,100.0
+G4,Full conditional grammar,cat__edit_surface_R>M|PVC,2.477758200381442,100.0
+G4,Full conditional grammar,cat__edit_region_Y>W|N-terminal residue,-2.46614700992484,100.0
+G4,Full conditional grammar,cat__edit_region_R>K|N-terminal residue,-2.463174575009211,100.0
+G4,Full conditional grammar,cat__edit_region_I>W|N-terminal residue,-2.4607993402317176,100.0
+G4,Full conditional grammar,cat__edit_region_R>I|N-terminal residue,-2.4602946307118208,100.0
+G4,Full conditional grammar,cat__edit_surface_W>D|PET,2.4578791003568803,100.0
+G4,Full conditional grammar,cat__edit_Y>W,-2.457434938658415,100.0
+G4,Full conditional grammar,cat__edit_surface_R>E|PVC,2.457026318796169,100.0
+G4,Full conditional grammar,cat__edit_W>H,2.452916665916252,100.0
+G4,Full conditional grammar,cat__edit_region_M>P|N-terminal residue,2.4169835063459,100.0
+G4,Full conditional grammar,cat__edit_W>R,2.4155351937837843,100.0
+G4,Full conditional grammar,cat__edit_region_K>G|C-terminal residue,2.407913132714998,100.0
+G4,Full conditional grammar,cat__edit_region_R>Y|C-terminal residue,2.398407987974693,100.0
+G4,Full conditional grammar,cat__edit_region_A>F|C-terminal residue,-2.3857378407196066,100.0
+G4,Full conditional grammar,cat__edit_region_M>I|N-terminal residue,2.3840902118378966,100.0
+G4,Full conditional grammar,cat__edit_region_R>F|N-terminal residue,-2.3773817439841154,100.0
+G4,Full conditional grammar,cat__edit_surface_L>T|PP,-2.3757616216518787,100.0
+G4,Full conditional grammar,cat__edit_region_R>N|N-terminal residue,-2.3752607539861548,100.0
+G4,Full conditional grammar,cat__edit_surface_R>P|PMMA,-2.374037766975728,100.0
+G4,Full conditional grammar,cat__edit_region_R>V|N-terminal residue,-2.3735787841533837,100.0
+G4,Full conditional grammar,cat__edit_surface_D>K|PVC,-2.3577735345515856,100.0
+G4,Full conditional grammar,cat__edit_surface_F>T|PE,2.3575275919539767,100.0
+G4,Full conditional grammar,cat__edit_surface_K>M|PET,-2.3452995446843388,100.0
+G4,Full conditional grammar,cat__edit_surface_R>N|PP,2.3357605109042123,100.0
+G4,Full conditional grammar,cat__edit_region_T>W|C-terminal residue,2.334171281079033,100.0
+G4,Full conditional grammar,cat__edit_surface_L>I|PP,-2.331174570255628,100.0
+G4,Full conditional grammar,cat__edit_surface_A>Q|PVC,-2.321262947080405,100.0
+G4,Full conditional grammar,cat__edit_region_M>Y|C-terminal residue,-2.301854378840011,100.0
+G4,Full conditional grammar,cat__edit_surface_W>E|PET,2.2979742138818064,100.0
+G4,Full conditional grammar,cat__edit_region_I>V|C-terminal residue,-2.2928735209382562,100.0
+G4,Full conditional grammar,cat__edit_surface_V>D|PMMA,-2.2889786771919765,100.0
+G4,Full conditional grammar,cat__edit_surface_W>H|PMMA,2.288565585674869,100.0
+G4,Full conditional grammar,cat__edit_surface_M>F|PET,2.2806351837481382,100.0
+G4,Full conditional grammar,cat__edit_surface_S>K|NYLON,-2.280315000386733,100.0
+G4,Full conditional grammar,cat__edit_surface_W>P|PMMA,2.2758350042608684,100.0
+G4,Full conditional grammar,cat__edit_surface_Y>W|PMMA,2.2757428424884956,100.0
+G4,Full conditional grammar,cat__edit_surface_D>G|PVC,-2.271357568790246,100.0
+G4,Full conditional grammar,cat__edit_surface_R>I|PVC,2.2679605805673813,100.0
+G4,Full conditional grammar,cat__edit_surface_N>G|PVC,2.267017209136935,100.0
+G4,Full conditional grammar,cat__edit_region_D>R|N-terminal residue,-2.259708779070587,100.0
+G4,Full conditional grammar,cat__edit_surface_W>C|PET,2.2578525573710375,100.0
+G4,Full conditional grammar,cat__edit_R>V,2.2576221455886514,100.0
+G4,Full conditional grammar,cat__edit_surface_W>G|PMMA,2.2553825306361257,100.0
+G4,Full conditional grammar,cat__edit_D>Y,-2.240446258794261,100.0
+G4,Full conditional grammar,cat__edit_surface_Y>L|PMMA,2.230335452467815,100.0
+G4,Full conditional grammar,cat__edit_surface_R>H|PMMA,-2.2222037949715245,100.0
+G4,Full conditional grammar,cat__edit_region_K>M|C-terminal residue,-2.2195436409225806,100.0
+G4,Full conditional grammar,cat__edit_surface_D>C|PVC,-2.2191300574850503,100.0
+G4,Full conditional grammar,cat__edit_surface_W>I|PVC,-2.2148060937771374,100.0
+G4,Full conditional grammar,cat__edit_surface_R>W|PET,2.2111445139901096,100.0
+G4,Full conditional grammar,cat__edit_surface_D>G|PET,-2.2101659550545,100.0
+G4,Full conditional grammar,cat__edit_surface_W>Q|PMMA,2.209694727805669,100.0
+G4,Full conditional grammar,cat__edit_surface_M>Y|PMMA,-2.199425454115276,100.0
+G4,Full conditional grammar,cat__edit_region_A>Y|C-terminal residue,-2.195648518380961,100.0
+G4,Full conditional grammar,cat__edit_surface_W>N|PMMA,2.1812191738059132,100.0
+G4,Full conditional grammar,cat__edit_D>F,-2.1660838365490522,100.0
+G4,Full conditional grammar,cat__edit_surface_R>Y|PVC,2.163324305578038,100.0
+G4,Full conditional grammar,cat__edit_region_W>T|N-terminal residue,2.1609649066658285,100.0
+G4,Full conditional grammar,cat__edit_surface_I>A|PMMA,-2.158887693448123,100.0
+G4,Full conditional grammar,cat__edit_surface_N>S|PVC,2.1587854809360816,100.0
+G4,Full conditional grammar,cat__edit_region_G>R|interior,-2.156932175527434,100.0
+G4,Full conditional grammar,cat__edit_region_W>L|N-terminal residue,2.1568203100990457,100.0
+G4,Full conditional grammar,cat__edit_region_W>V|N-terminal residue,2.147958048691707,100.0
+G4,Full conditional grammar,cat__edit_surface_R>Y|PMMA,-2.147856447784664,100.0
+G4,Full conditional grammar,cat__edit_surface_W>I|PET,2.145613216104377,100.0
+G4,Full conditional grammar,cat__edit_surface_M>N|PET,2.144884835921165,100.0
+G4,Full conditional grammar,cat__edit_region_D>K|N-terminal residue,-2.140940150583228,100.0
+G4,Full conditional grammar,cat__edit_surface_D>H|PVC,-2.133818725044065,100.0
+G4,Full conditional grammar,cat__edit_surface_R>Q|PP,2.1335927206652743,100.0
+G4,Full conditional grammar,cat__edit_surface_L>F|PP,-2.123973322176238,100.0
+G4,Full conditional grammar,cat__edit_surface_W>R|PET,2.118955414229978,100.0
+G4,Full conditional grammar,cat__edit_surface_W>D|PMMA,2.118492235249367,100.0
+G4,Full conditional grammar,cat__edit_W>F,2.114981492261946,100.0
+G4,Full conditional grammar,cat__edit_surface_R>S|PMMA,-2.105869536439492,100.0
+G4,Full conditional grammar,cat__edit_region_R>D|N-terminal residue,-2.1049702162326875,100.0
+G4,Full conditional grammar,cat__edit_R>N,2.1043930363922296,100.0
+G4,Full conditional grammar,cat__edit_region_M>I|C-terminal residue,-2.098189775942944,100.0
+G4,Full conditional grammar,cat__edit_surface_W>A|PET,2.0971158507639203,100.0
+G4,Full conditional grammar,cat__edit_surface_D>V|PET,-2.09517954306435,100.0
+G4,Full conditional grammar,cat__edit_A>H,-2.092579357366791,100.0
+G4,Full conditional grammar,cat__edit_surface_Y>R|PMMA,2.0881327803592113,100.0
+G4,Full conditional grammar,cat__edit_region_W>P|N-terminal residue,2.0851851500463097,100.0
+G4,Full conditional grammar,cat__edit_region_R>L|C-terminal residue,2.0824655309845386,100.0
+G4,Full conditional grammar,cat__edit_region_R>Y|N-terminal residue,-2.080856289516805,100.0
+G4,Full conditional grammar,cat__edit_surface_W>T|PMMA,2.0792518391310524,100.0
+G4,Full conditional grammar,cat__edit_surface_R>D|PP,2.0784459457657967,100.0
+G4,Full conditional grammar,cat__edit_region_M>F|C-terminal residue,-2.0763358181582707,100.0
+G4,Full conditional grammar,cat__edit_region_R>H|C-terminal residue,2.0737984071150595,100.0
+G4,Full conditional grammar,cat__edit_surface_K>Q|PET,-2.0722909607289064,100.0
+G4,Full conditional grammar,cat__edit_G>W,-2.0706813299962428,100.0
+G4,Full conditional grammar,cat__edit_surface_L>N|NYLON,2.0698906722542745,100.0
+G4,Full conditional grammar,cat__edit_region_T>W|N-terminal residue,-2.068116067402064,100.0
+G4,Full conditional grammar,cat__edit_surface_R>G|PMMA,-2.0671954088947273,100.0
+G4,Full conditional grammar,cat__edit_region_M>Y|N-terminal residue,2.065827638314076,100.0
+G4,Full conditional grammar,cat__edit_region_I>K|C-terminal residue,-2.0622880480244623,100.0
+G4,Full conditional grammar,cat__edit_surface_R>Y|PET,2.0561962006047683,100.0
+G4,Full conditional grammar,cat__edit_surface_W>C|PMMA,2.050240932374113,100.0
+G4,Full conditional grammar,cat__edit_surface_W>E|PMMA,2.046025269860611,100.0
+G4,Full conditional grammar,cat__edit_surface_I>H|PMMA,-2.040864632963809,100.0
+G4,Full conditional grammar,cat__edit_surface_L>A|PP,-2.0378963069320566,100.0
+G4,Full conditional grammar,cat__edit_surface_W>R|PVC,-2.0362950843306007,100.0
+G4,Full conditional grammar,cat__edit_region_M>E|N-terminal residue,2.033858408952135,100.0
+G4,Full conditional grammar,cat__edit_surface_R>L|PVC,2.0261458101590364,100.0
+G4,Full conditional grammar,cat__edit_surface_Y>W|PET,-2.024499346170012,100.0
+G4,Full conditional grammar,cat__edit_region_G>W|interior,-2.0200826367692737,100.0
+G4,Full conditional grammar,cat__edit_region_W>S|N-terminal residue,2.0095402646154317,100.0
+G4,Full conditional grammar,cat__edit_surface_I>E|PVC,2.0002684458225004,100.0
+G4,Full conditional grammar,cat__edit_F>G,1.9976742627821615,100.0
+G4,Full conditional grammar,cat__edit_F>S,1.991293087699545,100.0
+G4,Full conditional grammar,cat__edit_D>R,-1.9890698131649618,100.0
+G4,Full conditional grammar,cat__edit_F>D,1.988703815959034,100.0
+G4,Full conditional grammar,cat__edit_surface_N>A|PVC,1.9870896095455088,100.0
+G4,Full conditional grammar,cat__edit_surface_V>A|PMMA,-1.9851205389093827,100.0
+G4,Full conditional grammar,cat__edit_surface_L>R|PP,-1.9849243395795044,100.0
+G4,Full conditional grammar,cat__edit_surface_R>D|PMMA,-1.9753973406770162,100.0
+G4,Full conditional grammar,cat__edit_region_D>M|C-terminal residue,1.9729818910283912,100.0
+G4,Full conditional grammar,cat__edit_surface_R>C|PVC,1.971596878080154,100.0
+G4,Full conditional grammar,cat__edit_surface_S>R|PE,1.9697381860483596,100.0
+G4,Full conditional grammar,cat__edit_surface_F>A|PP,1.9691596837134062,100.0
+G4,Full conditional grammar,cat__edit_surface_F>G|PE,1.963942625091705,100.0
+G4,Full conditional grammar,cat__edit_surface_M>T|PET,1.9615037915237323,100.0
+G4,Full conditional grammar,cat__edit_R>Q,1.961096310990688,100.0
+G4,Full conditional grammar,cat__edit_surface_L>S|PP,-1.957022213084858,100.0
+G4,Full conditional grammar,cat__edit_region_R>Q|C-terminal residue,1.9562947708781293,100.0
+G4,Full conditional grammar,cat__edit_surface_I>A|PVC,1.95517634691449,100.0
+G4,Full conditional grammar,cat__edit_region_G>F|interior,-1.9520255771186195,100.0
+G4,Full conditional grammar,cat__edit_surface_R>W|PVC,1.9494758896473594,100.0
+G4,Full conditional grammar,cat__edit_surface_L>M|PP,-1.9481536964517485,100.0
+G4,Full conditional grammar,cat__edit_surface_V>H|PMMA,-1.9411636579271774,100.0
+G4,Full conditional grammar,cat__edit_surface_R>W|PE,-1.9392932203785687,100.0
+G4,Full conditional grammar,cat__edit_region_R>M|N-terminal residue,-1.9372661471430637,100.0
+G4,Full conditional grammar,cat__edit_surface_M>I|PET,1.9367005022414752,100.0
+G4,Full conditional grammar,cat__edit_region_M>R|N-terminal residue,1.9366517803203462,100.0

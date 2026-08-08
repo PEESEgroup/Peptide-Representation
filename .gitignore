@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.python_packages/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local runtime and logs
+logs/
+*.log
+.matplotlib/
+tmp/
+temp/
+
+# Model and cache artifacts (publish through a data repository)
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.safetensors
+cache/
+checkpoints/
+artifacts/
+runs/
+
+# Large data and molecular simulation outputs
+*.parquet
+*.xtc
+*.trr
+*.tpr
+*.edr
+*.cpt
+*.dcd
+*.nc
+*.tgz
+*.tar.gz
+*.zip
+
+# Generated figure binaries
+figures/**/plots/
+figures/**/panels/
+figures/**/final/*.png
+figures/**/final/*.pdf
+figures/**/final/*.svg
+

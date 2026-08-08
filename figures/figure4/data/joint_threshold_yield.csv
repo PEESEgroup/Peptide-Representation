@@ -1,0 +1,17 @@
+generator,threshold_z,success_count,n_equal,success_rate,yield_per_1000,ci_low,ci_high,interval
+Affinity-only GFlowNet,0.0,128,5032,0.025437201907790145,25.437201907790143,21.65639904610493,30.007949125596184,candidate bootstrap; descriptive because n_generation_seeds=1
+Affinity-only GFlowNet,0.5,18,5032,0.003577106518282989,3.577106518282989,2.1860095389507155,5.365659777424483,candidate bootstrap; descriptive because n_generation_seeds=1
+Affinity-only GFlowNet,1.0,4,5032,0.000794912559618442,0.794912559618442,0.1987281399046105,1.589825119236884,candidate bootstrap; descriptive because n_generation_seeds=1
+Affinity-only GFlowNet,1.5,0,5032,0.0,0.0,0.0,0.0,candidate bootstrap; descriptive because n_generation_seeds=1
+Response-profile GFlowNet,0.0,100,5032,0.01987281399046105,19.87281399046105,16.09697933227345,23.64864864864865,candidate bootstrap; descriptive because n_generation_seeds=1
+Response-profile GFlowNet,0.5,21,5032,0.0041732909379968205,4.17329093799682,2.3847376788553256,6.160572337042925,candidate bootstrap; descriptive because n_generation_seeds=1
+Response-profile GFlowNet,1.0,2,5032,0.000397456279809221,0.397456279809221,0.0,0.9936406995230523,candidate bootstrap; descriptive because n_generation_seeds=1
+Response-profile GFlowNet,1.5,1,5032,0.0001987281399046105,0.1987281399046105,0.0,0.5961844197138314,candidate bootstrap; descriptive because n_generation_seeds=1
+Calibrated response-profile GFlowNet,0.0,110,5032,0.021860095389507155,21.860095389507155,17.686804451510334,26.033386327503973,candidate bootstrap; descriptive because n_generation_seeds=1
+Calibrated response-profile GFlowNet,0.5,21,5032,0.0041732909379968205,4.17329093799682,2.583465818759936,5.961844197138316,candidate bootstrap; descriptive because n_generation_seeds=1
+Calibrated response-profile GFlowNet,1.0,3,5032,0.0005961844197138314,0.5961844197138314,0.0,1.1923688394276628,candidate bootstrap; descriptive because n_generation_seeds=1
+Calibrated response-profile GFlowNet,1.5,0,5032,0.0,0.0,0.0,0.0,candidate bootstrap; descriptive because n_generation_seeds=1
+CARGO-Flow,0.0,144,5032,0.028616852146263912,28.616852146263913,23.842408585055647,33.192567567567565,candidate bootstrap; descriptive because n_generation_seeds=1
+CARGO-Flow,0.5,59,5032,0.01172496025437202,11.72496025437202,8.744038155802862,14.904610492845787,candidate bootstrap; descriptive because n_generation_seeds=1
+CARGO-Flow,1.0,34,5032,0.006756756756756757,6.756756756756757,4.769475357710651,8.942766295707472,candidate bootstrap; descriptive because n_generation_seeds=1
+CARGO-Flow,1.5,23,5032,0.0045707472178060414,4.5707472178060415,2.9759538950715427,6.558028616852146,candidate bootstrap; descriptive because n_generation_seeds=1

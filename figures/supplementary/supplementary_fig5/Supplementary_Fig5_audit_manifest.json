@@ -1,0 +1,22 @@
+{
+  "checkpoint": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\best_train32_model_calibrated.pt",
+  "config": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\train32_config.json",
+  "metrics": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\full_test_overall_metrics_calibrated.csv",
+  "model_code": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\train_sequence_surface_baseline32_descriptor_aware_scmtp.py",
+  "base_code": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\train_sequence_surface_baseline19_cached_ablation.py",
+  "cache_checkpoint": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train17_v2_cached_stronger\\stage1_best_adapter.pt",
+  "cache_directory": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train17_v2_cached_stronger\\sequence_cache",
+  "downstream_parameters": 1342631,
+  "cache_only_parameters": 10077504,
+  "total_instantiated_parameters": 11420135,
+  "queries": 4,
+  "motif_dim": 96,
+  "motif_pool_dim": 160,
+  "surface_dim": 96,
+  "shared_dim": 192,
+  "global_dim": 320,
+  "max_sequence_length": 32,
+  "uncertainty_head": false,
+  "terminal_gate": false,
+  "score_tail_branches": true
+}

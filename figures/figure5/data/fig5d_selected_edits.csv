@@ -1,0 +1,769 @@
+sequence_id,sequence,target_surface,method_code,method,position,region,motif_id,from_aa,to_aa,edit,surrogate_predicted_delta,selection_rule,available_mutation_count,matched_random_pool_size
+matched_1,FHIFRMWEHHWR,PE,R0,Random matched,12,C-terminal residue,mixed,R,F,R>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_1,FHIFRMWEHHWR,PE,R1,Universal edit,7,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_1,FHIFRMWEHHWR,PE,R2,Surface-conditioned,7,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_1,FHIFRMWEHHWR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_1,FHIFRMWEHHWR,PET,R0,Random matched,12,C-terminal residue,mixed,R,F,R>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_1,FHIFRMWEHHWR,PET,R1,Universal edit,7,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_1,FHIFRMWEHHWR,PET,R2,Surface-conditioned,7,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_1,FHIFRMWEHHWR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_1,FHIFRMWEHHWR,PP,R0,Random matched,12,C-terminal residue,mixed,R,N,R>N,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_1,FHIFRMWEHHWR,PP,R1,Universal edit,7,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_1,FHIFRMWEHHWR,PP,R2,Surface-conditioned,7,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_1,FHIFRMWEHHWR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PE,R0,Random matched,6,interior,mixed,W,T,W>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_10,WHAHGWNRYMNV,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PE,R3,Conditional grammar,6,interior,mixed,W,G,W>G,8.841991487564904,maximum prediction from G4; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PET,R0,Random matched,1,N-terminal residue,mixed,W,D,W>D,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_10,WHAHGWNRYMNV,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PET,R3,Conditional grammar,1,N-terminal residue,mixed,W,N,W>N,10.680299415813352,maximum prediction from G4; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PP,R0,Random matched,1,N-terminal residue,mixed,W,G,W>G,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_10,WHAHGWNRYMNV,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_10,WHAHGWNRYMNV,PP,R3,Conditional grammar,1,N-terminal residue,mixed,W,T,W>T,6.9647591342988715,maximum prediction from G4; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PE,R0,Random matched,12,C-terminal residue,mixed,Y,C,Y>C,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_11,YTLEEGIYLSHY,PE,R1,Universal edit,11,interior,mixed,H,S,H>S,2.329812194735463,maximum prediction from G0; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PE,R2,Surface-conditioned,11,interior,mixed,H,S,H>S,2.3172013457541483,maximum prediction from G1; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PE,R3,Conditional grammar,12,C-terminal residue,mixed,Y,G,Y>G,2.9526519859955327,maximum prediction from G4; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PET,R0,Random matched,11,interior,mixed,H,D,H>D,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_11,YTLEEGIYLSHY,PET,R1,Universal edit,11,interior,mixed,H,S,H>S,2.329812194735463,maximum prediction from G0; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PET,R2,Surface-conditioned,11,interior,mixed,H,S,H>S,2.542732941999236,maximum prediction from G1; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PET,R3,Conditional grammar,11,interior,mixed,H,D,H>D,2.8215518856114583,maximum prediction from G4; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PP,R0,Random matched,7,interior,hydrophobic-rich,I,K,I>K,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_11,YTLEEGIYLSHY,PP,R1,Universal edit,11,interior,mixed,H,S,H>S,2.329812194735463,maximum prediction from G0; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PP,R2,Surface-conditioned,11,interior,mixed,H,S,H>S,2.056964972945331,maximum prediction from G1; training sequences only,228,
+matched_11,YTLEEGIYLSHY,PP,R3,Conditional grammar,7,interior,hydrophobic-rich,I,S,I>S,3.7137634136638056,maximum prediction from G4; training sequences only,228,
+matched_12,YNESQARHWWWL,PE,R0,Random matched,11,interior,aromatic-rich,W,P,W>P,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_12,YNESQARHWWWL,PE,R1,Universal edit,9,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_12,YNESQARHWWWL,PE,R2,Surface-conditioned,9,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_12,YNESQARHWWWL,PE,R3,Conditional grammar,9,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_12,YNESQARHWWWL,PET,R0,Random matched,11,interior,aromatic-rich,W,F,W>F,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_12,YNESQARHWWWL,PET,R1,Universal edit,9,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_12,YNESQARHWWWL,PET,R2,Surface-conditioned,9,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_12,YNESQARHWWWL,PET,R3,Conditional grammar,9,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_12,YNESQARHWWWL,PP,R0,Random matched,10,interior,aromatic-rich,W,F,W>F,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_12,YNESQARHWWWL,PP,R1,Universal edit,9,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_12,YNESQARHWWWL,PP,R2,Surface-conditioned,9,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_12,YNESQARHWWWL,PP,R3,Conditional grammar,9,interior,aromatic-rich,W,G,W>G,6.6242719227298,maximum prediction from G4; training sequences only,228,
+matched_13,WQRNMHWITEVW,PE,R0,Random matched,1,N-terminal residue,mixed,W,G,W>G,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_13,WQRNMHWITEVW,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_13,WQRNMHWITEVW,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_13,WQRNMHWITEVW,PE,R3,Conditional grammar,1,N-terminal residue,mixed,W,Q,W>Q,8.759373112936437,maximum prediction from G4; training sequences only,228,
+matched_13,WQRNMHWITEVW,PET,R0,Random matched,1,N-terminal residue,mixed,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_13,WQRNMHWITEVW,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_13,WQRNMHWITEVW,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_13,WQRNMHWITEVW,PET,R3,Conditional grammar,1,N-terminal residue,mixed,W,N,W>N,10.680299415813352,maximum prediction from G4; training sequences only,228,
+matched_13,WQRNMHWITEVW,PP,R0,Random matched,12,C-terminal residue,hydrophobic-rich,W,V,W>V,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_13,WQRNMHWITEVW,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_13,WQRNMHWITEVW,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_13,WQRNMHWITEVW,PP,R3,Conditional grammar,12,C-terminal residue,hydrophobic-rich,W,T,W>T,8.129633813147642,maximum prediction from G4; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PE,R0,Random matched,10,interior,aromatic-rich,W,N,W>N,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_14,WNGYHRRQHWYW,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PE,R3,Conditional grammar,10,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PET,R0,Random matched,10,interior,aromatic-rich,W,A,W>A,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_14,WNGYHRRQHWYW,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PET,R3,Conditional grammar,10,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PP,R0,Random matched,12,C-terminal residue,aromatic-rich,W,E,W>E,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_14,WNGYHRRQHWYW,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_14,WNGYHRRQHWYW,PP,R3,Conditional grammar,12,C-terminal residue,aromatic-rich,W,T,W>T,6.986919787224858,maximum prediction from G4; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PE,R0,Random matched,12,C-terminal residue,mixed,R,N,R>N,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_15,WQWWHSMHHRVR,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PET,R0,Random matched,12,C-terminal residue,mixed,R,F,R>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_15,WQWWHSMHHRVR,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PP,R0,Random matched,12,C-terminal residue,mixed,R,G,R>G,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_15,WQWWHSMHHRVR,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_15,WQWWHSMHHRVR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PE,R0,Random matched,12,C-terminal residue,mixed,R,H,R>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_16,WQWWMSMHHRVR,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PET,R0,Random matched,12,C-terminal residue,mixed,R,D,R>D,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_16,WQWWMSMHHRVR,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PP,R0,Random matched,12,C-terminal residue,mixed,R,P,R>P,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_16,WQWWMSMHHRVR,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_16,WQWWMSMHHRVR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PE,R0,Random matched,5,interior,hydrophobic-rich,M,K,M>K,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_17,QDTVMEGLTAYY,PE,R1,Universal edit,5,interior,hydrophobic-rich,M,S,M>S,3.6809063019333514,maximum prediction from G0; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PE,R2,Surface-conditioned,5,interior,hydrophobic-rich,M,S,M>S,3.6526991257135046,maximum prediction from G1; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PE,R3,Conditional grammar,5,interior,hydrophobic-rich,M,G,M>G,4.617569745116942,maximum prediction from G4; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PET,R0,Random matched,5,interior,hydrophobic-rich,M,H,M>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_17,QDTVMEGLTAYY,PET,R1,Universal edit,5,interior,hydrophobic-rich,M,S,M>S,3.6809063019333514,maximum prediction from G0; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PET,R2,Surface-conditioned,5,interior,hydrophobic-rich,M,S,M>S,3.8782307219585923,maximum prediction from G1; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PET,R3,Conditional grammar,5,interior,hydrophobic-rich,M,S,M>S,4.109876148722238,maximum prediction from G4; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PP,R0,Random matched,5,interior,hydrophobic-rich,M,K,M>K,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_17,QDTVMEGLTAYY,PP,R1,Universal edit,5,interior,hydrophobic-rich,M,S,M>S,3.6809063019333514,maximum prediction from G0; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PP,R2,Surface-conditioned,5,interior,hydrophobic-rich,M,S,M>S,3.392462752904687,maximum prediction from G1; training sequences only,228,
+matched_17,QDTVMEGLTAYY,PP,R3,Conditional grammar,5,interior,hydrophobic-rich,M,S,M>S,3.500579190214193,maximum prediction from G4; training sequences only,228,
+matched_18,GDWQWMHHETRR,PE,R0,Random matched,12,C-terminal residue,charged-rich,R,F,R>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_18,GDWQWMHHETRR,PE,R1,Universal edit,3,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_18,GDWQWMHHETRR,PE,R2,Surface-conditioned,3,interior,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_18,GDWQWMHHETRR,PE,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,G,R>G,9.714793841403655,maximum prediction from G4; training sequences only,228,
+matched_18,GDWQWMHHETRR,PET,R0,Random matched,12,C-terminal residue,charged-rich,R,P,R>P,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_18,GDWQWMHHETRR,PET,R1,Universal edit,3,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_18,GDWQWMHHETRR,PET,R2,Surface-conditioned,3,interior,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_18,GDWQWMHHETRR,PET,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,10.838427497625677,maximum prediction from G4; training sequences only,228,
+matched_18,GDWQWMHHETRR,PP,R0,Random matched,12,C-terminal residue,charged-rich,R,E,R>E,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_18,GDWQWMHHETRR,PP,R1,Universal edit,3,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_18,GDWQWMHHETRR,PP,R2,Surface-conditioned,3,interior,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_18,GDWQWMHHETRR,PP,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,9.961350181545322,maximum prediction from G4; training sequences only,228,
+matched_19,GDWLWMHHETRR,PE,R0,Random matched,12,C-terminal residue,charged-rich,R,H,R>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_19,GDWLWMHHETRR,PE,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_19,GDWLWMHHETRR,PE,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_19,GDWLWMHHETRR,PE,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,G,R>G,9.714793841403655,maximum prediction from G4; training sequences only,228,
+matched_19,GDWLWMHHETRR,PET,R0,Random matched,12,C-terminal residue,charged-rich,R,T,R>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_19,GDWLWMHHETRR,PET,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_19,GDWLWMHHETRR,PET,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_19,GDWLWMHHETRR,PET,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,10.838427497625677,maximum prediction from G4; training sequences only,228,
+matched_19,GDWLWMHHETRR,PP,R0,Random matched,12,C-terminal residue,charged-rich,R,F,R>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_19,GDWLWMHHETRR,PP,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_19,GDWLWMHHETRR,PP,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_19,GDWLWMHHETRR,PP,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,9.961350181545322,maximum prediction from G4; training sequences only,228,
+matched_2,WENGHHFWMYWK,PE,R0,Random matched,11,interior,aromatic-rich,W,C,W>C,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_2,WENGHHFWMYWK,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_2,WENGHHFWMYWK,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_2,WENGHHFWMYWK,PE,R3,Conditional grammar,8,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_2,WENGHHFWMYWK,PET,R0,Random matched,8,interior,aromatic-rich,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_2,WENGHHFWMYWK,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_2,WENGHHFWMYWK,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_2,WENGHHFWMYWK,PET,R3,Conditional grammar,8,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_2,WENGHHFWMYWK,PP,R0,Random matched,1,N-terminal residue,mixed,W,P,W>P,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_2,WENGHHFWMYWK,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_2,WENGHHFWMYWK,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_2,WENGHHFWMYWK,PP,R3,Conditional grammar,1,N-terminal residue,mixed,W,T,W>T,6.9647591342988715,maximum prediction from G4; training sequences only,228,
+matched_20,GDWWLMHHETRR,PE,R0,Random matched,12,C-terminal residue,charged-rich,R,Y,R>Y,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_20,GDWWLMHHETRR,PE,R1,Universal edit,3,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_20,GDWWLMHHETRR,PE,R2,Surface-conditioned,3,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_20,GDWWLMHHETRR,PE,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,G,R>G,9.714793841403655,maximum prediction from G4; training sequences only,228,
+matched_20,GDWWLMHHETRR,PET,R0,Random matched,4,interior,aromatic-rich,W,H,W>H,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_20,GDWWLMHHETRR,PET,R1,Universal edit,3,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_20,GDWWLMHHETRR,PET,R2,Surface-conditioned,3,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_20,GDWWLMHHETRR,PET,R3,Conditional grammar,3,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_20,GDWWLMHHETRR,PP,R0,Random matched,12,C-terminal residue,charged-rich,R,F,R>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_20,GDWWLMHHETRR,PP,R1,Universal edit,3,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_20,GDWWLMHHETRR,PP,R2,Surface-conditioned,3,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_20,GDWWLMHHETRR,PP,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,9.961350181545322,maximum prediction from G4; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PE,R0,Random matched,12,C-terminal residue,charged-rich,R,K,R>K,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_21,GTWWLMHHEDRR,PE,R1,Universal edit,3,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PE,R2,Surface-conditioned,3,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PE,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,G,R>G,9.714793841403655,maximum prediction from G4; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PET,R0,Random matched,3,interior,aromatic-rich,W,P,W>P,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_21,GTWWLMHHEDRR,PET,R1,Universal edit,3,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PET,R2,Surface-conditioned,3,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PET,R3,Conditional grammar,3,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PP,R0,Random matched,12,C-terminal residue,charged-rich,R,D,R>D,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_21,GTWWLMHHEDRR,PP,R1,Universal edit,3,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PP,R2,Surface-conditioned,3,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_21,GTWWLMHHEDRR,PP,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,9.961350181545322,maximum prediction from G4; training sequences only,228,
+matched_22,ETMESWGWTFMV,PE,R0,Random matched,6,interior,mixed,W,L,W>L,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_22,ETMESWGWTFMV,PE,R1,Universal edit,6,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_22,ETMESWGWTFMV,PE,R2,Surface-conditioned,6,interior,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_22,ETMESWGWTFMV,PE,R3,Conditional grammar,6,interior,mixed,W,G,W>G,8.841991487564904,maximum prediction from G4; training sequences only,228,
+matched_22,ETMESWGWTFMV,PET,R0,Random matched,8,interior,mixed,W,N,W>N,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_22,ETMESWGWTFMV,PET,R1,Universal edit,6,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_22,ETMESWGWTFMV,PET,R2,Surface-conditioned,6,interior,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_22,ETMESWGWTFMV,PET,R3,Conditional grammar,6,interior,mixed,W,S,W>S,9.747392320411294,maximum prediction from G4; training sequences only,228,
+matched_22,ETMESWGWTFMV,PP,R0,Random matched,6,interior,mixed,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_22,ETMESWGWTFMV,PP,R1,Universal edit,6,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_22,ETMESWGWTFMV,PP,R2,Surface-conditioned,6,interior,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_22,ETMESWGWTFMV,PP,R3,Conditional grammar,6,interior,mixed,W,G,W>G,6.393155578150073,maximum prediction from G4; training sequences only,228,
+matched_23,HWKTAERWMWHN,PE,R0,Random matched,8,interior,hydrophobic-rich,W,A,W>A,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_23,HWKTAERWMWHN,PE,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_23,HWKTAERWMWHN,PE,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_23,HWKTAERWMWHN,PE,R3,Conditional grammar,8,interior,hydrophobic-rich,W,G,W>G,8.634276291447511,maximum prediction from G4; training sequences only,228,
+matched_23,HWKTAERWMWHN,PET,R0,Random matched,8,interior,hydrophobic-rich,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_23,HWKTAERWMWHN,PET,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_23,HWKTAERWMWHN,PET,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_23,HWKTAERWMWHN,PET,R3,Conditional grammar,2,interior,charged-rich,W,S,W>S,9.43832223722133,maximum prediction from G4; training sequences only,228,
+matched_23,HWKTAERWMWHN,PP,R0,Random matched,2,interior,charged-rich,W,D,W>D,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_23,HWKTAERWMWHN,PP,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_23,HWKTAERWMWHN,PP,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_23,HWKTAERWMWHN,PP,R3,Conditional grammar,8,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PE,R0,Random matched,4,interior,mixed,W,M,W>M,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_24,MHSWHRNFWTMW,PE,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PE,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PE,R3,Conditional grammar,9,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PET,R0,Random matched,9,interior,aromatic-rich,W,E,W>E,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_24,MHSWHRNFWTMW,PET,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PET,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PET,R3,Conditional grammar,9,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PP,R0,Random matched,12,C-terminal residue,hydrophobic-rich,W,H,W>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_24,MHSWHRNFWTMW,PP,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PP,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_24,MHSWHRNFWTMW,PP,R3,Conditional grammar,12,C-terminal residue,hydrophobic-rich,W,T,W>T,8.129633813147642,maximum prediction from G4; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PE,R0,Random matched,7,interior,aromatic-rich,W,A,W>A,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_25,RHEWNWWHHLRM,PE,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PE,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PE,R3,Conditional grammar,6,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PET,R0,Random matched,7,interior,aromatic-rich,W,Q,W>Q,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_25,RHEWNWWHHLRM,PET,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PET,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PET,R3,Conditional grammar,6,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PP,R0,Random matched,11,interior,hydrophobic-rich,R,Q,R>Q,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_25,RHEWNWWHHLRM,PP,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PP,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_25,RHEWNWWHHLRM,PP,R3,Conditional grammar,11,interior,hydrophobic-rich,R,N,R>N,7.203567484200062,maximum prediction from G4; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PE,R0,Random matched,12,C-terminal residue,mixed,W,V,W>V,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_26,MWAWHQFLRHRW,PE,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PE,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PE,R3,Conditional grammar,12,C-terminal residue,mixed,W,G,W>G,8.707502959939589,maximum prediction from G4; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PET,R0,Random matched,12,C-terminal residue,mixed,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_26,MWAWHQFLRHRW,PET,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PET,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PET,R3,Conditional grammar,12,C-terminal residue,mixed,W,T,W>T,9.667429066631612,maximum prediction from G4; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PP,R0,Random matched,2,interior,hydrophobic-rich,W,Q,W>Q,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_26,MWAWHQFLRHRW,PP,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PP,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_26,MWAWHQFLRHRW,PP,R3,Conditional grammar,2,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PE,R0,Random matched,4,interior,charged-rich,W,Y,W>Y,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_27,HWHWKFMNQRIW,PE,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PE,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PE,R3,Conditional grammar,2,interior,charged-rich,W,G,W>G,8.614587423979279,maximum prediction from G4; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PET,R0,Random matched,4,interior,charged-rich,W,T,W>T,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_27,HWHWKFMNQRIW,PET,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PET,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PET,R3,Conditional grammar,2,interior,charged-rich,W,S,W>S,9.43832223722133,maximum prediction from G4; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PP,R0,Random matched,12,C-terminal residue,hydrophobic-rich,W,Y,W>Y,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_27,HWHWKFMNQRIW,PP,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PP,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_27,HWHWKFMNQRIW,PP,R3,Conditional grammar,12,C-terminal residue,hydrophobic-rich,W,T,W>T,8.129633813147642,maximum prediction from G4; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PE,R0,Random matched,5,interior,hydrophobic-rich,M,V,M>V,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_28,VGLIMYDSEQHS,PE,R1,Universal edit,5,interior,hydrophobic-rich,M,S,M>S,3.6809063019333514,maximum prediction from G0; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PE,R2,Surface-conditioned,5,interior,hydrophobic-rich,M,S,M>S,3.6526991257135046,maximum prediction from G1; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PE,R3,Conditional grammar,5,interior,hydrophobic-rich,M,G,M>G,4.617569745116942,maximum prediction from G4; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PET,R0,Random matched,5,interior,hydrophobic-rich,M,V,M>V,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_28,VGLIMYDSEQHS,PET,R1,Universal edit,5,interior,hydrophobic-rich,M,S,M>S,3.6809063019333514,maximum prediction from G0; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PET,R2,Surface-conditioned,5,interior,hydrophobic-rich,M,S,M>S,3.8782307219585923,maximum prediction from G1; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PET,R3,Conditional grammar,5,interior,hydrophobic-rich,M,S,M>S,4.109876148722238,maximum prediction from G4; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PP,R0,Random matched,4,interior,hydrophobic-rich,I,C,I>C,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_28,VGLIMYDSEQHS,PP,R1,Universal edit,5,interior,hydrophobic-rich,M,S,M>S,3.6809063019333514,maximum prediction from G0; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PP,R2,Surface-conditioned,5,interior,hydrophobic-rich,M,S,M>S,3.392462752904687,maximum prediction from G1; training sequences only,228,
+matched_28,VGLIMYDSEQHS,PP,R3,Conditional grammar,4,interior,hydrophobic-rich,I,S,I>S,3.7137634136638056,maximum prediction from G4; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PE,R0,Random matched,4,interior,aromatic-rich,W,M,W>M,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_29,QYYWWMWQHRGS,PE,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PE,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PE,R3,Conditional grammar,4,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PET,R0,Random matched,7,interior,hydrophobic-rich,W,A,W>A,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_29,QYYWWMWQHRGS,PET,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PET,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PET,R3,Conditional grammar,4,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PP,R0,Random matched,5,interior,aromatic-rich,W,H,W>H,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_29,QYYWWMWQHRGS,PP,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PP,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_29,QYYWWMWQHRGS,PP,R3,Conditional grammar,7,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PE,R0,Random matched,3,interior,hydrophobic-rich,W,S,W>S,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_3,DIWHMVHRSTRF,PE,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PE,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PE,R3,Conditional grammar,3,interior,hydrophobic-rich,W,G,W>G,8.634276291447511,maximum prediction from G4; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PET,R0,Random matched,3,interior,hydrophobic-rich,W,H,W>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_3,DIWHMVHRSTRF,PET,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PET,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PET,R3,Conditional grammar,3,interior,hydrophobic-rich,W,S,W>S,8.806592357359499,maximum prediction from G4; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PP,R0,Random matched,3,interior,hydrophobic-rich,W,A,W>A,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_3,DIWHMVHRSTRF,PP,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PP,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_3,DIWHMVHRSTRF,PP,R3,Conditional grammar,3,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PE,R0,Random matched,7,interior,hydrophobic-rich,W,C,W>C,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_30,QYLWFLWQQRGS,PE,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PE,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PE,R3,Conditional grammar,4,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PET,R0,Random matched,7,interior,hydrophobic-rich,W,N,W>N,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_30,QYLWFLWQQRGS,PET,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PET,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PET,R3,Conditional grammar,4,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PP,R0,Random matched,7,interior,hydrophobic-rich,W,I,W>I,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_30,QYLWFLWQQRGS,PP,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PP,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_30,QYLWFLWQQRGS,PP,R3,Conditional grammar,7,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PE,R0,Random matched,5,interior,aromatic-rich,F,T,F>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_31,RMQGFYQEMSHD,PE,R1,Universal edit,1,N-terminal residue,mixed,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,R,S,R>S,5.185233569706452,maximum prediction from G1; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PE,R3,Conditional grammar,5,interior,aromatic-rich,F,T,F>T,5.260357134529643,maximum prediction from G4; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PET,R0,Random matched,2,interior,mixed,M,C,M>C,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_31,RMQGFYQEMSHD,PET,R1,Universal edit,1,N-terminal residue,mixed,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,R,S,R>S,5.41076516595154,maximum prediction from G1; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PET,R3,Conditional grammar,2,interior,mixed,M,S,M>S,5.050676111774032,maximum prediction from G4; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PP,R0,Random matched,5,interior,aromatic-rich,F,M,F>M,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_31,RMQGFYQEMSHD,PP,R1,Universal edit,1,N-terminal residue,mixed,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,R,S,R>S,4.9249971968976345,maximum prediction from G1; training sequences only,228,
+matched_31,RMQGFYQEMSHD,PP,R3,Conditional grammar,5,interior,aromatic-rich,F,S,F>S,4.230480513703245,maximum prediction from G4; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PE,R0,Random matched,10,interior,aromatic-rich,F,W,F>W,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_32,SMQRTGTTYFAN,PE,R1,Universal edit,4,interior,polar-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PE,R2,Surface-conditioned,4,interior,polar-rich,R,S,R>S,5.185233569706452,maximum prediction from G1; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PE,R3,Conditional grammar,10,interior,aromatic-rich,F,T,F>T,5.260357134529643,maximum prediction from G4; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PET,R0,Random matched,4,interior,polar-rich,R,H,R>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_32,SMQRTGTTYFAN,PET,R1,Universal edit,4,interior,polar-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PET,R2,Surface-conditioned,4,interior,polar-rich,R,S,R>S,5.41076516595154,maximum prediction from G1; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PET,R3,Conditional grammar,4,interior,polar-rich,R,N,R>N,4.404010925640234,maximum prediction from G4; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PP,R0,Random matched,4,interior,polar-rich,R,H,R>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_32,SMQRTGTTYFAN,PP,R1,Universal edit,4,interior,polar-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PP,R2,Surface-conditioned,4,interior,polar-rich,R,S,R>S,4.9249971968976345,maximum prediction from G1; training sequences only,228,
+matched_32,SMQRTGTTYFAN,PP,R3,Conditional grammar,4,interior,polar-rich,R,N,R>N,6.661296808859364,maximum prediction from G4; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PE,R0,Random matched,8,interior,charged-rich,R,T,R>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_33,QTHGGHKRHNTL,PE,R1,Universal edit,8,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PE,R2,Surface-conditioned,8,interior,charged-rich,R,S,R>S,5.185233569706452,maximum prediction from G1; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PE,R3,Conditional grammar,8,interior,charged-rich,R,G,R>G,4.225859373413063,maximum prediction from G4; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PET,R0,Random matched,8,interior,charged-rich,R,A,R>A,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_33,QTHGGHKRHNTL,PET,R1,Universal edit,8,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PET,R2,Surface-conditioned,8,interior,charged-rich,R,S,R>S,5.41076516595154,maximum prediction from G1; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PET,R3,Conditional grammar,8,interior,charged-rich,R,N,R>N,5.273234751598737,maximum prediction from G4; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PP,R0,Random matched,8,interior,charged-rich,R,V,R>V,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_33,QTHGGHKRHNTL,PP,R1,Universal edit,8,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PP,R2,Surface-conditioned,8,interior,charged-rich,R,S,R>S,4.9249971968976345,maximum prediction from G1; training sequences only,228,
+matched_33,QTHGGHKRHNTL,PP,R3,Conditional grammar,8,interior,charged-rich,R,N,R>N,5.214465517289624,maximum prediction from G4; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PE,R0,Random matched,11,interior,aromatic-rich,W,I,W>I,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_34,EFEFWRRHQWWN,PE,R1,Universal edit,5,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PE,R2,Surface-conditioned,5,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PE,R3,Conditional grammar,5,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PET,R0,Random matched,5,interior,aromatic-rich,W,E,W>E,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_34,EFEFWRRHQWWN,PET,R1,Universal edit,5,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PET,R2,Surface-conditioned,5,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PET,R3,Conditional grammar,5,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PP,R0,Random matched,10,interior,aromatic-rich,W,S,W>S,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_34,EFEFWRRHQWWN,PP,R1,Universal edit,5,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PP,R2,Surface-conditioned,5,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_34,EFEFWRRHQWWN,PP,R3,Conditional grammar,5,interior,aromatic-rich,W,G,W>G,6.6242719227298,maximum prediction from G4; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PE,R0,Random matched,12,C-terminal residue,mixed,R,L,R>L,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_35,WFLYRNHWNHNR,PE,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PE,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PET,R0,Random matched,1,N-terminal residue,aromatic-rich,W,N,W>N,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_35,WFLYRNHWNHNR,PET,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PET,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PET,R3,Conditional grammar,1,N-terminal residue,aromatic-rich,W,N,W>N,11.829260553959479,maximum prediction from G4; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PP,R0,Random matched,12,C-terminal residue,mixed,R,C,R>C,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_35,WFLYRNHWNHNR,PP,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PP,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_35,WFLYRNHWNHNR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PE,R0,Random matched,12,C-terminal residue,mixed,R,F,R>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_36,WWHNNGRWQHLR,PE,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PE,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PET,R0,Random matched,1,N-terminal residue,aromatic-rich,W,I,W>I,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_36,WWHNNGRWQHLR,PET,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PET,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PET,R3,Conditional grammar,1,N-terminal residue,aromatic-rich,W,N,W>N,11.829260553959479,maximum prediction from G4; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PP,R0,Random matched,12,C-terminal residue,mixed,R,M,R>M,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_36,WWHNNGRWQHLR,PP,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PP,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_36,WWHNNGRWQHLR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PE,R0,Random matched,12,C-terminal residue,mixed,R,E,R>E,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_37,WHWWQMNTQRQR,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PET,R0,Random matched,12,C-terminal residue,mixed,R,C,R>C,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_37,WHWWQMNTQRQR,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PP,R0,Random matched,12,C-terminal residue,mixed,R,M,R>M,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_37,WHWWQMNTQRQR,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_37,WHWWQMNTQRQR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PE,R0,Random matched,7,interior,charged-rich,W,M,W>M,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_38,EFHWFRWRHNQW,PE,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PE,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PE,R3,Conditional grammar,4,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PET,R0,Random matched,4,interior,aromatic-rich,W,E,W>E,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_38,EFHWFRWRHNQW,PET,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PET,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PET,R3,Conditional grammar,4,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PP,R0,Random matched,12,C-terminal residue,mixed,W,K,W>K,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_38,EFHWFRWRHNQW,PP,R1,Universal edit,4,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PP,R2,Surface-conditioned,4,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_38,EFHWFRWRHNQW,PP,R3,Conditional grammar,12,C-terminal residue,mixed,W,T,W>T,6.7558034426451306,maximum prediction from G4; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PE,R0,Random matched,12,C-terminal residue,mixed,R,Q,R>Q,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_39,ILDMSQYQTDTR,PE,R1,Universal edit,12,C-terminal residue,mixed,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PE,R2,Surface-conditioned,12,C-terminal residue,mixed,R,S,R>S,5.185233569706452,maximum prediction from G1; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PET,R0,Random matched,12,C-terminal residue,mixed,R,T,R>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_39,ILDMSQYQTDTR,PET,R1,Universal edit,12,C-terminal residue,mixed,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PET,R2,Surface-conditioned,12,C-terminal residue,mixed,R,S,R>S,5.41076516595154,maximum prediction from G1; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PP,R0,Random matched,12,C-terminal residue,mixed,R,F,R>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_39,ILDMSQYQTDTR,PP,R1,Universal edit,12,C-terminal residue,mixed,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PP,R2,Surface-conditioned,12,C-terminal residue,mixed,R,S,R>S,4.9249971968976345,maximum prediction from G1; training sequences only,228,
+matched_39,ILDMSQYQTDTR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PE,R0,Random matched,1,N-terminal residue,mixed,W,Y,W>Y,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_4,WRHWHFFEQRWM,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PE,R3,Conditional grammar,1,N-terminal residue,mixed,W,Q,W>Q,8.759373112936437,maximum prediction from G4; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PET,R0,Random matched,1,N-terminal residue,mixed,W,I,W>I,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_4,WRHWHFFEQRWM,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PET,R3,Conditional grammar,1,N-terminal residue,mixed,W,N,W>N,10.680299415813352,maximum prediction from G4; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PP,R0,Random matched,11,interior,hydrophobic-rich,W,N,W>N,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_4,WRHWHFFEQRWM,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_4,WRHWHFFEQRWM,PP,R3,Conditional grammar,11,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PE,R0,Random matched,11,interior,hydrophobic-rich,W,H,W>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_40,QHMQYRQIRLWN,PE,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PE,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PE,R3,Conditional grammar,11,interior,hydrophobic-rich,W,G,W>G,8.634276291447511,maximum prediction from G4; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PET,R0,Random matched,11,interior,hydrophobic-rich,W,T,W>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_40,QHMQYRQIRLWN,PET,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PET,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PET,R3,Conditional grammar,11,interior,hydrophobic-rich,W,S,W>S,8.806592357359499,maximum prediction from G4; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PP,R0,Random matched,11,interior,hydrophobic-rich,W,C,W>C,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_40,QHMQYRQIRLWN,PP,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PP,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_40,QHMQYRQIRLWN,PP,R3,Conditional grammar,11,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PE,R0,Random matched,11,interior,hydrophobic-rich,W,C,W>C,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_41,QFMNYRQLRLWN,PE,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PE,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PE,R3,Conditional grammar,11,interior,hydrophobic-rich,W,G,W>G,8.634276291447511,maximum prediction from G4; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PET,R0,Random matched,11,interior,hydrophobic-rich,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_41,QFMNYRQLRLWN,PET,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PET,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PET,R3,Conditional grammar,11,interior,hydrophobic-rich,W,S,W>S,8.806592357359499,maximum prediction from G4; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PP,R0,Random matched,11,interior,hydrophobic-rich,W,E,W>E,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_41,QFMNYRQLRLWN,PP,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PP,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_41,QFMNYRQLRLWN,PP,R3,Conditional grammar,11,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PE,R0,Random matched,11,interior,hydrophobic-rich,W,G,W>G,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_42,NIMTYRQLRMWN,PE,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PE,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PE,R3,Conditional grammar,11,interior,hydrophobic-rich,W,G,W>G,8.634276291447511,maximum prediction from G4; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PET,R0,Random matched,11,interior,hydrophobic-rich,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_42,NIMTYRQLRMWN,PET,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PET,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PET,R3,Conditional grammar,11,interior,hydrophobic-rich,W,S,W>S,8.806592357359499,maximum prediction from G4; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PP,R0,Random matched,11,interior,hydrophobic-rich,W,H,W>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_42,NIMTYRQLRMWN,PP,R1,Universal edit,11,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PP,R2,Surface-conditioned,11,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_42,NIMTYRQLRMWN,PP,R3,Conditional grammar,11,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_43,TKRWTILNLMNN,PE,R0,Random matched,4,interior,mixed,W,F,W>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_43,TKRWTILNLMNN,PE,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_43,TKRWTILNLMNN,PE,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_43,TKRWTILNLMNN,PE,R3,Conditional grammar,4,interior,mixed,W,G,W>G,8.841991487564904,maximum prediction from G4; training sequences only,228,
+matched_43,TKRWTILNLMNN,PET,R0,Random matched,4,interior,mixed,W,D,W>D,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_43,TKRWTILNLMNN,PET,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_43,TKRWTILNLMNN,PET,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_43,TKRWTILNLMNN,PET,R3,Conditional grammar,4,interior,mixed,W,S,W>S,9.747392320411294,maximum prediction from G4; training sequences only,228,
+matched_43,TKRWTILNLMNN,PP,R0,Random matched,4,interior,mixed,W,H,W>H,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_43,TKRWTILNLMNN,PP,R1,Universal edit,4,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_43,TKRWTILNLMNN,PP,R2,Surface-conditioned,4,interior,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_43,TKRWTILNLMNN,PP,R3,Conditional grammar,4,interior,mixed,W,G,W>G,6.393155578150073,maximum prediction from G4; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PE,R0,Random matched,8,interior,polar-rich,R,T,R>T,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_44,QHRQTGNRNEEN,PE,R1,Universal edit,3,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PE,R2,Surface-conditioned,3,interior,charged-rich,R,S,R>S,5.185233569706452,maximum prediction from G1; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PE,R3,Conditional grammar,3,interior,charged-rich,R,G,R>G,4.225859373413063,maximum prediction from G4; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PET,R0,Random matched,3,interior,charged-rich,R,E,R>E,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_44,QHRQTGNRNEEN,PET,R1,Universal edit,3,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PET,R2,Surface-conditioned,3,interior,charged-rich,R,S,R>S,5.41076516595154,maximum prediction from G1; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PET,R3,Conditional grammar,3,interior,charged-rich,R,N,R>N,5.273234751598737,maximum prediction from G4; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PP,R0,Random matched,8,interior,polar-rich,R,K,R>K,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_44,QHRQTGNRNEEN,PP,R1,Universal edit,3,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PP,R2,Surface-conditioned,3,interior,charged-rich,R,S,R>S,4.9249971968976345,maximum prediction from G1; training sequences only,228,
+matched_44,QHRQTGNRNEEN,PP,R3,Conditional grammar,8,interior,polar-rich,R,N,R>N,6.661296808859364,maximum prediction from G4; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PE,R0,Random matched,4,interior,aromatic-rich,W,G,W>G,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_45,NWTWFRWMHRHF,PE,R1,Universal edit,2,interior,polar-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PE,R2,Surface-conditioned,2,interior,polar-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PE,R3,Conditional grammar,4,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PET,R0,Random matched,7,interior,hydrophobic-rich,W,Q,W>Q,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_45,NWTWFRWMHRHF,PET,R1,Universal edit,2,interior,polar-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PET,R2,Surface-conditioned,2,interior,polar-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PET,R3,Conditional grammar,4,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PP,R0,Random matched,7,interior,hydrophobic-rich,W,G,W>G,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_45,NWTWFRWMHRHF,PP,R1,Universal edit,2,interior,polar-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PP,R2,Surface-conditioned,2,interior,polar-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_45,NWTWFRWMHRHF,PP,R3,Conditional grammar,7,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PE,R0,Random matched,2,interior,mixed,W,C,W>C,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_46,GWHMHQWRNFLW,PE,R1,Universal edit,2,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PE,R2,Surface-conditioned,2,interior,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PE,R3,Conditional grammar,2,interior,mixed,W,G,W>G,8.841991487564904,maximum prediction from G4; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PET,R0,Random matched,2,interior,mixed,W,D,W>D,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_46,GWHMHQWRNFLW,PET,R1,Universal edit,2,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PET,R2,Surface-conditioned,2,interior,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PET,R3,Conditional grammar,2,interior,mixed,W,S,W>S,9.747392320411294,maximum prediction from G4; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PP,R0,Random matched,12,C-terminal residue,hydrophobic-rich,W,F,W>F,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_46,GWHMHQWRNFLW,PP,R1,Universal edit,2,interior,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PP,R2,Surface-conditioned,2,interior,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_46,GWHMHQWRNFLW,PP,R3,Conditional grammar,12,C-terminal residue,hydrophobic-rich,W,T,W>T,8.129633813147642,maximum prediction from G4; training sequences only,228,
+matched_47,YHFHWFWERFNR,PE,R0,Random matched,12,C-terminal residue,mixed,R,Y,R>Y,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_47,YHFHWFWERFNR,PE,R1,Universal edit,5,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_47,YHFHWFWERFNR,PE,R2,Surface-conditioned,5,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_47,YHFHWFWERFNR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_47,YHFHWFWERFNR,PET,R0,Random matched,12,C-terminal residue,mixed,R,K,R>K,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_47,YHFHWFWERFNR,PET,R1,Universal edit,5,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_47,YHFHWFWERFNR,PET,R2,Surface-conditioned,5,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_47,YHFHWFWERFNR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_47,YHFHWFWERFNR,PP,R0,Random matched,12,C-terminal residue,mixed,R,G,R>G,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_47,YHFHWFWERFNR,PP,R1,Universal edit,5,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_47,YHFHWFWERFNR,PP,R2,Surface-conditioned,5,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_47,YHFHWFWERFNR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PE,R0,Random matched,12,C-terminal residue,charged-rich,R,V,R>V,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_48,WFFWHNWHQYRR,PE,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PE,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PE,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,G,R>G,9.714793841403655,maximum prediction from G4; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PET,R0,Random matched,1,N-terminal residue,aromatic-rich,W,M,W>M,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_48,WFFWHNWHQYRR,PET,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PET,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PET,R3,Conditional grammar,1,N-terminal residue,aromatic-rich,W,N,W>N,11.829260553959479,maximum prediction from G4; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PP,R0,Random matched,12,C-terminal residue,charged-rich,R,Q,R>Q,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_48,WFFWHNWHQYRR,PP,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PP,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_48,WFFWHNWHQYRR,PP,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,9.961350181545322,maximum prediction from G4; training sequences only,228,
+matched_49,WFFWENWHQYRR,PE,R0,Random matched,12,C-terminal residue,charged-rich,R,M,R>M,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_49,WFFWENWHQYRR,PE,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_49,WFFWENWHQYRR,PE,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_49,WFFWENWHQYRR,PE,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,G,R>G,9.714793841403655,maximum prediction from G4; training sequences only,228,
+matched_49,WFFWENWHQYRR,PET,R0,Random matched,1,N-terminal residue,aromatic-rich,W,M,W>M,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_49,WFFWENWHQYRR,PET,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_49,WFFWENWHQYRR,PET,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_49,WFFWENWHQYRR,PET,R3,Conditional grammar,1,N-terminal residue,aromatic-rich,W,N,W>N,11.829260553959479,maximum prediction from G4; training sequences only,228,
+matched_49,WFFWENWHQYRR,PP,R0,Random matched,12,C-terminal residue,charged-rich,R,L,R>L,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_49,WFFWENWHQYRR,PP,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_49,WFFWENWHQYRR,PP,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_49,WFFWENWHQYRR,PP,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,9.961350181545322,maximum prediction from G4; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PE,R0,Random matched,12,C-terminal residue,mixed,R,S,R>S,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_5,WMWWQHDLHRYR,PE,R1,Universal edit,1,N-terminal residue,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PE,R2,Surface-conditioned,1,N-terminal residue,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PET,R0,Random matched,12,C-terminal residue,mixed,R,P,R>P,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_5,WMWWQHDLHRYR,PET,R1,Universal edit,1,N-terminal residue,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PET,R2,Surface-conditioned,1,N-terminal residue,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PP,R0,Random matched,12,C-terminal residue,mixed,R,S,R>S,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_5,WMWWQHDLHRYR,PP,R1,Universal edit,1,N-terminal residue,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PP,R2,Surface-conditioned,1,N-terminal residue,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_5,WMWWQHDLHRYR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_50,EKGTHQADNQTA,PE,R0,Random matched,2,interior,charged-rich,K,V,K>V,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_50,EKGTHQADNQTA,PE,R1,Universal edit,5,interior,polar-rich,H,S,H>S,2.329812194735463,maximum prediction from G0; training sequences only,228,
+matched_50,EKGTHQADNQTA,PE,R2,Surface-conditioned,5,interior,polar-rich,H,S,H>S,2.3172013457541483,maximum prediction from G1; training sequences only,228,
+matched_50,EKGTHQADNQTA,PE,R3,Conditional grammar,2,interior,charged-rich,K,G,K>G,2.6475118558655995,maximum prediction from G4; training sequences only,228,
+matched_50,EKGTHQADNQTA,PET,R0,Random matched,4,interior,mixed,T,V,T>V,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_50,EKGTHQADNQTA,PET,R1,Universal edit,5,interior,polar-rich,H,S,H>S,2.329812194735463,maximum prediction from G0; training sequences only,228,
+matched_50,EKGTHQADNQTA,PET,R2,Surface-conditioned,5,interior,polar-rich,H,S,H>S,2.542732941999236,maximum prediction from G1; training sequences only,228,
+matched_50,EKGTHQADNQTA,PET,R3,Conditional grammar,4,interior,mixed,T,N,T>N,1.76958398167193,maximum prediction from G4; training sequences only,228,
+matched_50,EKGTHQADNQTA,PP,R0,Random matched,5,interior,polar-rich,H,N,H>N,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_50,EKGTHQADNQTA,PP,R1,Universal edit,5,interior,polar-rich,H,S,H>S,2.329812194735463,maximum prediction from G0; training sequences only,228,
+matched_50,EKGTHQADNQTA,PP,R2,Surface-conditioned,5,interior,polar-rich,H,S,H>S,2.056964972945331,maximum prediction from G1; training sequences only,228,
+matched_50,EKGTHQADNQTA,PP,R3,Conditional grammar,5,interior,polar-rich,H,N,H>N,2.459918761827967,maximum prediction from G4; training sequences only,228,
+matched_51,RWIHRINSHLWW,PE,R0,Random matched,11,interior,aromatic-rich,W,D,W>D,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_51,RWIHRINSHLWW,PE,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_51,RWIHRINSHLWW,PE,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_51,RWIHRINSHLWW,PE,R3,Conditional grammar,11,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_51,RWIHRINSHLWW,PET,R0,Random matched,2,interior,hydrophobic-rich,W,M,W>M,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_51,RWIHRINSHLWW,PET,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_51,RWIHRINSHLWW,PET,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_51,RWIHRINSHLWW,PET,R3,Conditional grammar,11,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_51,RWIHRINSHLWW,PP,R0,Random matched,11,interior,aromatic-rich,W,Q,W>Q,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_51,RWIHRINSHLWW,PP,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_51,RWIHRINSHLWW,PP,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_51,RWIHRINSHLWW,PP,R3,Conditional grammar,2,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PE,R0,Random matched,2,interior,hydrophobic-rich,W,I,W>I,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_52,RWIHRNNSHLWW,PE,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PE,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PE,R3,Conditional grammar,11,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PET,R0,Random matched,11,interior,aromatic-rich,W,G,W>G,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_52,RWIHRNNSHLWW,PET,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PET,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PET,R3,Conditional grammar,11,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PP,R0,Random matched,2,interior,hydrophobic-rich,W,G,W>G,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_52,RWIHRNNSHLWW,PP,R1,Universal edit,2,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PP,R2,Surface-conditioned,2,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_52,RWIHRNNSHLWW,PP,R3,Conditional grammar,2,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PE,R0,Random matched,12,C-terminal residue,mixed,R,L,R>L,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_53,TTWMWEMWQDFR,PE,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PE,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PET,R0,Random matched,12,C-terminal residue,mixed,R,W,R>W,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_53,TTWMWEMWQDFR,PET,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PET,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PP,R0,Random matched,12,C-terminal residue,mixed,R,K,R>K,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_53,TTWMWEMWQDFR,PP,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PP,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_53,TTWMWEMWQDFR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PE,R0,Random matched,12,C-terminal residue,mixed,R,W,R>W,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_54,TTWMWEMWFDQR,PE,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PE,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PET,R0,Random matched,12,C-terminal residue,mixed,R,G,R>G,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_54,TTWMWEMWFDQR,PET,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PET,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PP,R0,Random matched,12,C-terminal residue,mixed,R,T,R>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_54,TTWMWEMWFDQR,PP,R1,Universal edit,3,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PP,R2,Surface-conditioned,3,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_54,TTWMWEMWFDQR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PE,R0,Random matched,4,interior,hydrophobic-rich,W,P,W>P,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_55,AFMWNWRQSWRY,PE,R1,Universal edit,4,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PE,R2,Surface-conditioned,4,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PE,R3,Conditional grammar,6,interior,mixed,W,G,W>G,8.841991487564904,maximum prediction from G4; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PET,R0,Random matched,4,interior,hydrophobic-rich,W,I,W>I,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_55,AFMWNWRQSWRY,PET,R1,Universal edit,4,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PET,R2,Surface-conditioned,4,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PET,R3,Conditional grammar,6,interior,mixed,W,S,W>S,9.747392320411294,maximum prediction from G4; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PP,R0,Random matched,6,interior,mixed,W,C,W>C,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_55,AFMWNWRQSWRY,PP,R1,Universal edit,4,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PP,R2,Surface-conditioned,4,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_55,AFMWNWRQSWRY,PP,R3,Conditional grammar,4,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PE,R0,Random matched,7,interior,aromatic-rich,W,C,W>C,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_56,FFQQRQWWMWHG,PE,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PE,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PE,R3,Conditional grammar,7,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PET,R0,Random matched,8,interior,aromatic-rich,W,K,W>K,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_56,FFQQRQWWMWHG,PET,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PET,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PET,R3,Conditional grammar,7,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PP,R0,Random matched,8,interior,aromatic-rich,W,N,W>N,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_56,FFQQRQWWMWHG,PP,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PP,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_56,FFQQRQWWMWHG,PP,R3,Conditional grammar,10,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_57,WFLSRQWWNESY,PE,R0,Random matched,7,interior,aromatic-rich,W,G,W>G,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_57,WFLSRQWWNESY,PE,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_57,WFLSRQWWNESY,PE,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_57,WFLSRQWWNESY,PE,R3,Conditional grammar,7,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_57,WFLSRQWWNESY,PET,R0,Random matched,1,N-terminal residue,aromatic-rich,W,C,W>C,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_57,WFLSRQWWNESY,PET,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_57,WFLSRQWWNESY,PET,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_57,WFLSRQWWNESY,PET,R3,Conditional grammar,1,N-terminal residue,aromatic-rich,W,N,W>N,11.829260553959479,maximum prediction from G4; training sequences only,228,
+matched_57,WFLSRQWWNESY,PP,R0,Random matched,1,N-terminal residue,aromatic-rich,W,N,W>N,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_57,WFLSRQWWNESY,PP,R1,Universal edit,1,N-terminal residue,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_57,WFLSRQWWNESY,PP,R2,Surface-conditioned,1,N-terminal residue,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_57,WFLSRQWWNESY,PP,R3,Conditional grammar,1,N-terminal residue,aromatic-rich,W,T,W>T,7.195875478878599,maximum prediction from G4; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PE,R0,Random matched,8,interior,charged-rich,R,W,R>W,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_58,DYHEGQGRHNAV,PE,R1,Universal edit,8,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PE,R2,Surface-conditioned,8,interior,charged-rich,R,S,R>S,5.185233569706452,maximum prediction from G1; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PE,R3,Conditional grammar,8,interior,charged-rich,R,G,R>G,4.225859373413063,maximum prediction from G4; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PET,R0,Random matched,8,interior,charged-rich,R,T,R>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_58,DYHEGQGRHNAV,PET,R1,Universal edit,8,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PET,R2,Surface-conditioned,8,interior,charged-rich,R,S,R>S,5.41076516595154,maximum prediction from G1; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PET,R3,Conditional grammar,8,interior,charged-rich,R,N,R>N,5.273234751598737,maximum prediction from G4; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PP,R0,Random matched,8,interior,charged-rich,R,Q,R>Q,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_58,DYHEGQGRHNAV,PP,R1,Universal edit,8,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PP,R2,Surface-conditioned,8,interior,charged-rich,R,S,R>S,4.9249971968976345,maximum prediction from G1; training sequences only,228,
+matched_58,DYHEGQGRHNAV,PP,R3,Conditional grammar,8,interior,charged-rich,R,N,R>N,5.214465517289624,maximum prediction from G4; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PE,R0,Random matched,6,interior,polar-rich,W,S,W>S,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_59,RWRTQWTWQQYM,PE,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PE,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PE,R3,Conditional grammar,2,interior,charged-rich,W,G,W>G,8.614587423979279,maximum prediction from G4; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PET,R0,Random matched,2,interior,charged-rich,W,Q,W>Q,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_59,RWRTQWTWQQYM,PET,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PET,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PET,R3,Conditional grammar,2,interior,charged-rich,W,S,W>S,9.43832223722133,maximum prediction from G4; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PP,R0,Random matched,6,interior,polar-rich,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_59,RWRTQWTWQQYM,PP,R1,Universal edit,2,interior,charged-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PP,R2,Surface-conditioned,2,interior,charged-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_59,RWRTQWTWQQYM,PP,R3,Conditional grammar,6,interior,polar-rich,W,G,W>G,7.224715273311885,maximum prediction from G4; training sequences only,228,
+matched_6,SVAQGENGTSEN,PE,R0,Random matched,11,interior,polar-rich,E,H,E>H,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_6,SVAQGENGTSEN,PE,R1,Universal edit,4,interior,mixed,Q,S,Q>S,1.4285900468764374,maximum prediction from G0; training sequences only,228,
+matched_6,SVAQGENGTSEN,PE,R2,Surface-conditioned,4,interior,mixed,Q,S,Q>S,1.3901783063597286,maximum prediction from G1; training sequences only,228,
+matched_6,SVAQGENGTSEN,PE,R3,Conditional grammar,6,interior,mixed,E,D,E>D,2.8867786661100245,maximum prediction from G4; training sequences only,228,
+matched_6,SVAQGENGTSEN,PET,R0,Random matched,12,C-terminal residue,mixed,N,A,N>A,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_6,SVAQGENGTSEN,PET,R1,Universal edit,4,interior,mixed,Q,S,Q>S,1.4285900468764374,maximum prediction from G0; training sequences only,228,
+matched_6,SVAQGENGTSEN,PET,R2,Surface-conditioned,4,interior,mixed,Q,S,Q>S,1.6157099026048165,maximum prediction from G1; training sequences only,228,
+matched_6,SVAQGENGTSEN,PET,R3,Conditional grammar,12,C-terminal residue,mixed,N,D,N>D,2.2377897572030996,maximum prediction from G4; training sequences only,228,
+matched_6,SVAQGENGTSEN,PP,R0,Random matched,11,interior,polar-rich,E,N,E>N,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_6,SVAQGENGTSEN,PP,R1,Universal edit,4,interior,mixed,Q,S,Q>S,1.4285900468764374,maximum prediction from G0; training sequences only,228,
+matched_6,SVAQGENGTSEN,PP,R2,Surface-conditioned,4,interior,mixed,Q,S,Q>S,1.1299419335509113,maximum prediction from G1; training sequences only,228,
+matched_6,SVAQGENGTSEN,PP,R3,Conditional grammar,11,interior,polar-rich,E,D,E>D,2.80469668809888,maximum prediction from G4; training sequences only,228,
+matched_60,TAHLLERWANDL,PE,R0,Random matched,8,interior,hydrophobic-rich,W,K,W>K,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_60,TAHLLERWANDL,PE,R1,Universal edit,8,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_60,TAHLLERWANDL,PE,R2,Surface-conditioned,8,interior,hydrophobic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_60,TAHLLERWANDL,PE,R3,Conditional grammar,8,interior,hydrophobic-rich,W,G,W>G,8.634276291447511,maximum prediction from G4; training sequences only,228,
+matched_60,TAHLLERWANDL,PET,R0,Random matched,8,interior,hydrophobic-rich,W,L,W>L,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_60,TAHLLERWANDL,PET,R1,Universal edit,8,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_60,TAHLLERWANDL,PET,R2,Surface-conditioned,8,interior,hydrophobic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_60,TAHLLERWANDL,PET,R3,Conditional grammar,8,interior,hydrophobic-rich,W,S,W>S,8.806592357359499,maximum prediction from G4; training sequences only,228,
+matched_60,TAHLLERWANDL,PP,R0,Random matched,8,interior,hydrophobic-rich,W,M,W>M,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_60,TAHLLERWANDL,PP,R1,Universal edit,8,interior,hydrophobic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_60,TAHLLERWANDL,PP,R2,Surface-conditioned,8,interior,hydrophobic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_60,TAHLLERWANDL,PP,R3,Conditional grammar,8,interior,hydrophobic-rich,W,G,W>G,7.766985948652583,maximum prediction from G4; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PE,R0,Random matched,8,interior,aromatic-rich,W,I,W>I,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_61,HTTFLQWWMGRD,PE,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PE,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PE,R3,Conditional grammar,7,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PET,R0,Random matched,8,interior,aromatic-rich,W,V,W>V,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_61,HTTFLQWWMGRD,PET,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PET,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PET,R3,Conditional grammar,7,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PP,R0,Random matched,7,interior,aromatic-rich,W,L,W>L,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_61,HTTFLQWWMGRD,PP,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PP,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_61,HTTFLQWWMGRD,PP,R3,Conditional grammar,7,interior,aromatic-rich,W,G,W>G,6.6242719227298,maximum prediction from G4; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PE,R0,Random matched,7,interior,aromatic-rich,W,T,W>T,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_62,HTTFIQWWMGRD,PE,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PE,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PE,R3,Conditional grammar,7,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PET,R0,Random matched,8,interior,aromatic-rich,W,N,W>N,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_62,HTTFIQWWMGRD,PET,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PET,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PET,R3,Conditional grammar,7,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PP,R0,Random matched,8,interior,aromatic-rich,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,38.0
+matched_62,HTTFIQWWMGRD,PP,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PP,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_62,HTTFIQWWMGRD,PP,R3,Conditional grammar,7,interior,aromatic-rich,W,G,W>G,6.6242719227298,maximum prediction from G4; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PE,R0,Random matched,12,C-terminal residue,mixed,R,S,R>S,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_63,YHSRLFWWTWNR,PE,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PE,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PE,R3,Conditional grammar,12,C-terminal residue,mixed,R,G,R>G,9.942197904989278,maximum prediction from G4; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PET,R0,Random matched,12,C-terminal residue,mixed,R,T,R>T,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_63,YHSRLFWWTWNR,PET,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PET,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PET,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,11.147497580815639,maximum prediction from G4; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PP,R0,Random matched,12,C-terminal residue,mixed,R,C,R>C,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_63,YHSRLFWWTWNR,PP,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PP,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_63,YHSRLFWWTWNR,PP,R3,Conditional grammar,12,C-terminal residue,mixed,R,S,R>S,10.576621777953251,maximum prediction from G4; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PE,R0,Random matched,12,C-terminal residue,charged-rich,R,W,R>W,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_64,YHSNLFWWTWRR,PE,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PE,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PE,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,G,R>G,9.714793841403655,maximum prediction from G4; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PET,R0,Random matched,10,interior,mixed,W,S,W>S,,"random among edits matched to grammar-selected original residue, region and target",228,57.0
+matched_64,YHSNLFWWTWRR,PET,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PET,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PET,R3,Conditional grammar,7,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PP,R0,Random matched,12,C-terminal residue,charged-rich,R,G,R>G,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_64,YHSNLFWWTWRR,PP,R1,Universal edit,7,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PP,R2,Surface-conditioned,7,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_64,YHSNLFWWTWRR,PP,R3,Conditional grammar,12,C-terminal residue,charged-rich,R,S,R>S,9.961350181545322,maximum prediction from G4; training sequences only,228,
+matched_7,LRHSGAVESGVK,PE,R0,Random matched,12,C-terminal residue,mixed,K,V,K>V,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_7,LRHSGAVESGVK,PE,R1,Universal edit,2,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_7,LRHSGAVESGVK,PE,R2,Surface-conditioned,2,interior,charged-rich,R,S,R>S,5.185233569706452,maximum prediction from G1; training sequences only,228,
+matched_7,LRHSGAVESGVK,PE,R3,Conditional grammar,12,C-terminal residue,mixed,K,D,K>D,5.840508979945469,maximum prediction from G4; training sequences only,228,
+matched_7,LRHSGAVESGVK,PET,R0,Random matched,2,interior,charged-rich,R,L,R>L,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_7,LRHSGAVESGVK,PET,R1,Universal edit,2,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_7,LRHSGAVESGVK,PET,R2,Surface-conditioned,2,interior,charged-rich,R,S,R>S,5.41076516595154,maximum prediction from G1; training sequences only,228,
+matched_7,LRHSGAVESGVK,PET,R3,Conditional grammar,2,interior,charged-rich,R,N,R>N,5.273234751598737,maximum prediction from G4; training sequences only,228,
+matched_7,LRHSGAVESGVK,PP,R0,Random matched,2,interior,charged-rich,R,S,R>S,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_7,LRHSGAVESGVK,PP,R1,Universal edit,2,interior,charged-rich,R,S,R>S,5.223565563985087,maximum prediction from G0; training sequences only,228,
+matched_7,LRHSGAVESGVK,PP,R2,Surface-conditioned,2,interior,charged-rich,R,S,R>S,4.9249971968976345,maximum prediction from G1; training sequences only,228,
+matched_7,LRHSGAVESGVK,PP,R3,Conditional grammar,2,interior,charged-rich,R,N,R>N,5.214465517289624,maximum prediction from G4; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PE,R0,Random matched,2,interior,aromatic-rich,W,S,W>S,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_8,QWYKFLHHGMRW,PE,R1,Universal edit,2,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PE,R2,Surface-conditioned,2,interior,aromatic-rich,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PE,R3,Conditional grammar,2,interior,aromatic-rich,W,G,W>G,8.857084557516082,maximum prediction from G4; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PET,R0,Random matched,2,interior,aromatic-rich,W,I,W>I,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_8,QWYKFLHHGMRW,PET,R1,Universal edit,2,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PET,R2,Surface-conditioned,2,interior,aromatic-rich,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PET,R3,Conditional grammar,2,interior,aromatic-rich,W,S,W>S,10.89635345855742,maximum prediction from G4; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PP,R0,Random matched,11,interior,hydrophobic-rich,R,L,R>L,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_8,QWYKFLHHGMRW,PP,R1,Universal edit,2,interior,aromatic-rich,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PP,R2,Surface-conditioned,2,interior,aromatic-rich,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_8,QWYKFLHHGMRW,PP,R3,Conditional grammar,11,interior,hydrophobic-rich,R,N,R>N,7.203567484200062,maximum prediction from G4; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PE,R0,Random matched,6,interior,mixed,W,R,W>R,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_9,WHTHGWNRYMNV,PE,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PE,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.873687749244324,maximum prediction from G1; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PE,R3,Conditional grammar,6,interior,mixed,W,G,W>G,8.841991487564904,maximum prediction from G4; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PET,R0,Random matched,1,N-terminal residue,mixed,W,P,W>P,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_9,WHTHGWNRYMNV,PET,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PET,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,8.099219345489413,maximum prediction from G1; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PET,R3,Conditional grammar,1,N-terminal residue,mixed,W,N,W>N,10.680299415813352,maximum prediction from G4; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PP,R0,Random matched,1,N-terminal residue,mixed,W,Q,W>Q,,"random among edits matched to grammar-selected original residue, region and target",228,19.0
+matched_9,WHTHGWNRYMNV,PP,R1,Universal edit,1,N-terminal residue,mixed,W,G,W>G,7.911188041514402,maximum prediction from G0; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PP,R2,Surface-conditioned,1,N-terminal residue,mixed,W,G,W>G,7.613451376435506,maximum prediction from G1; training sequences only,228,
+matched_9,WHTHGWNRYMNV,PP,R3,Conditional grammar,1,N-terminal residue,mixed,W,T,W>T,6.9647591342988715,maximum prediction from G4; training sequences only,228,

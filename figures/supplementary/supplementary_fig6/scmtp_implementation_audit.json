@@ -1,0 +1,34 @@
+{
+  "checkpoint": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\best_train32_model_calibrated.pt",
+  "configuration": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\train32_config.json",
+  "residue_representation_dimension": 96,
+  "cached_global_dimension": 320,
+  "motif_stream_dimension": 96,
+  "number_of_queries": 4,
+  "query_key_value_dimension": 96,
+  "motif_kernels": [
+    1
+  ],
+  "motif_span": "single residue",
+  "attention_normalization": "per peptide-surface pair, per query, over valid residue positions",
+  "masking": "padding positions excluded before softmax and explicitly renormalized to zero",
+  "n_terminal_gate": "not implemented",
+  "c_terminal_gate": "not implemented",
+  "terminal_width": "not applicable",
+  "global_residual_gate": "implemented; vector gate with 160 components",
+  "score_tail_implementation": "two additive normalized-score corrections: 0.12*low_gate*low_residual and 0.12*high_gate*high_residual",
+  "score_tail_gate_shape": "[B, 2] scalar gates",
+  "diagnostic_aux_available": [
+    "base_attn",
+    "low_attn",
+    "high_attn",
+    "low_gate",
+    "high_gate",
+    "low_residual",
+    "high_residual",
+    "global_pred",
+    "surface_residual",
+    "global_gate"
+  ],
+  "observation_uncertainty_head": "not implemented"
+}

@@ -1,0 +1,290 @@
+{
+  "figure": "Supplementary Fig. 4",
+  "formal_descriptor_source": {
+    "builder": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\build_sequence_surface_dataset_real5d_6surface.py",
+    "raw_table": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface_surface_descriptors_raw.csv",
+    "scaled_table": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface_surface_descriptors.csv",
+    "frozen_atlas": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface.csv"
+  },
+  "training_code": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\train_sequence_surface_baseline32_descriptor_aware_scmtp.py",
+  "inference_code": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\train32_inference_wrapper_package_v2_seqfeatfix\\train32_inference_wrapper_package\\scripts\\infer_train32_candidates.py",
+  "checkpoint": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\best_train32_model.pt",
+  "checkpoint_metadata_inspection": {
+    "status": "weights_only inspection passed",
+    "keys": [
+      "best_selection_score",
+      "best_val_r2",
+      "cache_dir",
+      "epoch",
+      "model",
+      "model_type",
+      "polymer_chemistry_feature_columns",
+      "seq_feature_columns",
+      "surface2idx",
+      "surface_chemistry_features",
+      "surface_family2idx",
+      "surface_feature_columns",
+      "surface_target_stats",
+      "surface_to_family",
+      "test_metrics",
+      "val_metrics",
+      "variant_config"
+    ],
+    "surface_feature_columns": [
+      "surface_energy_dispersion_norm",
+      "surface_energy_polar_norm",
+      "hsp_deltaD_norm",
+      "hsp_deltaP_norm",
+      "hsp_deltaH_norm"
+    ],
+    "surface2idx": {
+      "PE": 0,
+      "PP": 1,
+      "PET": 2,
+      "PVC": 3,
+      "NYLON": 4,
+      "PMMA": 5
+    },
+    "surface_target_stats": {
+      "PE": {
+        "mean": -24.98294448852539,
+        "std": 10.174259185791016
+      },
+      "PP": {
+        "mean": -19.440759658813477,
+        "std": 10.243202209472656
+      },
+      "PET": {
+        "mean": -27.72627830505371,
+        "std": 14.111384391784668
+      },
+      "PVC": {
+        "mean": -31.78376007080078,
+        "std": 10.58474349975586
+      },
+      "NYLON": {
+        "mean": -37.06633377075195,
+        "std": 11.835763931274414
+      },
+      "PMMA": {
+        "mean": -15.864091873168945,
+        "std": 11.345881462097168
+      }
+    },
+    "surface_to_family": {
+      "PE": "HYDROPHOBIC_POLYOLEFIN",
+      "PP": "HYDROPHOBIC_POLYOLEFIN",
+      "PET": "ESTER_CONTAINING",
+      "PMMA": "ESTER_CONTAINING",
+      "PVC": "HALOGENATED",
+      "NYLON": "AMIDE_HBONDING"
+    },
+    "variant_config": {
+      "name": "k1_default",
+      "description": "Train32 default: k=1 motif pooling, surface-conditioned attention, low/high-tail branches, gated global residual, and descriptor-aware training.",
+      "use_multik_gating": false,
+      "motif_kernels": [
+        1
+      ],
+      "use_low_tail_branch": true,
+      "use_high_tail_branch": true,
+      "use_gated_global_residual": true,
+      "use_global_context_in_motif_bank": false,
+      "descriptor_only_main_prob": 0.2,
+      "descriptor_only_aux_weight": 0.05,
+      "descriptor_consistency_weight": 0.02,
+      "descriptor_noise_std": 0.02,
+      "surface_id_dropout": 0.4
+    },
+    "model_type": "train32_descriptor_aware_scmtp",
+    "surface_encoder_shapes": {
+      "surface_encoder.surface_emb.weight": [
+        6,
+        24
+      ],
+      "surface_encoder.family_emb.weight": [
+        4,
+        12
+      ],
+      "surface_encoder.descriptor_encoder.0.weight": [
+        32,
+        5
+      ],
+      "surface_encoder.descriptor_encoder.0.bias": [
+        32
+      ],
+      "surface_encoder.descriptor_encoder.1.weight": [
+        32
+      ],
+      "surface_encoder.descriptor_encoder.1.bias": [
+        32
+      ],
+      "surface_encoder.descriptor_encoder.3.weight": [
+        32,
+        32
+      ],
+      "surface_encoder.descriptor_encoder.3.bias": [
+        32
+      ],
+      "surface_encoder.chemistry_encoder.0.weight": [
+        24,
+        6
+      ],
+      "surface_encoder.chemistry_encoder.0.bias": [
+        24
+      ],
+      "surface_encoder.chemistry_encoder.1.weight": [
+        24
+      ],
+      "surface_encoder.chemistry_encoder.1.bias": [
+        24
+      ],
+      "surface_encoder.chemistry_encoder.3.weight": [
+        24,
+        24
+      ],
+      "surface_encoder.chemistry_encoder.3.bias": [
+        24
+      ],
+      "surface_encoder.out.0.weight": [
+        96,
+        92
+      ],
+      "surface_encoder.out.0.bias": [
+        96
+      ],
+      "surface_encoder.out.1.weight": [
+        96
+      ],
+      "surface_encoder.out.1.bias": [
+        96
+      ],
+      "surface_encoder.out.4.weight": [
+        96,
+        96
+      ],
+      "surface_encoder.out.4.bias": [
+        96
+      ]
+    }
+  },
+  "descriptor_order_raw": [
+    "gamma_d",
+    "gamma_p",
+    "delta_D",
+    "delta_P",
+    "delta_H"
+  ],
+  "descriptor_order_model": [
+    "surface_energy_dispersion_norm",
+    "surface_energy_polar_norm",
+    "hsp_deltaD_norm",
+    "hsp_deltaP_norm",
+    "hsp_deltaH_norm"
+  ],
+  "raw_values": {
+    "PE": {
+      "gamma_d": 35.7,
+      "gamma_p": 0.0,
+      "delta_D": 16.9,
+      "delta_P": 0.8,
+      "delta_H": 2.8
+    },
+    "PP": {
+      "gamma_d": 30.1,
+      "gamma_p": 0.0,
+      "delta_D": 18.0,
+      "delta_P": 0.0,
+      "delta_H": 1.0
+    },
+    "PET": {
+      "gamma_d": 35.6,
+      "gamma_p": 9.0,
+      "delta_D": 18.2,
+      "delta_P": 6.4,
+      "delta_H": 6.6
+    },
+    "PVC": {
+      "gamma_d": 37.4,
+      "gamma_p": 2.8,
+      "delta_D": 19.2,
+      "delta_P": 7.9,
+      "delta_H": 3.4
+    },
+    "nylon": {
+      "gamma_d": 36.3,
+      "gamma_p": 9.8,
+      "delta_D": 17.4,
+      "delta_P": 9.9,
+      "delta_H": 14.6
+    },
+    "PMMA": {
+      "gamma_d": 27.0,
+      "gamma_p": 9.0,
+      "delta_D": 18.6,
+      "delta_P": 10.5,
+      "delta_H": 5.1
+    }
+  },
+  "normalization_pipeline": "raw physical descriptors -> fixed reference scaling -> surface encoder",
+  "implementation_class": "A",
+  "fixed_divisors": {
+    "gamma_d": 40.0,
+    "gamma_p": 15.0,
+    "delta_D": 25.0,
+    "delta_P": 20.0,
+    "delta_H": 20.0
+  },
+  "project_storage_precision": "Python scalar round(..., 3) after fixed scaling; NYLON gamma_d is stored as 0.907",
+  "fold_specific_descriptor_statistics_rule": "not applicable to the frozen model",
+  "diagnostic_loso_distance_rule": "training-five-surface mean/std, ddof=0; diagnostic only",
+  "pca_input_stage": "fixed-scaled model input (project-stored values); centered without unit-variance scaling",
+  "pca_center": {
+    "gamma_d": 0.8421666666666666,
+    "gamma_p": 0.34,
+    "delta_D": 0.7219999999999999,
+    "delta_P": 0.29583333333333334,
+    "delta_H": 0.2791666666666666
+  },
+  "pca_explained_variance_ratio": {
+    "PC1": 0.8124180551093638,
+    "PC2": 0.11340642753566162
+  },
+  "units": {
+    "gamma_d": "mN m^-1 (equivalent to mJ m^-2)",
+    "gamma_p": "mN m^-1 (equivalent to mJ m^-2)",
+    "delta_D": "MPa^0.5",
+    "delta_P": "MPa^0.5",
+    "delta_H": "MPa^0.5"
+  },
+  "value_references": "not encoded in the project builder; unresolved provenance item",
+  "surface_aliases": {
+    "NYLON": "nylon"
+  },
+  "surface_colors": {
+    "PE": "#4C78A8",
+    "PP": "#72A0C1",
+    "PET": "#D97757",
+    "PVC": "#B85C72",
+    "nylon": "#65A46E",
+    "PMMA": "#9A7BB5"
+  },
+  "sha256": {
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\build_sequence_surface_dataset_real5d_6surface.py": "368ce91a136b8ec38031084e65281e314a9ba3284c0729dcd40a0504e763b7e8",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface_surface_descriptors_raw.csv": "030f1c6ff682f79105b12ed3c6b695f81072a99b21ba769746f931ead699dec8",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface_surface_descriptors.csv": "244674ca68235036e8852345896e3d832fc15feeafd418d1299e6d8fa638be98",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface.csv": "dbb95ec4537e716e4e24df8a242f26095c84588e2e8473c1a5d5e4b573f343ac",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\train_sequence_surface_baseline32_descriptor_aware_scmtp.py": "324f20844799e3e5d21ea3542ced506e15d4fedc74efcfe79bbde78d6cab3fa9",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\train_sequence_surface_baseline18_moe_surface.py": "aa4f515163555cdae2fbfb5b00ead1016ede4b9ea7ccba632426f1093e5d40b9",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\train32_inference_wrapper_package_v2_seqfeatfix\\train32_inference_wrapper_package\\scripts\\infer_train32_candidates.py": "c4cb47b73fc42a7f596e7010fad239e032c4a2a4203e31d54f6ca158b29e3040",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\train32_config.json": "6f6f2f1085a5644a18d7ae1e4b6dc8fb46337724cb26b798d0b6f8b6c05a1286",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\best_train32_model.pt": "482353c4c66c6c0105a4295d2c2671c2ab114641f2895e8439e4fcffd5717d73",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\train_sequence_surface_baseline33_loso_descriptor_scmtp.py": "ad6fe6707f0b10c17faf51e2c3d893f9c60c5ac176be83fdd72640681c2c7779",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\train_sequence_surface_baseline34B_richer_descriptor_scale_scmtp.py": "c3787b8af6aec5f1e107b636aa5ab00b073d49d50b77cfcafe846481bb2bc228",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\aux_pretraining_server_package\\final_checkpoints\\aux_surface_family_selected\\downstream_surface_family_map.csv": "2fc967a18653ad274d09981bc8b05ad5482e2b21f1dfa141427b38f1c7cf0eba",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure3_revision\\data\\fig3b_surface_expert_matrix.csv": "d47ac7e45084d10cd5ce853397d7e1430a789c477774e9be7075c2c26d9a87de",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure3_revision\\reports\\data_provenance.md": "6164a9c1a93d90e13f96f140d938418317299e9bf94031170b8ce91b8b3e76fa"
+  },
+  "execution_timestamp": "2026-07-30T02:20:46.726625+00:00",
+  "script_version": "1.0.0"
+}

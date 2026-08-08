@@ -1,0 +1,4 @@
+# Keep the existing CUDA-enabled PyTorch installation.
+numpy>=1.23,<2.0
+pandas>=1.5,<2.2
+matplotlib>=3.5,<3.9

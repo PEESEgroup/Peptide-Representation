@@ -1,0 +1,9 @@
+generator,metric,estimate,ci_low,ci_high,n_equal,resamples,tokenizer,existing_productive_motif_group_used,reason
+CARGO-Flow,motif_entropy_bits,12.876117238369895,12.875682909755932,12.876523377747882,5042,250,overlapping canonical amino-acid 3-mers,False,available surface-family lexicon contains no polymer family
+CARGO-Flow,top_motif_dominance,0.0006380279137547646,0.000608928192946481,0.0006383914856220833,5042,250,overlapping canonical amino-acid 3-mers,False,available surface-family lexicon contains no polymer family
+CARGO-Flow,repeated_3mer_burden,0.008330027766759222,0.007933359777865925,0.008330027766759222,5042,250,overlapping canonical amino-acid 3-mers,False,available surface-family lexicon contains no polymer family
+CARGO-Flow,distinct_3mer_coverage,8000.0,7999.0,8000.0,5042,250,overlapping canonical amino-acid 3-mers,False,available surface-family lexicon contains no polymer family
+Affinity-only GFlowNet,motif_entropy_bits,12.879645897101838,12.879645897101836,12.879645897101838,5042,250,overlapping canonical amino-acid 3-mers,False,available surface-family lexicon contains no polymer family
+Affinity-only GFlowNet,top_motif_dominance,0.0003366411990281315,0.0003366411990281315,0.0003366411990281315,5042,250,overlapping canonical amino-acid 3-mers,False,available surface-family lexicon contains no polymer family
+Affinity-only GFlowNet,repeated_3mer_burden,0.009520031733439112,0.009520031733439112,0.009520031733439112,5042,250,overlapping canonical amino-acid 3-mers,False,available surface-family lexicon contains no polymer family
+Affinity-only GFlowNet,distinct_3mer_coverage,7999.0,7999.0,7999.0,5042,250,overlapping canonical amino-acid 3-mers,False,available surface-family lexicon contains no polymer family

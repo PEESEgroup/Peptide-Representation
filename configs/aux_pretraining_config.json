@@ -1,0 +1,78 @@
+{
+  "version": "surface_family_aux_adapter_v2",
+  "base_positive_pairs": 432,
+  "fast_addition_pairs_raw": 80,
+  "merged_positive_pairs": 501,
+  "pretrain_surfaces": 22,
+  "all_atlas_surfaces": 26,
+  "surface_families": [
+    "biomineral",
+    "carbon_2d",
+    "engineering_metal",
+    "metal",
+    "oxide_mineral",
+    "polysaccharide",
+    "protein_fiber",
+    "semiconductor",
+    "synthetic_polymer"
+  ],
+  "surface_superfamilies": [
+    "inorganic",
+    "organic_biopolymer",
+    "organic_synthetic"
+  ],
+  "descriptor_columns": [
+    "dispersion_proxy",
+    "polar_proxy",
+    "hsp_d_proxy",
+    "hsp_p_proxy",
+    "hsp_h_proxy",
+    "aromatic_surface",
+    "oxygen_fraction",
+    "heteroatom_fraction",
+    "halogen_fraction",
+    "ester_density",
+    "amide_density",
+    "urethane_density",
+    "carbonate_density",
+    "polysaccharide_density",
+    "protein_density",
+    "metal_character",
+    "oxide_character",
+    "semiconductor_character",
+    "sp2_carbon_character",
+    "hbd_density",
+    "hba_density",
+    "hydrophobicity_proxy",
+    "surface_charge_proxy",
+    "rigidity_proxy",
+    "contact_angle_proxy",
+    "crystallinity_proxy"
+  ],
+  "tasks": {
+    "binder_bce_weight": 1.0,
+    "contrastive_margin_weight": 0.6,
+    "surface_retrieval_infonce_weight": 0.5,
+    "family_classification_weight": 0.12,
+    "superfamily_classification_weight": 0.08,
+    "descriptor_reconstruction_weight": 0.08,
+    "route_prior_weight": 0.03,
+    "router_entropy_floor_weight": 0.01,
+    "expert_orthogonality_weight": 0.01
+  },
+  "negative_sampling": {
+    "same_family_hard": 2,
+    "same_superfamily_different_family": 1,
+    "cross_superfamily": 1,
+    "pseudo_negative_note": "Unobserved sequence-surface pairs are not verified non-binders and are downweighted."
+  },
+  "split": {
+    "strategy": "sequence cluster split; same-length Hamming<=1 connected components",
+    "train_fraction_target": 0.8,
+    "val_fraction_target": 0.1,
+    "test_fraction_target": 0.1
+  },
+  "recommended_backbone": "facebook/esm2_t12_35M_UR50D",
+  "recommended_stage": "frozen token cache + adapter-only pretraining",
+  "transfer_scope": "descriptor_encoder, hierarchical experts, router, global/tail projections, pair projection; skip surface ID embeddings and auxiliary heads by default"
+}

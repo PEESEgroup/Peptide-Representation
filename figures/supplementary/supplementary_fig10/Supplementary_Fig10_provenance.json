@@ -1,0 +1,102 @@
+{
+  "formal_auxiliary_manifest": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\data\\positive_pairs_v2.csv",
+  "formal_binary_pairs": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\data\\aux_binary_pairs_v2.csv",
+  "formal_contrastive_pairs": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\data\\aux_contrastive_pairs_v2.csv",
+  "formal_config": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\data\\aux_adapter_v2_config.json",
+  "training_code": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\src\\train_aux_adapter_v2.py",
+  "model_code": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\src\\models_hierarchical_surface_adapter.py",
+  "selected_checkpoint": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\runs\\multiseed_v2\\selected\\topk_averaged_aux_adapter_v2.pt",
+  "best_single_checkpoint": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\runs\\multiseed_v2\\selected\\best_aux_adapter_v2.pt",
+  "embedding_cache": "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\cache\\esm2_t12_surface_adapter_v2.pt",
+  "hashes": {
+    "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\data\\positive_pairs_v2.csv": "603691dfe13c88821b73425902dcbe06c3d12dcc9557f444edfe09d37ae62bf3",
+    "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\data\\aux_binary_pairs_v2.csv": "ee9ab9a71867878ae27c665fa3e6d80644d508b1176602457daf301a4e3abd51",
+    "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\data\\aux_contrastive_pairs_v2.csv": "d63903fa1cc27ed96167060ebfd212845c5143c10bcb082d7d2def4f567441ab",
+    "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\data\\aux_adapter_v2_config.json": "20361f394149eb443dc9023c6cb28b98501045c99f63ef0c2c31c40290bd9311",
+    "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\runs\\multiseed_v2\\selected\\topk_averaged_aux_adapter_v2.pt": "e51ea4aa09ff947b494cf1bcc6055d103fd3fae80c8ce17f1132a2aab632a9be",
+    "D:\\1PostDoc\\1 Cornell\u76f8\u5173\\1 research\\2 AI in Peptides\\code\\surface_family_aux_adapter_v2\\runs\\multiseed_v2\\selected\\best_aux_adapter_v2.pt": "121d420fa3d40e2dd4b7487dd0c27d743fe72c8c443ee2c3001c4cc318a3f407"
+  },
+  "assertions": {
+    "positive_pairs_501": true,
+    "unique_peptides_492": true,
+    "sequence_clusters_482": true,
+    "binary_pairs_2142": true,
+    "pseudo_negatives_1641": true,
+    "negative_subtypes_sum": true,
+    "contrastive_pairs_1641": true,
+    "postfilter_materials_22": true,
+    "topk_is_3": true,
+    "averaged_tensor_count_188": true,
+    "esm_dimension_480": true,
+    "experts_13": true,
+    "queries_4": true,
+    "descriptor_dimension_26": true,
+    "context_dimension_168": true,
+    "heldout_projection_same_observations": true
+  },
+  "checkpoint_config": {
+    "token_dim": 480,
+    "hidden_dim": 256,
+    "surface_emb_dim": 48,
+    "family_emb_dim": 32,
+    "superfamily_emb_dim": 24,
+    "descriptor_emb_dim": 64,
+    "descriptor_dim": 26,
+    "n_surfaces": 26,
+    "n_families": 9,
+    "n_superfamilies": 3,
+    "n_queries": 4,
+    "projection_dim": 128,
+    "dropout": 0.1,
+    "surface_id_dropout": 0.45,
+    "descriptor_dropout": 0.08,
+    "route_prior_superfamily": 1.25,
+    "route_prior_family": 1.75
+  },
+  "data_report": {
+    "n_positive_pairs": 501,
+    "n_unique_sequences": 492,
+    "n_sequence_clusters": 482,
+    "n_pretraining_surfaces": 22,
+    "n_atlas_surfaces": 26,
+    "n_surface_families": 9,
+    "n_surface_superfamilies": 3,
+    "split_counts": {
+      "train": 396,
+      "val": 55,
+      "test": 50
+    },
+    "family_counts": {
+      "oxide_mineral": 209,
+      "metal": 84,
+      "biomineral": 71,
+      "synthetic_polymer": 51,
+      "polysaccharide": 48,
+      "semiconductor": 14,
+      "engineering_metal": 13,
+      "protein_fiber": 9,
+      "carbon_2d": 2
+    },
+    "evidence_tier_counts": {
+      "B": 412,
+      "D": 56,
+      "A": 33
+    },
+    "n_binary_pairs": 2142,
+    "n_positive_binary_pairs": 501,
+    "n_pseudo_negative_binary_pairs": 1641,
+    "n_contrastive_pairs": 1641,
+    "negative_type_counts": {
+      "same_family_hard": 690,
+      "cross_superfamily": 501,
+      "same_superfamily_hard": 450
+    },
+    "data_quality_notes": [
+      "Evidence tier D patent sequences are low-confidence auxiliary seeds and carry weight 0.30.",
+      "Unobserved sequence-surface pairs are pseudo-negatives, not experimentally verified non-binders, and are downweighted.",
+      "All 26 material descriptor vectors are proxy priors and should be replaced by measured surface-state descriptors when available.",
+      "Train/validation/test splits use sequence clusters with same-length Hamming distance <=1 to reduce local-neighbor leakage."
+    ]
+  },
+  "note": "Top-3 checkpoint averaging is parameter averaging for initialization, not prediction ensembling or uncertainty estimation."
+}

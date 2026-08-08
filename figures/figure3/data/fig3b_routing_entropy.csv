@@ -1,0 +1,7 @@
+surface,routing_entropy_nats,effective_experts,probability_sum,seed,adaptation_stage
+PE,2.0973318,8.144409,0.99999994,42,post_standard_finetuning
+PP,2.1193044,8.325345,1.0,42,post_standard_finetuning
+PET,2.1208339,8.338087,1.0,42,post_standard_finetuning
+PVC,2.0286448,7.6037745,1.0,42,post_standard_finetuning
+NYLON,2.1054158,8.210516,1.0,42,post_standard_finetuning
+PMMA,2.1020508,8.182935,0.9999999,42,post_standard_finetuning

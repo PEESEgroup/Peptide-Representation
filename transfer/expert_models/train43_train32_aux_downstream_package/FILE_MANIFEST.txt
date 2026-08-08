@@ -1,0 +1,16 @@
+FILE_MANIFEST.txt
+README_Train43_aux_downstream.md
+configs/checkpoints.env.example
+data/surface_atlas_v2.csv
+requirements.txt
+scripts/run_train43_debug.sh
+scripts/run_train43_loso_grid.sh
+scripts/run_train43_standard_grid.sh
+src/aux_transfer_branches.py
+src/find_train43_checkpoints.py
+src/inspect_train43_checkpoints.py
+src/plot_train43_downstream_nature.py
+src/summarize_train43_downstream.py
+src/train43_model.py
+src/train43_train32_aux_downstream.py
+validation/STATIC_VALIDATION.txt

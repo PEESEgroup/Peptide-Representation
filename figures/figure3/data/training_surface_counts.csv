@@ -1,0 +1,7 @@
+surface,train_pairs,low_resource_selected
+PE,501237,False
+PP,303454,False
+PET,266522,False
+PVC,145803,False
+NYLON,99596,True
+PMMA,137530,True

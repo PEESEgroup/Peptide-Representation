@@ -1,0 +1,128 @@
+{
+  "script_version": "1.0.0",
+  "execution_timestamp_utc": "2026-07-29T22:02:50.305702+00:00",
+  "input_paths": {
+    "raw:PE.csv": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PE.csv",
+    "raw:PP.csv": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PP.csv",
+    "raw:PET.csv": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PET.csv",
+    "raw:PVC.csv": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PVC.csv",
+    "raw:Nylon.csv": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\Nylon.csv",
+    "raw:PMMA.csv": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PMMA.csv",
+    "final:sequence_surface_dataset_real5d_6surface.csv": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface.csv",
+    "pipeline code:build_sequence_surface_dataset_real5d_6surface.py": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\build_sequence_surface_dataset_real5d_6surface.py",
+    "current-paper plotting code:make_figure1_cde_from_existing_results.py": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure1_cde_final_20260723\\make_figure1_cde_from_existing_results.py"
+  },
+  "sha256": {
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PE.csv": "d01111dfb0cb56c842952d42f36b48448628d2acd1765b651a0114ff4c97b098",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PP.csv": "25ec6400b963adf63b974bce577ece785c1df3e55c1cee006677334e86747a33",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PET.csv": "4905a7d408b5f3f9ad6e155fc4f796b8db23a6d5e97b7350e66846c08ab6eb35",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PVC.csv": "815ea356a68ab95c5c28dc46d21e1b99a393345bdbe83406d257fcaa18db994b",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\Nylon.csv": "3185339f034d4acfeac6a64b6ae56361917f4cff8e2cde9dd8ae66401f0f08d8",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PMMA.csv": "f1da549000083f82762df1009c26094170d62c41cad41e232d068ea95db823ab",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface.csv": "dbb95ec4537e716e4e24df8a242f26095c84588e2e8473c1a5d5e4b573f343ac",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\build_sequence_surface_dataset_real5d_6surface.py": "368ce91a136b8ec38031084e65281e314a9ba3284c0729dcd40a0504e763b7e8",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure1_cde_final_20260723\\make_figure1_cde_from_existing_results.py": "03fb9ee446c1b51e9aee9dbcef496b1fc5f7e753374445cc71bd359223782e8a"
+  },
+  "detected_column_mappings": {
+    "raw": {
+      "sequence": "Sequence",
+      "score": "Score",
+      "surface": "assigned from source file"
+    },
+    "final": {
+      "sequence": "Sequence",
+      "score": "Score",
+      "surface": "surface"
+    }
+  },
+  "surface_aliases": {
+    "PE": "PE",
+    "PP": "PP",
+    "PET": "PET",
+    "PVC": "PVC",
+    "Nylon.csv": "NYLON",
+    "NYLON": "NYLON",
+    "nylon": "NYLON",
+    "PMMA": "PMMA"
+  },
+  "display_aliases": {
+    "NYLON": "nylon"
+  },
+  "allowed_amino_acid_alphabet": "ACDEFGHIKLMNPQRSTVWY",
+  "alphabet_verified_from": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\build_sequence_surface_dataset_real5d_6surface.py",
+  "actual_cleaning_stage_order": [
+    "Raw records",
+    "Surface-label harmonization",
+    "Non-missing sequence and surface",
+    "Finite interaction score",
+    "Sequence normalization",
+    "Valid sequence length",
+    "Supported amino-acid alphabet",
+    "Duplicate peptide-surface consolidation",
+    "Final frozen atlas"
+  ],
+  "length_filter_status": "The builder has no explicit length filter; 12 residues is an audit assertion and all source/final records pass.",
+  "duplicate_retention_rule": "Within each surface, sort Score ascending and keep the first record for each normalized Sequence; equivalent to minimum valid Score.",
+  "duplicate_minimum_score_verification": {
+    "PE": {
+      "same_sequence_index": true,
+      "all_retained_scores_equal_raw_valid_minimum": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "PP": {
+      "same_sequence_index": true,
+      "all_retained_scores_equal_raw_valid_minimum": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "PET": {
+      "same_sequence_index": true,
+      "all_retained_scores_equal_raw_valid_minimum": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "PVC": {
+      "same_sequence_index": true,
+      "all_retained_scores_equal_raw_valid_minimum": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "NYLON": {
+      "same_sequence_index": true,
+      "all_retained_scores_equal_raw_valid_minimum": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "PMMA": {
+      "same_sequence_index": true,
+      "all_retained_scores_equal_raw_valid_minimum": true,
+      "maximum_absolute_difference": 0.0
+    }
+  },
+  "final_atlas": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface.csv",
+  "final_meta": {
+    "counts": {
+      "NYLON": 142614,
+      "PE": 715508,
+      "PET": 381065,
+      "PMMA": 196071,
+      "PP": 433487,
+      "PVC": 208608
+    },
+    "total": 2077353,
+    "global_unique_sequences": 2077284,
+    "cross_surface_unique_sequences": 52,
+    "min_sequence_length": 12,
+    "max_sequence_length": 12,
+    "all_scores_finite": true,
+    "all_sequences_supported": true,
+    "duplicate_final_pairs": 0,
+    "surfaces": [
+      "NYLON",
+      "PE",
+      "PET",
+      "PMMA",
+      "PP",
+      "PVC"
+    ],
+    "split_column_present": false
+  },
+  "split_manifest": null,
+  "split_leakage_status": "not auditable"
+}

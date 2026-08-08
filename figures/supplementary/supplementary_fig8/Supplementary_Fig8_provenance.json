@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-07-30T20:36:47.488937+00:00",
+  "test_observations": 311603,
+  "exact_sequences": 311594,
+  "bootstrap": {
+    "unit": "exact peptide sequence",
+    "replicates": 500,
+    "seed": 42
+  },
+  "tail_definition": "surface-specific training q10/q90",
+  "hard_definition": "nearest_train_hamming_bin == gt2_or_no_match",
+  "score_direction": "lower scores indicate stronger predicted binding",
+  "prediction_column": "predicted_score (surface-affine calibrated)",
+  "reference_model": "Full SC-MTP"
+}

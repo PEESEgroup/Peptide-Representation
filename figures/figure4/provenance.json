@@ -1,0 +1,41 @@
+{
+  "analysis_date": "2026-07-26",
+  "backend": "Python/matplotlib",
+  "random_seed": 20260726,
+  "candidate_bootstraps": 1000,
+  "budget_subsampling_replicates": 400,
+  "equal_budget_n": 5032,
+  "generation_seeds": 1,
+  "hypervolume_reference": [
+    -3.0,
+    -3.0
+  ],
+  "joint_thresholds": [
+    0.0,
+    0.5,
+    1.0,
+    1.5
+  ],
+  "inputs": {
+    "figure4_revision\\data\\candidate_profiles_wide.csv": {
+      "sha256": "d2e30e97677f7f625cf7c62e3e8260c252e53686da47a4e91361f3df715a7cfc",
+      "bytes": 6333067
+    },
+    "figure4_revision\\data\\fig4d_selected_candidates.csv": {
+      "sha256": "fea4e054dead0046ce33691061fd42e90c045d3e5fc168f3332d8994cff4239b",
+      "bytes": 10195
+    },
+    "figure4_revision\\data\\fig4c_diversity_metrics.csv": {
+      "sha256": "af01e19ecc9c647f08b7637406cbb18c2075936cff2bf4a143a5f470fa30fa47",
+      "bytes": 1410
+    },
+    "figure4_revision\\data\\fig4c_motif_metrics.csv": {
+      "sha256": "077744737e4304c9ce7c100074458f75c0a2041b222b4156643ca5593d630ecb",
+      "bytes": 1757
+    }
+  },
+  "generation_rerun": false,
+  "model_retraining": false,
+  "parameter_tuning": false,
+  "claim_boundary": "model-predicted multi-objective enrichment; not experimental validation"
+}

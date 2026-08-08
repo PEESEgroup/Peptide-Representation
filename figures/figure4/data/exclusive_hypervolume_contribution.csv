@@ -1,0 +1,5 @@
+generator,pooled_hypervolume,hypervolume_without_method,exclusive_hypervolume_contribution,reference_x,reference_y
+Affinity-only GFlowNet,30.47859507875307,30.47859507875307,0.0,-3.0,-3.0
+Response-profile GFlowNet,30.47859507875307,30.47859507875307,0.0,-3.0,-3.0
+Calibrated response-profile GFlowNet,30.47859507875307,30.47859507875307,0.0,-3.0,-3.0
+CARGO-Flow,30.47859507875307,23.586994171233652,6.891600907519418,-3.0,-3.0

@@ -1,0 +1,125 @@
+{
+  "inputs": [
+    {
+      "role": "observation-level matched counterfactuals",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2d_counterfactual_effects.parquet",
+      "sha256": "ac056b7bcb67df8162ec146e367112024aaa5ff7bdc8e251fe0125161f50b7c5"
+    },
+    {
+      "role": "64-peptide matched manifest",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\train35C64_PE_PP_PET_export_20260623_1121\\tables\\train35C64_PE_PP_PET_scores_raw_and_calibrated.csv",
+      "sha256": "5210e5bf774ca1b41f6a7515aabbb7bb5a19d733e167b0e71f881df3f37e4a1e"
+    },
+    {
+      "role": "frozen predictor configuration",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\train32_config.json",
+      "sha256": "6f6f2f1085a5644a18d7ae1e4b6dc8fb46337724cb26b798d0b6f8b6c05a1286"
+    },
+    {
+      "role": "frozen predictor checkpoint",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\seq2surface_runs_transf_6suf_real5d_train32_descriptor_aware_scmtp\\k1_default\\best_train32_model_calibrated.pt",
+      "sha256": "a52652f1f08c69a619d4b1fa74c93d1fdeefe5e9245b2e9bf89002c217ad3d93"
+    },
+    {
+      "role": "controlled estimator implementation",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure5_revision\\scripts\\compute_controlled_cse.py",
+      "sha256": "0760d272d789d85788623d4e9ff555f91884946c3d7a31bb3f101b2e582ca40f"
+    },
+    {
+      "role": "paired contrast implementation",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure5_revision\\scripts\\build_paired_surface_contrasts.py",
+      "sha256": "0610612beaf902196e0353f6cec178255a08655784415d96d7c153531b2b181b"
+    }
+  ],
+  "columns": {
+    "sequence": "sequence",
+    "surface": "surface",
+    "position": "position (1-based)",
+    "source_residue": "original_residue",
+    "replacement_residue": "alternative_residue",
+    "score": "calibrated model prediction",
+    "delta": "signed_delta"
+  },
+  "analysis": {
+    "matched_peptides": 64,
+    "matched_manifest_peptides": 64,
+    "matched_sequence_sets_equal": true,
+    "surfaces": [
+      "PE",
+      "PP",
+      "PET"
+    ],
+    "sequence_length_distribution": [
+      12
+    ],
+    "wild_type_predictions": 192,
+    "theoretical_counterfactuals": 43776,
+    "generated_mutants": 43776,
+    "successful_mutant_predictions": 43776,
+    "invalid_or_failed": 0,
+    "duplicate_mutant_records": 0,
+    "final_valid_counterfactuals": 43776,
+    "effect_estimator": "sequence-balanced mean (unadjusted) for complete matrices",
+    "controlled_estimator": "mean of sequence-level effects retained only in composition strata with at least five sequences",
+    "standardization": "charge bin width 1.0; hydrophobic-fraction bin width 0.05; nominal length-bin width 25; length constant at 12",
+    "minimum_support": 5,
+    "bootstrap_replicates": 500,
+    "bootstrap_seed": 42,
+    "bootstrap_unit": "unique peptide sequence; paired weights shared across PE, PP and PET",
+    "unique_switch_substitutions": 113,
+    "pairwise_point_switches": 226,
+    "robust_sign_reversals": 7,
+    "main_text_stability_selected_substitutions": 14,
+    "main_text_14_all_traceable": true,
+    "main_text_14_point_switches_under_complete_raw_estimator": 1,
+    "canonical_amino_acids": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L",
+      "M",
+      "N",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "V",
+      "W",
+      "Y"
+    ],
+    "missing_source_residues": [
+      "C",
+      "P"
+    ],
+    "region_boundaries": {
+      "N-terminal": "position 1",
+      "interior": "positions 2-11",
+      "C-terminal": "position 12"
+    },
+    "new_inference_run": false,
+    "parity_limitation": {
+      "source_report": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\logs\\train32_parity_report.json",
+      "rows_reinferred": 36,
+      "required_minimum_rows": 32,
+      "max_abs_error_calibrated_raw": 0.008093390319824145,
+      "strict_tolerance": 1e-05,
+      "strict_parity_passed": false,
+      "aux_toggle_max_abs_difference": 0.0,
+      "aux_toggle_tolerance": 1e-06,
+      "aux_score_invariance_passed": true,
+      "valid_residue_mask_available": true,
+      "pooling_evidence_available": true,
+      "hard_selected_positions_available": false,
+      "positional_tail_width_available": false,
+      "new_counterfactual_inference_allowed": false,
+      "decision": "Strict historical parity failed. Do not run new counterfactual inference; reuse completed internally uniform local-inference effects only."
+    }
+  }
+}

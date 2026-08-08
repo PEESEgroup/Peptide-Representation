@@ -1,0 +1,85 @@
+{
+  "script_version": "1.0.0",
+  "execution_timestamp_utc": "2026-08-01T01:02:17.911148+00:00",
+  "formal_final_atlas": {
+    "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface.csv",
+    "sha256": "dbb95ec4537e716e4e24df8a242f26095c84588e2e8473c1a5d5e4b573f343ac"
+  },
+  "valid_pre_dedup_inputs": [
+    {
+      "surface": "PE",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PE.csv",
+      "sha256": "d01111dfb0cb56c842952d42f36b48448628d2acd1765b651a0114ff4c97b098"
+    },
+    {
+      "surface": "PP",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PP.csv",
+      "sha256": "25ec6400b963adf63b974bce577ece785c1df3e55c1cee006677334e86747a33"
+    },
+    {
+      "surface": "PET",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PET.csv",
+      "sha256": "4905a7d408b5f3f9ad6e155fc4f796b8db23a6d5e97b7350e66846c08ab6eb35"
+    },
+    {
+      "surface": "PVC",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PVC.csv",
+      "sha256": "815ea356a68ab95c5c28dc46d21e1b99a393345bdbe83406d257fcaa18db994b"
+    },
+    {
+      "surface": "nylon",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\Nylon.csv",
+      "sha256": "3185339f034d4acfeac6a64b6ae56361917f4cff8e2cde9dd8ae66401f0f08d8"
+    },
+    {
+      "surface": "PMMA",
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PMMA.csv",
+      "sha256": "f1da549000083f82762df1009c26094170d62c41cad41e232d068ea95db823ab"
+    }
+  ],
+  "column_mapping": {
+    "sequence": "Sequence",
+    "surface": "surface in final atlas; verified source-file assignment before deduplication",
+    "score": "Score"
+  },
+  "surface_aliases": {
+    "NYLON": "nylon"
+  },
+  "surface_order": [
+    "PE",
+    "PP",
+    "PET",
+    "PVC",
+    "nylon",
+    "PMMA"
+  ],
+  "score_direction": "lower computational interaction score indicates more favourable predicted adsorption",
+  "duplicate_grouping_keys": [
+    "normalized Sequence",
+    "surface"
+  ],
+  "retention_rule": "sort valid records by Score ascending and retain the first record per normalized Sequence within surface",
+  "histogram_bin_rule": {
+    "rule": "pooled Freedman-Diaconis width with a minimum of 60 and maximum of 180 equal-width full-range bins",
+    "pooled_iqr": 18.2417332580305,
+    "freedman_diaconis_width": 0.28592974003413596,
+    "uncapped_bin_number": 831,
+    "final_bin_number": 180,
+    "pooled_minimum": -74.3317336374956,
+    "pooled_maximum": 163.1050209951437
+  },
+  "display_score_range": [
+    -74.3317336374956,
+    50.0
+  ],
+  "ecdf_rendering": "Exact ECDF source data uses all unique observed scores; plotted paths are deterministically decimated to at most 4,000 vertices per surface for vector-file tractability.",
+  "input_inventory_sha256": {
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\sequence_surface_dataset_real5d_6surface.csv": "dbb95ec4537e716e4e24df8a242f26095c84588e2e8473c1a5d5e4b573f343ac",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PE.csv": "d01111dfb0cb56c842952d42f36b48448628d2acd1765b651a0114ff4c97b098",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PP.csv": "25ec6400b963adf63b974bce577ece785c1df3e55c1cee006677334e86747a33",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PET.csv": "4905a7d408b5f3f9ad6e155fc4f796b8db23a6d5e97b7350e66846c08ab6eb35",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PVC.csv": "815ea356a68ab95c5c28dc46d21e1b99a393345bdbe83406d257fcaa18db994b",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\Nylon.csv": "3185339f034d4acfeac6a64b6ae56361917f4cff8e2cde9dd8ae66401f0f08d8",
+    "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\data2\\PMMA.csv": "f1da549000083f82762df1009c26094170d62c41cad41e232d068ea95db823ab"
+  }
+}

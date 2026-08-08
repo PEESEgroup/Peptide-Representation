@@ -1,0 +1,77 @@
+{
+  "generated": "2026-07-23T22:04:46",
+  "root": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code",
+  "local_inference_device": "NVIDIA GeForce RTX 2060",
+  "main_model_retrained": false,
+  "new_inference": {
+    "fig2a_mutants": 27360,
+    "fig2d_effects": 43776
+  },
+  "outputs": [
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\final\\Figure2_SC_MTP.svg",
+      "bytes": 202978,
+      "sha256": "ae88028317fca7a9d397308e686937942a2436a0f5464faed89f4e95a8b586c0"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\final\\Figure2_SC_MTP.pdf",
+      "bytes": 122924,
+      "sha256": "67b1ebc5474a643f5f4aff9515bc120dcc56207afbb41f53a567cced3e25cb13"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\final\\Figure2_SC_MTP_600dpi.png",
+      "bytes": 956777,
+      "sha256": "5a9c4c58965b9b94185b8c6d10c405647b790f10c6a3091a4e2ae0936ecd51d5"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2a_residue_evidence.csv",
+      "bytes": 225671,
+      "sha256": "a9185aa1732e59c83139fda914560e0f23561557425812914cbeb3f3d26f18ff"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2a_counterfactual_effects.parquet",
+      "bytes": 696409,
+      "sha256": "b46c78f817efaaf773d7d799448e903362fa395e528f81ef2060859010bb3b55"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2b_metrics.csv",
+      "bytes": 4093,
+      "sha256": "64ed27da6494e4fbaadb96d33f8c9baaaf1cf685a386fb00710e9210ae7080d1"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2b_bootstrap_samples.parquet",
+      "bytes": 229195,
+      "sha256": "3c1897dbca1a777f7d4d5fba9d08091e256cf1af22f06c8cb846c409c49e999b"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2c_predictions_used.csv",
+      "bytes": 21927006,
+      "sha256": "d8b561bc6fa5c2ae1b8038d96309c17938e1a886a8c06570403fb215f12ca2d6"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2c_metrics.csv",
+      "bytes": 498,
+      "sha256": "6919f5a1f70265e6560a3154c328a7ea6755cda4713958446d7a8cae463ac574"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2d_counterfactual_effects.parquet",
+      "bytes": 949477,
+      "sha256": "ac056b7bcb67df8162ec146e367112024aaa5ff7bdc8e251fe0125161f50b7c5"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2d_position_summary.csv",
+      "bytes": 3381,
+      "sha256": "f79d29425104710dcf6e1ab062a656af38922e9050d707bc53acd0043748b9d6"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2d_surface_contrasts.csv",
+      "bytes": 1697,
+      "sha256": "3bcf4e33f23870b6af86085a94ee31b41244b3b21322e1fd1c226d9cdc46fb28"
+    },
+    {
+      "path": "D:\\1PostDoc\\1 Cornell相关\\1 research\\2 AI in Peptides\\code\\figure2_revision\\data\\fig2d_ranked_region_residues.csv",
+      "bytes": 7881,
+      "sha256": "2bc33d52ec071cba4c973734045315c5b38e32c128c1d8e76622591ddecc8500"
+    }
+  ]
+}
