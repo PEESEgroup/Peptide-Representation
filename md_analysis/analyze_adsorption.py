@@ -50,8 +50,12 @@ def main():
 
     d = read_xvg(Path(args.mindist))
     c = read_xvg(Path(args.contacts))
-    n = min(len(d), len(c))
-    d, c = d[:n], c[:n]
+    # Legacy XVG frame occupancy. Use common_window.py for atom contact fractions.
+    n = len(d)
+    if n == 0 or n != len(c) or not np.allclose(d[:, 0], c[:, 0], atol=1e-4, rtol=0):
+        raise ValueError("The two XVG files must share the same nonempty time grid")
+    if np.any(np.diff(d[:, 0]) <= 0):
+        raise ValueError("XVG times must be strictly increasing")
 
     time_ps = d[:, 0]
     min_dist = d[:, 1]

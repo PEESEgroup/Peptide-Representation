@@ -5,7 +5,8 @@ Purpose
 -------
 Train32 improved current known-surface performance, but sanity controls showed that surface
 descriptors and surface identity are nearly redundant for the six known surfaces. Train33 tests
-true new-surface transfer by holding out one surface completely during training.
+target withholding at the downstream stage. The upstream encoder has seen all six polymers.
+See evaluate_downstream.py for the separate Train34B/35A analyses.
 
 Key design choices
 ------------------

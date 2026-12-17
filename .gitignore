@@ -15,6 +15,9 @@ venv/
 Thumbs.db
 
 # Local runtime and logs
+.env
+configs/paths.env
+external_artifacts/
 logs/
 *.log
 .matplotlib/

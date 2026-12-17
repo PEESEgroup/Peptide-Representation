@@ -1,12 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated manuscript."
-title: "Peptide–material interface foundation model"
+message: "Please cite this software with the repository URL and the revision used."
+title: "Peptide-Representation"
 type: software
-version: "1.0.0"
-date-released: "YYYY-MM-DD"
 authors:
-  - family-names: "REPLACE_WITH_FINAL_AUTHOR"
-    given-names: "REPLACE_WITH_FINAL_GIVEN_NAMES"
-repository-code: "https://github.com/REPLACE_OWNER/REPLACE_REPOSITORY"
-doi: "REPLACE_WITH_SOFTWARE_OR_PAPER_DOI"
+  - name: "PEESEgroup"
+repository-code: "https://github.com/PEESEgroup/Peptide-Representation"
 

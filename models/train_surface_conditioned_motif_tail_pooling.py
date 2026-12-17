@@ -28,13 +28,9 @@ by cached token embeddings with the same pooling head.
 Run
 ---
 Train SC-MTP model:
-    python train_sequence_surface_baseline30_sc_motif_tail_pooling.py --mode train
+    python models/train_surface_conditioned_motif_tail_pooling.py --mode train
 
-Build ensemble with Train28 + Train30:
-    python train_sequence_surface_baseline30_sc_motif_tail_pooling.py --mode ensemble
-
-Run train then ensemble:
-    python train_sequence_surface_baseline30_sc_motif_tail_pooling.py --mode all
+The optional ensemble and all modes also require a separate Train28 installation.
 """
 
 from __future__ import annotations
@@ -55,7 +51,10 @@ import torch.nn as nn
 import torch.nn.functional as F
 from torch.utils.data import DataLoader
 
-import train_sequence_surface_baseline19_cached_ablation as t19
+if __package__:
+    from . import scmtp_features as t19
+else:
+    import scmtp_features as t19
 
 
 # Optional Train28 import for ensemble mode.
@@ -1224,7 +1223,8 @@ def run_train30_ensemble():
         val_pred_list.append(vp["pred_norm"])
         test_pred_list.append(tp["pred_norm"])
 
-        overall, surface_df = t19.compute_metrics_from_pred_dict(tp, surface_stats)
+        overall, surface_df = compute_metrics_from_arrays(
+            tp["pred_norm"], tp["score_norm"], tp["score_raw"], tp["surface_idx"], surface_stats)
         base_rows.append({
             "model": model["name"],
             "checkpoint": model["checkpoint"],

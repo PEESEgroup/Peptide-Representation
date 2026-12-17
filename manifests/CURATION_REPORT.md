@@ -1,4 +1,6 @@
-# GitHub release curation report
+# Historical GitHub release curation report
+
+This record covers the earlier manuscript. For the current analysis use the [v5 code map](../docs/MANUSCRIPT_CODE_MAP.md) and current manifest.
 
 ## Scope basis
 

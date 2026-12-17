@@ -51,6 +51,10 @@ def main():
     df["Sequence"] = df["Sequence"].astype(str).str.upper().str.strip()
     df["surface"] = df["surface"].astype(str).str.upper().str.strip()
     df["predicted_score"] = [score(s, surf) for s, surf in zip(df["Sequence"], df["surface"])]
+    # Synthetic dimensionless fixtures for exercising the CSV interface only.
+    df["z_pred"] = (df["predicted_score"] + 30.0) / 10.0
+    df["predicted_score"] = df["z_pred"]
+    df["scorer"] = "synthetic_fixture"
     df.to_csv(args.output, index=False)
 
 

@@ -9,7 +9,7 @@ METHOD_LABELS = {
     "heuristic_hac": "T42 H/A/C heuristic",
     "train32_target_only": "T42 Train32 target",
     "response_profile": "T42 response profile",
-    "calibrated_response_profile": "T42 calibrated response",
+    "calibrated_response_profile": "T42 historical shifted profile",
     "cargo_flow": "T42 CARGO-Flow",
 }
 

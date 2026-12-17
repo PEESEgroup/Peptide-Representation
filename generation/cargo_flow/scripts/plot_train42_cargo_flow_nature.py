@@ -21,7 +21,7 @@ LABELS = {
     "heuristic_hac": "H/A/C\nheuristic",
     "train32_target_only": "Train32\ntarget-only",
     "response_profile": "Response\nprofile",
-    "calibrated_response_profile": "Calibrated\nresponse",
+    "calibrated_response_profile": "Historical\nshifted profile",
     "cargo_flow": "CARGO-Flow",
 }
 
@@ -105,7 +105,7 @@ def main():
 
     fig, axes = plt.subplots(1, 4, figsize=(7.2, 2.9), gridspec_kw={"wspace": 0.55})
     bar_panel(axes[0], df, target_col, "Common target score\n(lower is better)", lower_better=True, panel="a")
-    bar_panel(axes[1], df, sel_col, "Selectivity gap\n(higher is better)", lower_better=False, panel="b")
+    bar_panel(axes[1], df, sel_col, "Mean score gap\n(higher is better)", lower_better=False, panel="b")
     bar_panel(axes[2], df, div_col, "Sequence diversity\n(higher is better)", lower_better=False, panel="c")
     bar_panel(axes[3], df, nov_col, "Novelty\n(higher is better)", lower_better=False, panel="d")
     save(fig, out_dir / "fig1_train42_cargo_common_validation")
@@ -141,7 +141,7 @@ def main():
         ax.text(xv + 0.02, yv, LABELS.get(m, m).replace("\n", " "), fontsize=5.8, va="center")
     ax.set_xlabel("Sequence diversity")
     ax.set_ylabel("Common target score\n(lower is better)")
-    ax.set_title("Train42 affinity–diversity–selectivity trade-off")
+    ax.set_title("Exploratory score and diversity summaries")
     ax.grid(True, color="#ECECEC", lw=0.5)
     ax.text(-0.18, 1.05, "a", transform=ax.transAxes, weight="bold", fontsize=8)
     save(fig, out_dir / "fig3_train42_cargo_pareto")

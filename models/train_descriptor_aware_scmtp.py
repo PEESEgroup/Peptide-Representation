@@ -4,15 +4,9 @@ and gated cached-global residual.
 
 Rationale
 ---------
-Train31 ablation showed:
-    1. the local motif branch is essential;
-    2. surface-conditioned motif selection is useful;
-    3. both low-tail and high-tail branches should be retained;
-    4. k=1 pooling was stronger than fixed k=1/2/3/4 concatenation;
-    5. cached global embedding should be used more carefully, as an optional/gated residual;
-    6. descriptor use should be strengthened for future LOSO / new-surface generalization.
-
-Train32 therefore implements:
+Train31 compared individual architectural choices in separate fits. The single-residue
+fit gave lower RMSEs than the fixed multi-k fit. The global-embedding removal experiment
+used the multi-k configuration. Train32 is a separate model with:
     - k=1 motif pooling as the default backbone;
     - optional learnable multi-k kernel gating rather than fixed k-concatenation;
     - both low-tail and high-tail branches;
@@ -24,16 +18,16 @@ Train32 therefore implements:
 Run examples
 ------------
 Default k=1 Train32:
-    python train_sequence_surface_baseline32_descriptor_aware_scmtp.py --variant k1_default
+    python models/train_descriptor_aware_scmtp.py --variant k1_default
 
 Optional learnable multi-k gate:
-    python train_sequence_surface_baseline32_descriptor_aware_scmtp.py --variant multik_gated
+    python models/train_descriptor_aware_scmtp.py --variant multik_gated
 
 Run both:
-    python train_sequence_surface_baseline32_descriptor_aware_scmtp.py --variant all
+    python models/train_descriptor_aware_scmtp.py --variant all
 
 Summarize:
-    python train_sequence_surface_baseline32_descriptor_aware_scmtp.py --summary
+    python models/train_descriptor_aware_scmtp.py --summary
 """
 
 from __future__ import annotations
@@ -54,8 +48,12 @@ import torch.nn as nn
 import torch.nn.functional as F
 from torch.utils.data import DataLoader
 
-import train_sequence_surface_baseline19_cached_ablation as t19
-import train_sequence_surface_baseline30_sc_motif_tail_pooling as t30
+if __package__:
+    from . import scmtp_features as t19
+    from . import train_surface_conditioned_motif_tail_pooling as t30
+else:
+    import scmtp_features as t19
+    import train_surface_conditioned_motif_tail_pooling as t30
 
 
 # =========================
@@ -78,8 +76,7 @@ PIN_MEMORY = False
 MAX_SEQ_LEN = 32
 PAD_IDX = 20
 
-# Default training schedule. Increase EPOCHS to 120 and samples to 1_250_000 for
-# final paper-quality reruns if server time allows.
+# Historical training schedule. The primary checkpoint was selected at epoch 106.
 EPOCHS = 110
 MAX_EPOCHS_PER_RUN = 10
 BATCH_SIZE = 512

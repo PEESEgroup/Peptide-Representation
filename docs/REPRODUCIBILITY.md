@@ -1,26 +1,32 @@
-# Reproducibility guide
+# Reproducibility
 
-## Environment
+The [analysis map](MANUSCRIPT_CODE_MAP.md) specifies the required model and data for each endpoint. Start with a clean checkout and the environment in the [README](../README.md). Install the environment outside this working tree. Use a new output directory for each analysis. Retain the exact input identities, including sequence order, calibration metadata, score orientation and the checkpoint hash.
 
-Use Python 3.10–3.11 and install either `requirements.txt` or `environment.yml`. GPU inference was developed with PyTorch/CUDA, but most plotting and audit steps run on CPU. Exact CUDA wheels should be selected from the official PyTorch instructions for the target system.
+## Checks
 
-## Levels of reproduction
+```sh
+python tests/syntax_check.py
+python tests/test_release_integrity.py
+python tools/build_release_manifest.py --check
+python -m pytest -q tests
+```
 
-1. **Integrity/syntax:** run `run_release_checks.ps1`; no external data are needed.
-2. **Figure audit:** compact source-data CSVs included under `figures/` support reported summary values and plotting logic where the final script accepts those tables directly.
-3. **Prediction reproduction:** obtain the frozen atlas, split/config, checkpoint, ESM-2 snapshot, and prediction exports from the companion data archive.
-4. **Full retraining:** use the training scripts with the frozen data and recorded configuration. Retraining can vary across hardware/library versions; use multiple seeds and the manuscript evaluation definitions.
+On Windows, `run_release_checks.ps1` runs the three standard-library checks. The pytest suite covers synthetic inputs and failure cases. GitHub's lightweight workflow checks syntax and release integrity. Independent reanalysis requires the [external inputs](DATA_AND_CHECKPOINTS.md).
 
-## Evaluation safeguards
+## Updating an inventory
 
-- Preserve sequence-disjoint and leave-one-surface-out splits.
-- Keep true and predicted columns distinct and verify sample identity before paired comparisons.
-- Cluster bootstrap by sequence; do not split a sequence across bootstrap units.
-- Do not select adaptation hyperparameters on the held-out test set.
-- Treat counterfactual substitution effects as model-derived, not experimental or causal effects.
-- Do not infer expert chemistry labels without descriptor and routing evidence.
+Stage only the intended release files. Then run the following from the repository root.
 
-## Molecular simulations
+```sh
+python tools/build_release_manifest.py
+git add manifests/source_file_manifest.csv
+python tools/build_release_manifest.py --check
+git diff --cached --check
+```
 
-The public MD utilities prepare analysis inputs and summarize existing trajectories. They do not execute `grompp`, `mdrun`, or generated CHARMM-GUI scripts. Parameterized structures and trajectories must retain their original provenance and must not be silently edited.
+The builder hashes staged Git blobs, skipping the inventory itself. This excludes untracked files, generated caches and external datasets. Verification checks the inventory against the index in a clone and checks file contents in both clones and archives, allowing text line-ending conversion. Keep large simulation outputs, raw scientific data and model weights separate.
+
+## Scope
+
+The fixed predictors and policies condition most sequence, parent and anchor resampling intervals. Independent fit uncertainty and observation-level predictive intervals require additional information. Source scores follow their original protocols. A relative score difference can reflect a change on either polymer. Report both changes, the score transform and whether a conclusion depends on the relative scale.
 

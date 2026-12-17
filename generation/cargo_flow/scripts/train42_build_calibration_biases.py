@@ -32,7 +32,7 @@ def main():
         "bias_by_surface": {k: float(v) for k, v in bias.items()},
         "n_by_surface": {k: int(v) for k, v in counts.items()},
         "source": str(Path(args.anchor_csv).resolve()),
-        "note": "Bias correction added to raw predicted score: y_cal = y_raw + bias_by_surface[surface].",
+        "note": "Historical source-scale residuals only. Incompatible with normalised generation outputs.",
     }
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     with open(args.out, "w") as f:

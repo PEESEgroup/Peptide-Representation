@@ -3,15 +3,11 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
-import os
 import random
 import shlex
 import subprocess
-import tempfile
-from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Dict, List, Tuple, Optional
+from typing import Dict, List, Optional
 
 import numpy as np
 import pandas as pd
@@ -20,9 +16,14 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
+if __package__:
+    from .score_contract import SURFACES, physchem_penalty, wide_scores
+else:
+    from score_contract import SURFACES, physchem_penalty, wide_scores
+
+
 AA = list("ACDEFGHIKLMNPQRSTVWY")
 AA_TO_I = {a: i for i, a in enumerate(AA)}
-SURFACES = ["PE", "PP", "PET", "PVC", "NYLON", "PMMA"]
 HYDRO = set("AILMFWYV")
 AROM = set("FWYH")
 POS = set("KRH")
@@ -30,12 +31,11 @@ NEG = set("DE")
 CHARGED = POS | NEG
 
 METHOD_CONFIGS = {
-    "random_control": {"use_train32": False, "use_selectivity": False, "use_calibration": False, "use_novelty": False, "use_diversity": False, "use_plm": False, "objective": "random"},
-    "heuristic_hac": {"use_train32": False, "use_selectivity": False, "use_calibration": False, "use_novelty": False, "use_diversity": False, "use_plm": False, "objective": "heuristic_hac"},
-    "train32_target_only": {"use_train32": True, "use_selectivity": False, "use_calibration": False, "use_novelty": False, "use_diversity": False, "use_plm": False, "objective": "target"},
-    "response_profile": {"use_train32": True, "use_selectivity": True, "use_calibration": False, "use_novelty": False, "use_diversity": False, "use_plm": False, "objective": "response_profile"},
-    "calibrated_response_profile": {"use_train32": True, "use_selectivity": True, "use_calibration": True, "use_novelty": False, "use_diversity": False, "use_plm": False, "objective": "calibrated_response_profile"},
-    "cargo_flow": {"use_train32": True, "use_selectivity": True, "use_calibration": True, "use_novelty": True, "use_diversity": True, "use_plm": True, "objective": "cargo_flow"},
+    "random_control": {"use_train32": False, "use_selectivity": False, "use_calibration": False, "use_novelty": False, "use_diversity": False, "use_archive_edits": False, "objective": "random"},
+    "heuristic_hac": {"use_train32": False, "use_selectivity": False, "use_calibration": False, "use_novelty": False, "use_diversity": False, "use_archive_edits": False, "objective": "heuristic_hac"},
+    "train32_target_only": {"use_train32": True, "use_selectivity": False, "use_calibration": False, "use_novelty": False, "use_diversity": False, "use_archive_edits": False, "objective": "target"},
+    "response_profile": {"use_train32": True, "use_selectivity": True, "use_calibration": False, "use_novelty": False, "use_diversity": False, "use_archive_edits": False, "objective": "response_profile"},
+    "cargo_flow": {"use_train32": True, "use_selectivity": True, "use_calibration": False, "use_novelty": True, "use_diversity": True, "use_archive_edits": True, "objective": "cargo_flow"},
 }
 
 
@@ -204,17 +204,10 @@ def read_sequences(path: str) -> List[str]:
     df = pd.read_csv(path)
     if "Sequence" not in df.columns:
         raise ValueError(f"{path} must contain Sequence column")
-    return [clean_seq(s) for s in df["Sequence"].astype(str).tolist() if clean_seq(s)]
-
-
-def load_calibration(path: str) -> Dict[str, float]:
-    if not path or not Path(path).exists():
-        return {}
-    with open(path) as f:
-        payload = json.load(f)
-    if isinstance(payload, dict) and "bias_by_surface" in payload:
-        return {str(k).upper(): float(v) for k, v in payload["bias_by_surface"].items()}
-    return {str(k).upper(): float(v) for k, v in payload.items()}
+    seqs = df.Sequence.str.strip().str.upper()
+    if not seqs.str.fullmatch("[ACDEFGHIKLMNPQRSTVWY]+", na=False).all():
+        raise ValueError(f"Invalid amino acid sequence in {path}")
+    return seqs.tolist()
 
 
 def run_scorer(scorer_cmd: str, seqs: List[str], surfaces: List[str], out_dir: Path, tag: str) -> pd.DataFrame:
@@ -229,37 +222,23 @@ def run_scorer(scorer_cmd: str, seqs: List[str], surfaces: List[str], out_dir: P
     inp = out_dir / f"{tag}_to_score.csv"
     out = out_dir / f"{tag}_scored.csv"
     pd.DataFrame(rows).to_csv(inp, index=False)
-    cmd = scorer_cmd.format(input=str(inp), output=str(out))
+    # Split the trusted command before substituting paths so spaces remain literal.
+    cmd = [part.format(input=str(inp), output=str(out)) for part in shlex.split(scorer_cmd)]
     print(f"[scorer] {tag}: {len(rows)} rows")
-    subprocess.run(cmd, shell=True, check=True)
-    df = pd.read_csv(out)
-    if "predicted_score" not in df.columns:
-        raise ValueError(f"Scorer output {out} must contain predicted_score")
-    df["Sequence"] = df["Sequence"].astype(str).map(clean_seq)
-    df["surface"] = df["surface"].astype(str).str.upper().str.strip()
-    df["predicted_score"] = pd.to_numeric(df["predicted_score"], errors="coerce")
-    return df.dropna(subset=["predicted_score", "Sequence", "surface"])
+    subprocess.run(cmd, check=True)
+    df = pd.read_csv(out, keep_default_na=False)
+    if "Sequence" not in df or set(df.Sequence) != set(uniq):
+        raise ValueError("Scorer returned a different set of sequences")
+    return df
 
 
 def score_matrix(scores: pd.DataFrame, surfaces: List[str], calib: Dict[str, float]) -> pd.DataFrame:
-    wide = scores.pivot_table(index="Sequence", columns="surface", values="predicted_score", aggfunc="mean")
+    if calib:
+        raise ValueError("Source-scale offsets are disabled for normalised search scores")
+    wide = wide_scores(scores, surfaces)
     for s in surfaces:
-        if s not in wide.columns:
-            wide[s] = np.nan
-    wide = wide[surfaces].copy()
-    for s in surfaces:
-        wide[f"{s}_cal"] = wide[s] + float(calib.get(s, 0.0))
+        wide[f"{s}_cal"] = wide[s]  # Backwards-compatible column names, zero offset.
     return wide.reset_index()
-
-
-def physchem_penalty(seq: str) -> float:
-    f = seq_features(seq)
-    p = 0.0
-    p += max(0.0, f["hydrophobic_frac"] - 0.75) * 2.0
-    p += max(0.0, f["aromatic_frac"] - 0.45) * 2.0
-    p += max(0.0, abs(f["net_charge_norm"]) - 0.35) * 1.5
-    p += max(0.0, f["max_aa_frac"] - 0.40) * 2.0
-    return float(p)
 
 
 def heuristic_hac(seq: str) -> float:
@@ -332,14 +311,8 @@ def compute_objectives(seqs: List[str], args, method_cfg: Dict, scores: Optional
     return pd.DataFrame(rows)
 
 
-def plm_or_random_edits(seeds: List[str], n: int, args, rng: np.random.Generator) -> List[str]:
-    """Lightweight PLM-guided proposal placeholder with robust random-edit fallback.
-
-    If --plm_topk_model is available, the script currently uses the same edit-site
-    schedule but keeps substitutions constrained to the amino-acid alphabet. This
-    ensures the package is runnable without ESM-MaskedLM; users can replace this
-    function with a batched ESM mask sampler for production.
-    """
+def archive_edits(seeds: List[str], n: int, args, rng: np.random.Generator) -> List[str]:
+    """Random substitutions, insertions, deletions and swaps from the elite archive."""
     out = []
     seeds = [clean_seq(s) for s in seeds if clean_seq(s)]
     if not seeds:
@@ -352,9 +325,7 @@ def plm_or_random_edits(seeds: List[str], n: int, args, rng: np.random.Generator
         if op == "sub":
             i = int(rng.integers(0, len(s)))
             old = s[i]
-            # biased but not deterministic AA proposal: PLM-like local conservative edits
-            proposal_pool = list("ACDEFGHIKLMNPQRSTVWY")
-            s[i] = rng.choice([a for a in proposal_pool if a != old])
+            s[i] = rng.choice([a for a in AA if a != old])
         elif op == "ins" and len(s) < args.max_len:
             i = int(rng.integers(0, len(s) + 1))
             s.insert(i, rng.choice(AA))
@@ -444,11 +415,11 @@ def main():
     ap.add_argument("--common_scorer_cmd", default="")
     ap.add_argument("--calibration_json", default="")
     ap.add_argument("--reference_library_csv", default="")
-    ap.add_argument("--rounds", type=int, default=30)
+    ap.add_argument("--rounds", type=int, default=50)
     ap.add_argument("--samples_per_round", type=int, default=128)
-    ap.add_argument("--plm_edits_per_round", type=int, default=128)
+    ap.add_argument("--archive_edits_per_round", "--plm_edits_per_round", type=int, default=128)
     ap.add_argument("--updates_per_round", type=int, default=50)
-    ap.add_argument("--final_samples", type=int, default=3000)
+    ap.add_argument("--final_samples", type=int, default=5000)
     ap.add_argument("--min_len", type=int, default=8)
     ap.add_argument("--max_len", type=int, default=18)
     ap.add_argument("--train_batch_size", type=int, default=128)
@@ -471,24 +442,35 @@ def main():
     ap.add_argument("--entropy_weight", type=float, default=0.01)
     args = ap.parse_args()
     args.target_surface = args.target_surface.upper()
+    if args.calibration_json:
+        ap.error("Source residual offsets are disabled. Omit --calibration_json.")
+    surfaces = parse_list(args.surfaces)
+    if len(surfaces) != len(set(surfaces)) or len(surfaces) < 2 or args.target_surface not in surfaces:
+        ap.error("Provide a unique set of surfaces including the target and a competitor.")
+    if METHOD_CONFIGS[args.method]["use_train32"] and not args.scorer_cmd:
+        ap.error("Supply --scorer_cmd for a score-guided run.")
+    args.surfaces = ",".join(surfaces)
     args.device = torch.device(args.device)
     set_seed(args.seed)
     rng = np.random.default_rng(args.seed)
 
     out_dir = Path(args.out_dir)
+    if out_dir.exists() and any(out_dir.iterdir()):
+        raise FileExistsError(f"Choose a fresh output directory instead of {out_dir}")
     out_dir.mkdir(parents=True, exist_ok=True)
     tmp_dir = out_dir / "_scoring_tmp"
     tmp_dir.mkdir(exist_ok=True)
     method_cfg = METHOD_CONFIGS[args.method]
-    surfaces = parse_list(args.surfaces)
-    calib = load_calibration(args.calibration_json) if method_cfg.get("use_calibration", False) else {}
+    calib = {}
 
     seed_seqs = read_sequences(args.seed_csv)
-    ref = []
-    if args.reference_library_csv and Path(args.reference_library_csv).exists():
-        ref = read_sequences(args.reference_library_csv)
-    else:
-        ref = seed_seqs[:]
+    if not seed_seqs:
+        ap.error("Seed table is empty")
+    ref = read_sequences(args.reference_library_csv) if args.reference_library_csv else seed_seqs[:]
+    if not ref or max(map(len, ref)) > args.max_len:
+        ap.error("A nonempty reference with lengths <= max_len is needed for the clipping bound")
+    if args.min_len < 1 or args.max_len < args.min_len:
+        ap.error("Require 1 <= min_len <= max_len")
 
     len_probs, aa_probs = init_policy_from_seeds(seed_seqs, args.min_len, args.max_len)
     policy = AutoregressivePeptidePolicy(args.min_len, args.max_len, len_probs, aa_probs).to(args.device)
@@ -506,9 +488,9 @@ def main():
         candidates = sampled
         if round_idx == 0:
             candidates += initial
-        if method_cfg.get("use_plm", False):
-            elite_source = archive_seqs[: args.plm_edits_per_round] if archive_seqs else seed_seqs
-            candidates += plm_or_random_edits(elite_source, args.plm_edits_per_round, args, rng)
+        if method_cfg.get("use_archive_edits", False):
+            elite_source = archive_seqs[: args.archive_edits_per_round] if archive_seqs else seed_seqs
+            candidates += archive_edits(elite_source, args.archive_edits_per_round, args, rng)
         candidates = sorted(set(clean_seq(s) for s in candidates if args.min_len <= len(clean_seq(s)) <= args.max_len))
 
         scores = None
@@ -584,7 +566,7 @@ def main():
         "n_top": int(len(top)),
         "pareto_archive_size": int(len(pareto)),
         "calibration_used": bool(calib),
-        "use_plm_editor": bool(method_cfg.get("use_plm", False)),
+        "use_archive_edits": bool(method_cfg.get("use_archive_edits", False)),
     })
     if "common_target_pred" in top.columns:
         d = top.head(args.summary_top_n)

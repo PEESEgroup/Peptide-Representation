@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Train32 k1_default inference wrapper for generated peptide candidates.
+Historical ESM-2 t6 search wrapper. For primary predictions use score_frozen.py.
 
 Interface:
-    python3.8 infer_train32_candidates.py --input candidates.csv --output scored.csv
+    python models/infer_scmtp_candidates.py --input candidates.csv --output scored.csv --checkpoint HEAD.pt --prediction_transform identity
 
 Input CSV columns:
     Sequence
@@ -30,7 +30,6 @@ import argparse
 import json
 import math
 import os
-import sys
 import warnings
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
@@ -108,6 +107,8 @@ def parse_csv_list(s: str) -> List[str]:
 
 def clean_sequence(seq: str, max_len: int, strict: bool = False) -> str:
     s = str(seq).upper().strip()
+    if strict and (not s or not set(s) <= AA_SET or (max_len and len(s) > max_len)):
+        raise ValueError("Strict mode requires a canonical sequence within --max_len")
     s = "".join(ch for ch in s if ch.isalpha())
     bad = sorted(set(s) - AA_SET)
     if bad and strict:
@@ -271,10 +272,13 @@ def adapt_seq_feature_columns(seq_cols: List[str], expected_dim: Optional[int]) 
 
 
 def get_module_objects(code_root: Path):
-    code_root = code_root.expanduser().resolve()
-    sys.path.insert(0, str(code_root))
-    import train_sequence_surface_baseline19_cached_ablation as t19  # noqa
-    import train_sequence_surface_baseline32_descriptor_aware_scmtp as t32  # noqa
+    # Preserve the older call signature without importing arbitrary code from a run directory.
+    if __package__:
+        from . import scmtp_features as t19
+        from . import train_descriptor_aware_scmtp as t32
+    else:
+        import scmtp_features as t19
+        import train_descriptor_aware_scmtp as t32
     return t19, t32
 
 
@@ -406,7 +410,7 @@ def find_train32_checkpoint(args, code_root: Path) -> Optional[Path]:
 
 def build_train32_model(t32, device: torch.device):
     if not hasattr(t32, "Train32Config") or not hasattr(t32, "Train32SCMTPModel"):
-        raise RuntimeError("Could not find Train32Config and Train32SCMTPModel in train_sequence_surface_baseline32_descriptor_aware_scmtp.py")
+        raise RuntimeError("Expected Train32Config and Train32SCMTPModel in train_descriptor_aware_scmtp.py")
 
     cfg = t32.Train32Config(
         name="train32_k1_default_inference",
@@ -448,7 +452,7 @@ def _matching_state(model, state):
 
 
 def load_checkpoint_into_model(model, ckpt_path: Path, device: torch.device) -> Tuple[dict, dict]:
-    payload = torch.load(ckpt_path, map_location=device)
+    payload = torch.load(ckpt_path, map_location=device, weights_only=True)
     state = _extract_state_dict(payload)
 
     candidates = []
@@ -472,7 +476,7 @@ def load_checkpoint_into_model(model, ckpt_path: Path, device: torch.device) -> 
         raise RuntimeError("No checkpoint tensors match Train32 model shapes. Check cfg/checkpoint compatibility.")
 
     mode, matching = best
-    model.load_state_dict(matching, strict=False)
+    model.load_state_dict(matching, strict=True)
 
     report = {
         "checkpoint": str(ckpt_path),
@@ -494,14 +498,11 @@ def build_esm2_embeddings(sequences: List[str], args, device: torch.device) -> D
     # Load existing cache if possible.
     cache = {}
     if cache_path and cache_path.exists():
-        loaded = torch.load(cache_path, map_location="cpu")
-        if isinstance(loaded, dict) and "embeddings" in loaded:
-            for seq, arr in loaded["embeddings"].items():
-                cache[str(seq)] = np.asarray(arr, dtype=np.float32)
-        elif isinstance(loaded, dict):
-            for seq, arr in loaded.items():
-                if isinstance(arr, (np.ndarray, torch.Tensor, list)):
-                    cache[str(seq)] = np.asarray(arr, dtype=np.float32)
+        loaded = torch.load(cache_path, map_location="cpu", weights_only=True)
+        if not isinstance(loaded, dict) or loaded.get("esm_model") != args.esm_model:
+            raise ValueError("Cache model mismatch. Use a fresh cache for this ESM-2 model.")
+        for seq, arr in loaded["embeddings"].items():
+            cache[str(seq)] = np.asarray(arr, dtype=np.float32)
 
     missing = [s for s in unique if s not in cache]
     if missing:
@@ -535,14 +536,15 @@ def build_esm2_embeddings(sequences: List[str], args, device: torch.device) -> D
 
         if cache_path:
             cache_path.parent.mkdir(parents=True, exist_ok=True)
-            torch.save({"embeddings": cache, "esm_model": args.esm_model}, cache_path)
+            tensors = {s: torch.as_tensor(x) for s, x in cache.items()}
+            torch.save({"embeddings": tensors, "esm_model": args.esm_model}, cache_path)
             print(f"[ESM-2] Saved embedding cache: {cache_path}", flush=True)
 
     return cache
 
 
 def build_input_table(args) -> pd.DataFrame:
-    df = pd.read_csv(args.input)
+    df = pd.read_csv(args.input, keep_default_na=False)
     if "Sequence" not in df.columns:
         raise ValueError("Input CSV must contain a Sequence column.")
     df = df.copy()
@@ -560,6 +562,8 @@ def build_input_table(args) -> pd.DataFrame:
     else:
         df["surface"] = df["surface"].astype(str).str.upper().str.strip()
 
+    if args.strict_sequences and not df["surface"].isin(SURFACES).all():
+        raise ValueError(f"Unknown surface. Expected one of {SURFACES}")
     df = df[df["surface"].isin(SURFACES)].reset_index(drop=True)
     if df.empty:
         raise ValueError(f"No rows left after filtering to surfaces: {SURFACES}")
@@ -716,7 +720,7 @@ def run_inference(model, payload, df: pd.DataFrame, embedding_cache: Dict[str, n
         aux_df = pd.DataFrame(aux_rows)
         out_df = pd.concat([out_df.reset_index(drop=True), aux_df.reset_index(drop=True)], axis=1)
 
-    out_df["scorer"] = "Train32_k1_default"
+    out_df["scorer"] = "Train32_k1_default_search_wrapper"
     out_df["lower_score_is_better"] = True
     out_df.attrs["report"] = report
     return out_df
@@ -726,7 +730,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", required=True, help="Input CSV with Sequence and optional surface columns.")
     ap.add_argument("--output", required=True, help="Output scored CSV.")
-    ap.add_argument("--code_root", default=".", help="Directory containing Train19/Train32 code files.")
+    ap.add_argument("--code_root", default=".", help="Root for checkpoint discovery only.")
     ap.add_argument("--checkpoint", default="", help="Path to Train32 k1_default checkpoint. If omitted, search common locations.")
     ap.add_argument("--train32_root", default="", help="Optional root directory for Train32 runs.")
     ap.add_argument("--surfaces", default=",".join(SURFACES), help="Surfaces used when expanding input rows.")
@@ -740,7 +744,7 @@ def main():
     ap.add_argument("--esm_batch_size", type=int, default=64)
     ap.add_argument("--embedding_cache", default="", help="Optional .pt cache for ESM embeddings.")
     ap.add_argument("--local_files_only", action="store_true")
-    ap.add_argument("--prediction_transform", choices=["auto", "global", "identity"], default="auto")
+    ap.add_argument("--prediction_transform", choices=["auto", "global", "identity"], default="identity")
     ap.add_argument("--global_mean", type=float, default=None)
     ap.add_argument("--global_std", type=float, default=None)
     ap.add_argument("--apply_checkpoint_affine", action="store_true")
@@ -788,6 +792,10 @@ def main():
         "n_rows": int(len(out_df)),
         "n_unique_sequences": int(out_df["Sequence"].nunique()),
         "prediction_transform": args.prediction_transform,
+        "z_pred_scale": "uncalibrated normalised search score",
+        "apply_checkpoint_affine": args.apply_checkpoint_affine,
+        "token_ids": get_aa2idx(t19, t32),
+        "family_ids": {s: get_surface_maps(t19, t32)[2](s) for s in SURFACES},
         "esm_model": args.esm_model,
         "max_len": args.max_len,
         "code_root": str(code_root),

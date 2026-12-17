@@ -1,61 +1,35 @@
-# Peptide–material interface foundation model
+# Peptide–microplastic interactions at fixed composition
 
-Research code accompanying the manuscript **Foundation model for peptide–material interfaces**. The repository contains the curated implementations used for the six-surface atlas, surface-conditioned motif–tail pooling (SC-MTP), held-out-material transfer, auxiliary pretraining, CARGO-Flow generation, model-derived counterfactual analyses, molecular-dynamics analysis, and the final manuscript figures.
+How does moving a residue within a peptide change its predicted preference for two polymers? This repository supports the Chemical Science v5 analysis of residue order, source-score prediction and polymer-specific calibration. The paired analysis holds amino-acid composition constant and retains the score change on each polymer. A relative shift towards PET can result from a less favourable PE score even when the PET score also worsens.
 
-This is a manuscript-scoped release, not a dump of every development run. Historical experiments, debug copies, raw trajectories, private blinded-study mappings, and superseded outputs are intentionally excluded.
+**Start with [the manuscript map](docs/MANUSCRIPT_CODE_MAP.md)** for current figures and SI tables. The original numbered figure directories preserve an earlier layout. The [data inventory](docs/DATA_AND_CHECKPOINTS.md) distinguishes included code from required external inputs. A checkout alone supports the tests below. Full scientific replay requires the corresponding archives.
 
-## Repository map
+## Install and check
 
-- `data_processing/`: six-surface peptide–material atlas construction.
-- `models/`: SC-MTP training, architecture ablations, and candidate inference.
-- `transfer/`: strict leave-one-surface-out and anchor-based adaptation; expert-model code.
-- `pretraining/`: auxiliary surface-family representation pretraining.
-- `generation/`: CARGO-Flow and fixed-length candidate generation/scoring.
-- `interpretation/`: interpretation utilities retained from the final analysis.
-- `md_analysis/`: non-destructive trajectory-analysis and project-preparation utilities.
-- `figures/`: final Figure 1–5 and Supplementary Figure analysis/plotting code, with compact source-data tables where redistribution is practical.
-- `configs/`: surface descriptors and example configuration.
-- `examples/`: small, non-sensitive example inputs.
-- `manifests/`: release inventory, provenance, and exclusions.
-- `tests/`: release-integrity and syntax checks.
+Use Python 3.11 and an environment outside this checkout. Run from the repository root.
 
-See [`docs/MANUSCRIPT_CODE_MAP.md`](docs/MANUSCRIPT_CODE_MAP.md) for the paper-to-code mapping and [`docs/DATA_AND_CHECKPOINTS.md`](docs/DATA_AND_CHECKPOINTS.md) for external artifacts.
-
-## Quick start
-
-Python 3.10 or 3.11 is recommended.
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
+```sh
 python -m pip install -r requirements.txt
+python tests/syntax_check.py
+python tests/test_release_integrity.py
+python tools/build_release_manifest.py --check
+python -m pytest -q tests
 ```
 
-Run the lightweight release checks:
+The first three checks use the standard library. The test suite uses synthetic examples and requires neither training nor downloads of pretrained models. See [reproducibility](docs/REPRODUCIBILITY.md) for the release procedure.
 
-```powershell
-.\run_release_checks.ps1
-```
+## Analyses
 
-Model inference requires the separately distributed checkpoint and frozen ESM-2 dependency. Configure their locations as described in `configs/paths.env.example`; no model weights are committed to this repository.
+| Question | Entry point |
+|---|---|
+| Which predictions measure the source task? | [Frozen inference, feature conventions and scale](models/README.md) |
+| How do downstream predictions change with target anchors? | [Withheld-target evaluation](transfer/README.md) |
+| How does a position exchange affect each polymer? | [Matched edits and Fig. 4](interpretation/README.md) |
+| Which checks use source labels, local scores or experimental measurements? | [Validation and position baseline](validation/README.md) |
+| How did the search scorer and historical search budgets differ? | [Generation and fixed-budget audit](generation/README.md) |
+| Which MD results can be compared across peptides? | [Common production window](md_analysis/README.md) |
 
-## Reproducing analyses
+Within-polymer source scores have protocol-specific scales. The predictor produces point estimates. The fixed-composition findings are model predictions. The PET trajectories concern a separate fixed-length panel. The optional expert experiments and the exploratory variable-length search use distinct evaluation paths.
 
-The compact source-data tables needed to audit reported summary statistics are included where small enough. Full prediction-level exports, the 2.08-million-row atlas, model checkpoints, token caches, and MD trajectories must be obtained from the accompanying data repository. After placing them according to [`docs/DATA_AND_CHECKPOINTS.md`](docs/DATA_AND_CHECKPOINTS.md), use the per-figure scripts and runners under `figures/`.
-
-The scripts preserve the manuscript model names and scientific definitions. Historical internal run numbers may appear only in provenance records where needed to identify a frozen artifact.
-
-## Reproducibility and safety
-
-- Random seeds and evaluation definitions are retained in the source scripts/configuration.
-- Prediction and topology inputs are never synthesized by the release checks.
-- MD utilities do not run simulation engines automatically.
-- Generated scientific artifacts are written to new output locations by the original workflows.
-
-See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) and [`docs/PUBLIC_RELEASE_CHECKLIST.md`](docs/PUBLIC_RELEASE_CHECKLIST.md).
-
-## Citation and license
-
-Complete `CITATION.cff.template` with the final author list, DOI, and publication metadata before publication. No software license has been selected on the authors' behalf; choose and add a `LICENSE` file before making the GitHub repository public.
+The [release checklist](docs/PUBLIC_RELEASE_CHECKLIST.md) records outstanding archival and licensing decisions.
 

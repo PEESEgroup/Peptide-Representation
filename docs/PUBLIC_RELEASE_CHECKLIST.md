@@ -1,6 +1,6 @@
 # Public release checklist
 
-- [ ] Replace placeholders in `CITATION.cff.template`, rename it to `CITATION.cff`, and validate it.
+- [ ] Confirm software authorship and publication metadata in `CITATION.cff.template` before activating it as `CITATION.cff`.
 - [ ] Choose an appropriate software license and add `LICENSE` (author decision required).
 - [ ] Add the final manuscript DOI/preprint URL.
 - [ ] Deposit large data/checkpoints and update `docs/DATA_AND_CHECKPOINTS.md` with persistent links and SHA-256 values.

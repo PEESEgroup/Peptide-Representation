@@ -7,10 +7,10 @@ Ablations:
        By default, this row reuses existing Train30 metrics if available.
 
     B. no_high_tail
-       Remove the high-score / weak-binding tail motif branch.
+       Remove the high-score tail motif branch.
 
     C. no_low_tail
-       Remove the low-score / strong-binding tail motif branch.
+       Remove the low-score tail motif branch.
 
     D. no_surface_conditioned_attention
        Keep motif query pooling, but remove surface-conditioned query/gate modulation.
@@ -36,16 +36,12 @@ Purpose:
     embedding.
 
 Run examples:
-    python train_sequence_surface_baseline31_train30_ablation.py --mode variant --variant no_high_tail
-    python train_sequence_surface_baseline31_train30_ablation.py --mode all
-    python train_sequence_surface_baseline31_train30_ablation.py --mode summary
+    python models/train_architecture_ablations.py --mode variant --variant no_high_tail
+    python models/train_architecture_ablations.py --mode all
+    python models/train_architecture_ablations.py --mode summary
 
 Prerequisites:
-    train_sequence_surface_baseline30_sc_motif_tail_pooling.py
-    train_sequence_surface_baseline19_cached_ablation.py
-    train_sequence_surface_baseline18_moe_surface.py
-    Existing sequence cache:
-        seq2surface_runs_transf_6suf_real5d_train17_v2_cached_stronger/sequence_cache
+    See models/README.md for SCMTP_ATLAS and SCMTP_CACHE_DIR.
 """
 
 from __future__ import annotations
@@ -66,8 +62,12 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-import train_sequence_surface_baseline19_cached_ablation as t19
-import train_sequence_surface_baseline30_sc_motif_tail_pooling as t30
+if __package__:
+    from . import scmtp_features as t19
+    from . import train_surface_conditioned_motif_tail_pooling as t30
+else:
+    import scmtp_features as t19
+    import train_surface_conditioned_motif_tail_pooling as t30
 
 
 # =========================

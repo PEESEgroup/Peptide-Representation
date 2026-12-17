@@ -88,7 +88,7 @@ OUTPUT_PATH = Path('sequence_surface_dataset_real5d_6surface.csv')
 # Notes:
 # - HSP values are representative literature values and should be treated as indicative descriptors.
 # - Surface-energy components depend on surface preparation, aging, roughness, and measurement method.
-# - PMMA surface-energy components are representative values chosen from reported ranges for untreated PMMA-like surfaces.
+# - PMMA uses the archived nominal pair. Its primary source and label units remain unverified.
 # =========================
 SURFACE_FEATURE_COLUMNS = [
     'surface_energy_dispersion_norm',
@@ -179,7 +179,8 @@ def standardize_surface_df(df: pd.DataFrame, surface_name: str) -> pd.DataFrame:
     out = df[[sequence_col, score_col]].copy()
     out.columns = ['Sequence', 'Score']
 
-    out['Sequence'] = out['Sequence'].astype(str).str.strip().str.upper()
+    # Keep missing identifiers missing. Stringifying NaN would create the peptide NAN.
+    out['Sequence'] = out['Sequence'].astype('string').str.strip().str.upper()
     out['Score'] = pd.to_numeric(out['Score'], errors='coerce')
 
     out = out.dropna(subset=['Sequence', 'Score'])
