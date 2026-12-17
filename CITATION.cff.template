@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software with the repository URL and the revision used."
-title: "Peptide-Representation"
+title: "Surface-conditioned modelling of peptide–microplastic interactions: shared aromatic preferences and positional effects at fixed composition"
 type: software
 authors:
   - name: "PEESEgroup"

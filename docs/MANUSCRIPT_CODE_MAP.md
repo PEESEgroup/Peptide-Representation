@@ -1,4 +1,6 @@
-# Chemical Science v5 manuscript and SI map
+# Manuscript and SI map
+
+**Surface-conditioned modelling of peptide–microplastic interactions: shared aromatic preferences and positional effects at fixed composition**
 
 Use this index with the matching revision. The original numbered folders in [figures](../figures/README.md) preserve older analyses. The table distinguishes reanalysis of stored predictions from inference and training.
 
