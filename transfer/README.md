@@ -4,7 +4,15 @@ The v5 analysis reuses a sequence encoder that was exposed to all six polymers. 
 
 ## Evaluate archived outputs
 
-Run from the repository root with NumPy and pandas installed. Supply both archives separately and choose a new or empty output directory.
+Run from the repository root with NumPy and pandas installed. For Tables S17b,c and S50, use the extracted data package. Here and below `DATA` denotes its root. Choose a new or empty output directory.
+
+```sh
+python transfer/evaluate_downstream.py --tables DATA/Supporting/Prediction_Calibration --output runs/anchors
+```
+
+This route reads the six existing fold diagnostics in `S17a.csv` and reconstructs the anchor comparisons from `Train35A_draw_logs.csv`. It validates the zero-anchor rows against S17a. Independent calculation of the underlying S17a diagnostics requires the original labels and predictions.
+
+To calculate S17a directly from the original prediction exports, supply both upstream archives.
 
 ```sh
 python transfer/evaluate_downstream.py --folds path/to/Train34B --anchors path/to/Train35A --output results/downstream
@@ -19,7 +27,7 @@ For each target `S`, provide the following files.
 
 - `S17a.csv` reports full-fold diagnostics. Raw R² uses the original scale. Scaled R² standardises the predicted and observed vectors separately. The constant reference uses the query mean. The oracle adds the mean observed minus predicted score across all queries. Both diagnostics require all query labels.
 - `S17c.csv` averages each metric equally across targets in each scope. Query counts are sums.
-- `anchor_draws.csv` and `S60_by_target.csv` compare uncorrected, oracle, anchor-only and cross-validation-selected errors on the same query sets. For the offset-only method, let b be the added anchor bias and m the mean of prediction + b − label. The oracle RMSE is sqrt(RMSE² − m²). The uncorrected RMSE is sqrt(oracle RMSE² + (m − b)²). These identities recover matched diagnostics from archived moments. The logs do not independently verify individual anchor identities or reproduce the calibration fits.
+- `anchor_draws.csv` and `anchor_by_target.csv` compare uncorrected, oracle, anchor-only and cross-validation-selected errors on the same query sets. For the offset-only method, let b be the added anchor bias and m the mean of prediction + b − label. The oracle RMSE is sqrt(RMSE² − m²). The uncorrected RMSE is sqrt(oracle RMSE² + (m − b)²). These identities recover matched diagnostics from archived moments. The logs do not independently verify individual anchor identities or reproduce the calibration fits.
 - `S50_primary.csv` and `S50_all.csv` average over draws within target, then equally across targets. K = 0 represents the frozen predictor. `beyond_offset` counts draws in which cross-validation chose a candidate other than the offset. Variation across draws describes anchor sampling conditional on a fixed model.
 
 ## Legacy and separate experiments

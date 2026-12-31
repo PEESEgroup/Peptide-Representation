@@ -148,32 +148,71 @@ def analyse(stream, indices, water=False):
     return result, extra
 
 
+def frame_table(data):
+    """Aggregate the archived production-relative distances and contact fractions."""
+    cols = ["contact_fraction_045", "contact_fraction_060", "contact_fraction_075"]
+    required = ["id", "replica", "time_ps", "min_distance_nm", *cols]
+    if data[required].isna().any().any() or (data.time_ps < 0).any():
+        raise ValueError("Expected complete derived records and production-relative time")
+    window = data[data.time_ps <= 2000].sort_values("time_ps")
+    groups = window.groupby(["id", "replica"])
+    expected = {(f"MDP0{i}", f"R{j}") for i in range(1, 4) for j in range(1, 4)}
+    if set(groups.groups) != expected:
+        raise ValueError("Expected three replicas of each of MDP01, MDP02 and MDP03")
+    rows = []
+    for (peptide, replica), part in groups:
+        if not np.array_equal(part.time_ps, np.arange(0, 2001, 10)):
+            raise ValueError(f"{peptide}/{replica}: incomplete or duplicated production clock")
+        d = part.min_distance_nm.to_numpy()
+        f = part[cols].to_numpy()
+        if not (np.isfinite(d).all() and (d >= 0).all() and
+                ((0 <= f) & (f <= 1)).all() and (np.diff(f, axis=1) >= 0).all()):
+            raise ValueError("Invalid distance or contact fraction")
+        for c, fraction in zip(CUTOFFS, f.T):
+            occupied = d <= c
+            if not np.array_equal(occupied, fraction > 0):
+                raise ValueError(f"{peptide}/{replica}: inconsistent occupancy at {c} nm")
+            rows.append(dict(id=peptide, replica=replica, common_window_ns=2, cutoff_nm=c,
+                             atom_contact_fraction=fraction.mean(),
+                             frame_contact_fraction=occupied.mean(), final_distance_nm=d[-1]))
+    return pd.DataFrame(rows)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("manifest", type=Path, help="CSV with id,replica,topology_dir,xtc")
+    parser.add_argument("manifest", type=Path, help="XTC manifest or exported frame CSV")
     parser.add_argument("out", type=Path)
     parser.add_argument("--start-ps", type=float, default=600.0)
     parser.add_argument("--water", action="store_true")
+    parser.add_argument("--from-frames", action="store_true",
+                        help="Use MD_frame_metrics.csv with time 0 at production start")
     args = parser.parse_args()
-    root = args.manifest.parent
-    records = pd.read_csv(args.manifest, dtype=str)
-    if records.duplicated(["id", "replica"]).any() or records.empty or records.isna().any().any():
-        parser.error("Use one complete row per independent replica")
-    rows, groups = [], []
-    for row in records.itertuples(index=False):
-        ix = topology(root / row.topology_dir)
-        xs = [root / file for file in row.xtc.split(";")]
-        metrics, summary = analyse(frames(xs, args.start_ps), ix, args.water)
-        keys = {"id": row.id, "replica": row.replica}
-        rows.extend({**keys, **item} for item in metrics)
-        groups.append({**keys, **summary})
+    if args.from_frames:
+        if args.water or args.start_ps != 600.0:
+            parser.error("Use --water and --start-ps only for XTC input")
+        data = frame_table(pd.read_csv(args.manifest))
+    else:
+        root = args.manifest.parent
+        records = pd.read_csv(args.manifest, dtype=str)
+        if records.duplicated(["id", "replica"]).any() or records.empty or records.isna().any().any():
+            parser.error("Use one complete row per independent replica")
+        rows, groups = [], []
+        for row in records.itertuples(index=False):
+            ix = topology(root / row.topology_dir)
+            xs = [root / file for file in row.xtc.split(";")]
+            metrics, summary = analyse(frames(xs, args.start_ps), ix, args.water)
+            keys = {"id": row.id, "replica": row.replica}
+            rows.extend({**keys, **item} for item in metrics)
+            groups.append({**keys, **summary})
+        data = pd.DataFrame(rows)
     args.out.mkdir(parents=True, exist_ok=True)
-    data = pd.DataFrame(rows)
     data.to_csv(args.out / "replicas.csv", index=False)
-    pd.DataFrame(groups).to_csv(args.out / "pet_groups.csv", index=False)
+    if not args.from_frames:
+        pd.DataFrame(groups).to_csv(args.out / "pet_groups.csv", index=False)
     summary = data.groupby(["id", "cutoff_nm"]).agg(
         n=("replica", "size"), median_atom_fraction=("atom_contact_fraction", "median"),
-        median_frame_fraction=("frame_contact_fraction", "median"))
+        median_frame_fraction=("frame_contact_fraction", "median"),
+        median_final_distance_nm=("final_distance_nm", "median"))
     summary.to_csv(args.out / "medians.csv")
 
 

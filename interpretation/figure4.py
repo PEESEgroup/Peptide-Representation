@@ -1,4 +1,4 @@
-"""Draw the six matched-substitution panels directly from the analysis tables."""
+"""Numerical redraw of Fig. 4 from verify_fig4 outputs. Schematics use text labels."""
 
 from pathlib import Path
 
@@ -6,121 +6,128 @@ import matplotlib as mpl
 import numpy as np
 from matplotlib.figure import Figure
 
-from .positional import CLASSES, PAIRS, SCALE_RANGE, SURFACES
+from .positional import SURFACES
 
-BLUE, RED, TEAL, GRAY, INK = "#28518A", "#AE4820", "#00776F", "#727E8E", "#132E48"
-
-
-def key(ax, x, y, label, color, marker):
-    ax.plot(x, y, marker, ms=4, color=color, transform=ax.transAxes, clip_on=False)
-    ax.text(x + 0.04, y, label, transform=ax.transAxes, va="center", fontsize=7.6)
-
-
-def polar_panel(ax, table, contrasts, labels, xlabel):
-    ax.set_yticks([2, 1, 0], SURFACES)
-    ax.set_ylim(-0.49, 2.51)
-    for j, (contrast, label, color, marker) in enumerate(
-        zip(contrasts, labels, [BLUE, RED], ["o", "s"])
-    ):
-        for i, surface in enumerate(SURFACES):
-            row = table.loc[(contrast, surface)]
-            y = 2.13 - i - 0.26 * j
-            ax.hlines(y, row.low, row.high, color=color, lw=1)
-            ax.plot(row["mean"], y, marker, ms=4.3, color=color)
-        key(ax, 0.04 + j * 0.46, 1.075, label, color, marker)
-    ax.set_xlabel(xlabel, labelpad=2)
+ORDER = list("FWYAVILMKRHDENQSTCGP")
+CLASSES = ("Aromatic", "Aliphatic", "Basic", "Acidic", "Polar", "Gly/Pro")
+SURFACE_STYLES = [
+    ("PE", "#237BA0", "o"), ("PP", "#7672AE", "s"), ("PET", "#994A87", "^"),
+]
+DARK = "#182D45"
 
 
-def terminal_panel(ax, table, surfaces, xlabel):
-    for j, (surface, color, marker) in enumerate(
-        zip(surfaces, [BLUE, RED, TEAL], ["o", "s", "^"])
-    ):
-        key(ax, 0.025 + j * 0.35, 1.051, surface, color, marker)
-        for k, cls in enumerate(CLASSES):
-            for idx, end in enumerate("NC"):
-                row = table.loc[(surface, cls, end)]
-                y = 5 - k + 0.24 - 0.48 * idx + 0.112 * (1 - j)
-                ax.scatter(row["mean"], y, s=15, marker=marker, lw=0.85, edgecolor=color,
-                           facecolor=color if row.q < 0.05 else "white")
-                ax.hlines(y, row.low, row.high, color=color, lw=0.72, zorder=0.1)
-    for y in np.arange(0.5, 5, 1):
-        ax.axhline(y, lw=0.5, color="#D8E0E6", zorder=-1)
-    ax.set_yticks(np.arange(6)[::-1], list(CLASSES.values()))
-    ax.set_ylim(-0.53, 5.52)
-    ax.set_xlabel(xlabel, labelpad=2)
-    for k in range(6):
-        for idx, end in enumerate("NC"):
-            ax.text(1.02, 5 - k + 0.24 - 0.48 * idx, end, transform=ax.get_yaxis_transform(),
-                    va="center", ha="center", fontsize=6.6, color=GRAY)
+def heatmaps(fig, axes, matrix):
+    cmap = mpl.colors.LinearSegmentedColormap.from_list(
+        "effects", ["#087570", "#85CCC1", "#F6F7FA", "#B7A6D8", "#512B8A"])
+    cmap.set_bad("#D7DEE5")
+    for ax, surface in zip(axes, SURFACES):
+        frame = matrix[matrix.surface == surface].set_index(["from_aa", "to_aa"])
+        def grid(field):
+            return frame[field].unstack().loc[ORDER, ORDER].to_numpy()
+        image = ax.imshow(grid("effect"), cmap=cmap, vmin=-8, vmax=8, interpolation="none")
+        y, x = np.where((grid("ci_low") > 0) | (grid("ci_high") < 0))
+        ax.scatter(x, y, s=1.4, color=DARK, lw=0)
+        ax.set_xticks(range(20), ORDER, fontsize=6)
+        ax.set_yticks(range(20), ORDER, fontsize=6)
+        ax.set_title(surface)
+        ax.tick_params(length=0, pad=2)
+    axes[0].set_ylabel("Original residue")
+    fig.colorbar(image, ax=list(axes), fraction=0.027, pad=0.024, shrink=0.82,
+                 label="Mean Δy", extend="both")
 
 
-def isomer_panels(ax, scale_ax, parents):
-    opposed = (parents.E_D > 0) & parents.opposite
-    parallel = (parents.E_D > 0) & (parents.E_dPE * parents.E_dPET > 0)
-    other = ~(opposed | parallel)
-    ax.axhline(0, color=GRAY, lw=0.7, ls="--")
-    ax.axline((0, 0), slope=1, color=GRAY, lw=0.8)
-    for mask, color, marker, name, x in [
-        (opposed, TEAL, "s", "opposed", 0.02),
-        (parallel, RED, "^", "parallel", 0.412),
-        (other, GRAY, "o", "other", 0.745),
-    ]:
-        subset = parents.loc[mask]
-        ax.scatter(subset.E_dPET, subset.E_dPE, s=20, color=color, marker=marker,
-                   edgecolor="white", linewidth=0.45, zorder=3)
-        key(ax, x, 1.062, f"{len(subset)} {name}", color, marker)
-    ax.set_ylabel("PE score change", labelpad=2)
-    ax.set_xlabel("PET score change", labelpad=2)
+def contrasts(left, right, results):
+    # Ser → Phe and Asp are examples. Each entry averages a class of edits.
+    left.set_title("b    Polar → aromatic (e.g. Ser → Phe)", loc="left")
+    means = results["S63a"].set_index("polymer").loc[list(SURFACES), "mean"]
+    bars = left.barh(SURFACES, means, color=[s[1] for s in SURFACE_STYLES], height=0.56)
+    left.set_xlim(min(means) - 0.9, 0)
+    left.bar_label(bars, padding=3, fmt="%.2f")
+    left.invert_yaxis()
+    left.set_xlabel("Parent-weighted mean Δy")
 
-    ratios = np.linspace(0.5, 2, 701)
-    scale_ax.axvspan(*SCALE_RANGE, color="#D5E4EF", alpha=0.77)
-    scale_ax.axvline(1, color=INK, lw=0.86, ls=":")
-    for row in parents.loc[parallel].itertuples():
-        scale_ax.plot(ratios, row.E_dPE - ratios * row.E_dPET,
-                      color=RED if row.E_dPE > 0 else BLUE, lw=1.12)
-    scale_ax.axhline(0, color=GRAY, lw=0.8)
-    scale_ax.set_xlim(0.5, 2)
-    scale_ax.set_xlabel("Relative PET scale, r", labelpad=2)
-    scale_ax.set_ylabel("δ(PE) − rδ(PET)", labelpad=2)
-    key(scale_ax, 0.04, 1.062, "Both fall", BLUE, "o")
-    key(scale_ax, 0.56, 1.062, "Both rise", RED, "o")
+    right.set_title("c    C terminus versus interior", loc="left")
+    terminal = results["legacy72"].set_index(["surface", "cls", "terminal"])
+    values = [[c] + [f"{terminal.at[(s, c, 'C'), 'mean']:+.2f}"
+                     for s in ("PE", "PET", "PE−PET")] for c in ("Acidic", "Polar")]
+    right.axis("off")
+    right.table(cellText=values, colLabels=["Class", "PE", "PET", "PE−PET"],
+                cellLoc="center", bbox=(0.01, 0.19, 0.98, 0.71))
+    right.text(0.5, 0.01, "C-terminal minus internal Δy (e.g. Asp for acidic)",
+               ha="center", transform=right.transAxes)
+
+
+def series(ax, data, x, labels, styles, scale):
+    ax.axhline(0, color="#B7BFC7", lw=0.7, zorder=0)
+    for surface, color, marker in styles:
+        frame = data.loc[surface].loc[x]
+        mid, low, high = (frame[c].to_numpy(float) * scale for c in ("mean", "low", "high"))
+        bins = np.arange(len(x))
+        ax.fill_between(bins, low, high, color=color, alpha=0.1)
+        ax.plot(bins, mid, marker=marker, ms=4, lw=1.1, color=color, label=surface)
+        if "q" in frame:
+            empty = frame.q.to_numpy() >= 0.05
+            ax.plot(bins[empty], mid[empty], marker=marker, ms=4, lw=0, mec=color, mfc="white")
+    ax.set_xticks(bins, labels)
+    ax.grid(axis="y", lw=0.4, color="#E6EAF0")
+    ax.set_axisbelow(True)
+
+
+def replication(ax, data):
+    ax.set_title("e    Edit agreement", loc="left")
+    x, y = (data["effect_" + s].astype(float) for s in ("discovery", "evaluation"))
+    same = x * y > 0
+    for mask, name, color in [(same, "Same", "#427AA3"), (~same, "Opposite", "#AFB8C4")]:
+        ax.scatter(x[mask], y[mask], s=7, color=color, lw=0, alpha=0.8, label=f"{name} ({mask.sum()})")
+    ax.axline((0, 0), slope=1, ls="--", lw=0.7, color=DARK)
+    ax.set_xlabel("Discovery mean Δy")
+    ax.set_ylabel("Evaluation mean Δy")
+    rho = x.rank().corr(y.rank())
+    ax.text(0.04, 0.90, f"ρ = {rho:.3f}", transform=ax.transAxes)
+    ax.legend(fontsize=6.5, loc="lower right", frameon=False)
 
 
 def plot(results: dict, output: Path) -> None:
-    style = {
-        "font.family": ["Arial", "DejaVu Sans"], "font.size": 8.3,
-        "axes.edgecolor": GRAY, "axes.spines.right": False, "axes.spines.top": False,
-        "axes.linewidth": 0.65, "xtick.color": INK, "ytick.color": INK,
-        "axes.labelcolor": INK, "text.color": INK, "axes.titleweight": "bold",
-        "axes.titlesize": 9, "svg.hashsalt": "positional",
-    }
+    style = {"font.family": "DejaVu Sans", "font.size": 8, "axes.titlesize": 9,
+             "axes.titleweight": "bold", "axes.spines.top": False, "axes.spines.right": False,
+             "axes.linewidth": 0.6, "axes.labelcolor": DARK, "text.color": DARK,
+             "xtick.labelsize": 7, "ytick.labelsize": 7, "svg.hashsalt": "matched-fig4"}
     with mpl.rc_context(style):
-        fig = Figure(figsize=(7.15, 7.05))
-        titles = [
-            "Polar sites on three polymers", "Aromatic minus aliphatic",
-            "Between polymers", "Within each polymer",
-            "Moving Glu to position 12", "Scale dependence of the shift",
-        ]
-        axes = []
-        for i, title in enumerate(titles):
-            y, height = [(0.785, 0.155), (0.408, 0.26), (0.07, 0.214)][i // 2]
-            x = 0.10 + (i % 2) * 0.502
-            ax = fig.add_axes([x, y, 0.36, height])
-            axes.append(ax)
-            fig.text(x - 0.095, y + height + 0.032, "abcdef"[i], weight="bold", fontsize=11.6)
-            ax.set_title(title, loc="left", pad=14, color=INK)
-            if i < 5:
-                ax.axvline(0, color="#98A9B9", lw=0.7, ls="--", zorder=0)
-            ax.tick_params(length=2.3, pad=2)
-        matched = results["matched"].set_index(["contrast", "surface"])
-        polar_panel(axes[0], matched, ["FWY", "AVILM"], ["FWY", "AVILM"],
-                    "Change in predicted score")
-        polar_panel(axes[1], matched, ["gap", "adjusted"], ["Raw", "Adjusted"],
-                    "Difference in predicted score")
-        joint = results["primary72_500"].set_index(["surface", "cls", "terminal"])
-        terminal_panel(axes[2], joint, ["−".join(pair) for pair in PAIRS],
-                       "Difference of positional contrasts")
-        terminal_panel(axes[3], joint, SURFACES, "Terminal minus internal score")
-        isomer_panels(axes[4], axes[5], results["parents"])
+        fig = Figure(figsize=(9, 10.4))
+        fig.text(0.04, 0.97, "a    Matched substitutions", weight="bold", fontsize=10)
+        grid = fig.add_gridspec(1, 3, left=0.07, right=0.95, bottom=0.717, top=0.944, wspace=0.15)
+        heatmaps(fig, [fig.add_subplot(slot) for slot in grid], results["fig4a"])
+        fig.text(0.5, 0.696, "Columns give the replacement residue. Dots indicate 95% intervals "
+                 "excluding zero. Grey cells have <5 parents.",
+                 ha="center", fontsize=7)
+        contrasts(fig.add_axes([0.08, 0.546, 0.35, 0.105]),
+                  fig.add_axes([0.525, 0.534, 0.415, 0.115]), results)
+        terminal = results["legacy72"].set_index(["terminal", "surface", "cls"])
+        for i, end in enumerate("NC"):
+            ax = fig.add_axes([0.075 + 0.307 * i, 0.302, 0.255, 0.155])
+            ax.set_title(("d    N terminus" if not i else "C terminus"), loc="left")
+            series(ax, terminal.loc[end], list(CLASSES), ["Aro", "Ali", "Bas", "Acd", "Pol", "G/P"],
+                   SURFACE_STYLES, 1)
+            if not i:
+                ax.set_ylabel("Terminal minus internal Δy")
+            ax.set_ylim(-5.1, 5.1)
+        replication(fig.add_axes([0.722, 0.302, 0.235, 0.155]), results["fig4e"])
+        fig.text(0.075, 0.268, "Filled symbols in d indicate q < 0.05 across all 72 contrasts.", fontsize=7)
+        summary = results["fig4f"]
+        delta = summary[summary.quantity == "advantage"].rename(
+            columns={"effect": "mean", "ci_low": "low", "ci_high": "high"})
+        delta = delta.set_index(["metric", "surface", "method"])
+        labels = ["Universal edit", "Polymer-conditioned", "Conditional grammar"]
+        styles = SURFACE_STYLES + [("Macro", DARK, "D")]
+        for i, (metric, title) in enumerate([("beneficial", "f    Target score"),
+                                             ("margin_success", "Margin"), ("joint", "Joint")]):
+            ax = fig.add_axes([0.075 + i * 0.318, 0.078, 0.247, 0.141])
+            ax.set_title(title, loc="left")
+            series(ax, delta.loc[metric], labels, ["Universal", "Polymer", "Grammar"], styles, 100)
+            ax.set_ylim(-21, 49)
+            if not i:
+                ax.set_ylabel("Success gain (pp)")
+        fig.legend(*ax.get_legend_handles_labels(), loc="lower center", ncol=4, frameon=False,
+                   bbox_to_anchor=(0.5, 0.011))
         fig.savefig(output / "fig4.svg", metadata={"Date": None})
-        fig.savefig(output / "fig4.png", dpi=510)
+        fig.savefig(output / "fig4.png", dpi=320)

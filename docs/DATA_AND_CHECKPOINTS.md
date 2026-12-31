@@ -1,6 +1,6 @@
 # Data, checkpoints and access
 
-The repository contains implementations, tests, nominal descriptor tables and selected historical summaries. Full exports, weights and trajectories are external. No permanent deposit of these files is claimed here. Preserve the original export order, versions, data rights and checksums when reproducing an analysis.
+The companion archive `Zenodo_Data_MH_v5_13.zip` contains data and documentation for manuscript v5.12 and SI v5.13. Access follows the data availability statement in the manuscript. Code is maintained here separately. Record the Git commit and verify the data against `SHA256SUMS.txt` before analysis. Use `SI_CROSSWALK.csv` for the table-to-file index and `FIELD_GUIDE.md` for field definitions.
 
 ## Source atlas
 
@@ -10,7 +10,27 @@ The atlas uses PE, PP, PET, PVC, NYLON and PMMA. PS is excluded. The lowest obse
 
 The original `sequence_surface_dataset_real5d_6surface.csv` SHA-256 is `dbb95ec4537e716e4e24df8a242f26095c84588e2e8473c1a5d5e4b573f343ac`. Re-exporting with another library version or changing line endings may change the digest. Exact row order matters for the seed-42 split. Group identical sequences across all six polymers before filtering. There are 1,454,142 training, 311,608 validation and 311,603 test pairs. An independent check of the original partition and the ref. 41 overlap is described in [validation](../validation/README.md).
 
-## Required external artifacts
+## Linking stored outputs to source labels
+
+The archive omits the original atlas labels. The `atlas_id` keys in `Supporting/Prediction_Calibration/` use the **complete** six-polymer atlas sorted by uppercase polymer, then uppercase sequence in ascending ASCII order, starting at 1. The SHA-256 of the ordered ASCII lines `polymer<TAB>sequence<LF>` is `a6d0562ebd71e99764856471fbcfbb6fbe9a4b9c8e5d721baee7e5b4f9817bfa`. This order serves only to assign IDs. Reconstruct the training split from the original row order.
+
+For sequence keys such as `aa1_key`, `u_terminal_key` and `sequence_key`, use the lowercase hexadecimal SHA-256 of the uppercase one-letter sequence encoded in ASCII, without whitespace or a trailing newline. Pair sequence keys with the polymer when joining scores. S59 also records a separate salted `draw` for sampling.
+
+The primary export gives same-polymer training neighbour counts. The `neighbour_mean` entries are aggregate metrics in `primary_metrics.csv`. Recomputing the individual means requires the external training labels. Average the minimum source scores of distinct training sequences exactly one substitution away on the same polymer. Compare with the predictor only where at least one such neighbour exists.
+
+## Scope of reanalysis
+
+| Stored records | Supported calculation |
+|---|---|
+| `Prediction_Calibration/S17a.csv` and `Train35A_draw_logs.csv` | Recalculate anchor summaries from fixed-fold metrics and 300 paired draws. Individual anchor identities are unavailable in the summaries. |
+| `Source_checks/`, `Matched_panel/` and `Table_S44/` | Check directions, partition exposure, matched minima and profile counts. The original pilot structures and executable would be needed to repeat that protocol. |
+| `Residue_order/`, `Editing/` and `Table_S64/` | Compare stored substitutions and isomers, summarise bootstrap results and select the minimum total score over six gaps per rigid placement. |
+| `Search/` | Compare recorded libraries, search budgets and policy summaries. S65 supplies ranked sequences. S66 supplies settings and per-fit summaries. |
+| `Fixed12_MD/` | Recalculate common-window medians from per-frame observables. Raw trajectories and topology files are needed to recompute geometry from coordinates. |
+
+`Supporting/Prediction_Calibration/Models/checkpoint_register.csv` identifies model files and their digests. Weights, embedding caches, simulation trajectories and force-field bundles are external. The archive links to third-party sources in `THIRD_PARTY_NOTICES.md`.
+
+## Inputs for additional calculations
 
 | Route | Required files |
 |---|---|
@@ -22,5 +42,4 @@ The original `sequence_surface_dataset_real5d_6surface.csv` SHA-256 is `dbb95ec4
 | [Generation](../generation/README.md) | Exact t6 snapshot or cache, Train32 head, reference test predictions and statistics, round logs and novelty reference. The fixed-length workflow has separate dependencies. |
 | [Trajectory analysis](../md_analysis/README.md) | Original XTC segments, ordered molecule counts and matching CHARMM-GUI topology files. |
 
-Before depositing any archive, record its byte size, SHA-256, provenance, access terms and code revision. Supply only checkpoints from trusted sources. Keep local paths, credentials, blinded identifiers and non-redistributable files outside Git.
-
+Supply only checkpoints from trusted sources. Keep local paths, credentials, blinded identifiers and non-redistributable files outside Git.

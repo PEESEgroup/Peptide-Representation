@@ -1,6 +1,6 @@
-# Surface-conditioned modelling of peptide–microplastic interactions: shared aromatic preferences and positional effects at fixed composition
+# Surface-conditioned modelling of peptide–polymer interactions: positional effects at fixed composition
 
-Across PE, PP and PET, replacing polar residues with aromatic residues at matched sites lowered the predicted interaction scores on average. A second analysis held amino-acid composition fixed and examined how exchanging residue positions changed the scores on PE and PET. Reporting both changes reveals when a relative shift towards PET arises from a larger loss on PE, even if the PET score also worsens.
+At fixed amino-acid composition, moving Glu to the C terminus shifted the predicted preference towards PET in 24 of 36 backgrounds. In 15, the predicted score improved on PET and worsened on PE. In four, both scores worsened, with the larger penalty on PE. Reporting the two changes separately distinguishes these routes to the same relative preference. Rigid placements changed the sign of the PE–PET contrast upon rotation in ten of 14 pairs. The predicted direction therefore remains a hypothesis for experimental testing.
 
 **Start with [the manuscript map](docs/MANUSCRIPT_CODE_MAP.md)** for current figures and SI tables. The original numbered figure directories preserve an earlier layout. The [data inventory](docs/DATA_AND_CHECKPOINTS.md) distinguishes included code from required external inputs. A checkout alone supports the tests below. Full scientific replay requires the corresponding archives.
 
@@ -18,6 +18,17 @@ python -m pytest -q tests
 
 The first three checks use the standard library. The test suite uses synthetic examples and requires neither training nor downloads of pretrained models. See [reproducibility](docs/REPRODUCIBILITY.md) for the release procedure.
 
+## Reanalyse the supporting data
+
+The companion data package for manuscript v5.12 and SI v5.13 contains derived scores, input structures, search summaries and contact data. Use the [data inventory](docs/DATA_AND_CHECKPOINTS.md) to identify the external inputs for each calculation. The following commands read the supplied ZIP without fitting a model or running molecular dynamics.
+
+```sh
+python -m interpretation.verify_fig4 --archive Zenodo_Data_MH_v5_13.zip
+python validation/supporting_checks.py --archive Zenodo_Data_MH_v5_13.zip
+```
+
+The second command checks Tables S44 and S64–S66. Supply `--atlas atlas.csv` to compare the Table S59 predictions with external source labels. See [validation](validation/README.md), [downstream calibration](transfer/README.md) and [PET contacts](md_analysis/README.md) for the additional analyses available from extracted tables.
+
 ## Analyses
 
 | Question | Entry point |
@@ -32,4 +43,3 @@ The first three checks use the standard library. The test suite uses synthetic e
 Within-polymer source scores have protocol-specific scales. The predictor produces point estimates. The fixed-composition findings are model predictions. The PET trajectories concern a separate fixed-length panel. The optional expert experiments and the exploratory variable-length search use distinct evaluation paths.
 
 The [release checklist](docs/PUBLIC_RELEASE_CHECKLIST.md) records outstanding archival and licensing decisions.
-

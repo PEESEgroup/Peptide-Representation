@@ -5,7 +5,9 @@ analyses require NumPy and pandas. Supply the frozen inputs for each analysis
 separately. The sample seed file and toy scorer only demonstrate the interface.
 The commands do not download data or weights.
 
-## Matched predictions on the pooled test partition (Table S62)
+The companion package contains selected predictions, settings, summaries and scoring-order records. For the archive route see [supporting-data checks](../../validation/README.md). The commands below use the original, more detailed input exports. The historical `cargo_flow` identifier corresponds to ARGO-Flow in the manuscript.
+
+## Matched predictions on the pooled test partition (Table S59)
 
 Use the complete primary test CSV with one row per `Sequence,surface` and columns
 `Score,predicted_score,predicted_score_norm`. Include both
@@ -34,7 +36,7 @@ to test labels. It reports source-scale RMSE, MAE, R² and Spearman correlation
 plus normalised errors by polymer and in balanced pools with and without PMMA.
 This compares complete inference procedures. It cannot isolate the encoder effect.
 
-## Logged search effort and offset replay (Table S63)
+## Logged search effort and offset replay (Tables S61 and S62)
 
 ```bash
 python "$audit" budget --runs archive --test test.csv --reference references.csv \
@@ -43,7 +45,7 @@ python "$audit" budget --runs archive --test test.csv --reference references.csv
 
 The archive has subdirectories `train32_target_only`, `response_profile`,
 `cargo_flow` and, for the historical comparison, `calibrated_response_profile`.
-Use all four archived directories for Table S63. Each contains
+Use all four archived directories for Tables S61 and S62. Each contains
 `train42_config.json`, `train42_training_history.csv`,
 `train42_final_samples.csv`, and `_scoring_tmp/{stage}_{method}_scored.csv`,
 where stages are `round000` onward and `final`. The optional `--verify-t6` checks

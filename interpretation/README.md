@@ -1,15 +1,45 @@
 # Matched substitutions and positional isomers
 
-Run from the repository root with NumPy and pandas. Plotting uses Matplotlib. Parquet input additionally requires PyArrow.
+## Check the deposited predictions
 
-```bash
-python -m interpretation.positional --input /path/to/original_predictions.csv.gz --output runs/position --plot
+Run from the repository root with NumPy and pandas.
+
+```sh
+python -m interpretation.verify_fig4 --archive /path/to/Zenodo_Data_MH_v5_13.zip
 python -m unittest discover -s tests -p test_positional.py
 ```
 
-Use an empty or new output directory. The command accepts a matched-only CSV, a gzip-compressed CSV or the combined `counterfactual_effects_raw.parquet` archive. These are external inputs. A `source_dataset` column selects the exact label `matched_64_PE_PP_PET_counterfactual` by default. Set `--panel` to select another label. The output contains parent sequences and per-site results. Check redistribution terms before sharing it.
+The first command also accepts an extracted directory containing `Supplementary_Data/` and `Supporting/`. It reads Supplementary Data 2 and the `Editing/` and `Residue_order/` tables under `Supporting/`. Add `--output runs/fig4` with Matplotlib installed to export CSV files and a numerical redraw of Fig. 4 as SVG and PNG. Use an empty or new output directory. The redraw uses text labels for the chemical examples and preserves the quantitative comparisons.
 
-## Input contract
+The workbook contains 43,776 predicted substitutions in 64 peptides on PE, PP and PET. The predictor saw 41 of those peptides in training, 17 in validation and six in testing. The 120 discovery peptides for the editing rules are disjoint from the 64 evaluation peptides. The verifier uses existing predictions and recorded decisions without refitting either the predictor or the editing rules.
+
+| Panel | Data and calculation |
+|---|---|
+| 4a | Recalculate the support and mean of each substitution in `mutation_level`, averaging sites within a parent first. Compare the 1,026 supported means with the single-surface `matrix_summary` rows in `controlled_effects`. Plot the unadjusted `effect` and the nominal interval flags recorded in the workbook. |
+| 4b | Use the peptide-weighted mean of polar-to-aromatic changes in Table S63a. Ser to Phe illustrates this category. |
+| 4c,d | Use all 20 residues in `legacy72.csv`. Panel c gives C-terminal acidic and polar contrasts. Panel d displays 36 within-polymer effects and uses the joint correction over all 72 tests in Table S33. |
+| 4e | Compute effects from `discovery_substitutions.csv.gz` and `mutation_level`. Average sites and then available polymers within a parent. Average over at least five parents per panel. Check the 342 shared edits against `edit_replication.csv` (284 with matching signs, Spearman ρ = 0.872). |
+| 4f | Check all 576 decisions in `editing_audit` and `editing_decisions.csv.gz` against archived scores and `training_normalization.csv`. Compare each with the 18 same-site alternatives in `matched_random_alternatives.csv.gz`. Recalculate the 180 estimates and intervals in `editing_summary.csv` using `paired_sequence_bootstrap_weights.csv.gz`. Plot success-rate differences in percentage points. |
+
+The universal and additive polymer rules make identical choices in 192/192 comparisons. Each lowers the target score in 148/192 and also increases the margin in 98/192. Treat the shared decisions as one set of outcomes.
+
+## Residue-order tables
+
+The verifier restores the single-precision values of `wild_type_score`, `mutant_score` and `delta_y` separately from their decimal representations, then uses double precision for aggregation. It removes zero padding from the matched identifiers for the bootstrap and matches editing records by sequence, position, polymer and replacement.
+
+* **S33 and S58.** Subtract the mean internal effect from the terminal effect within each parent and exact edit. Average edits within each replacement class and parents within each contrast. The polymers share 500 resamples of 64 parents in lexicographic order of unpadded IDs (NumPy `default_rng(42)`). Each two-sided centred bootstrap test counts absolute deviations from the estimate at least as large as its magnitude and adds one to the numerator and denominator. Apply Benjamini–Hochberg separately to each family. Eight of 72 tests meet q < 0.05 with all 20 residues. Excluding Cys and Pro gives 39,168 substitutions and seven of 72 tests in `primary72_500.csv`. Also excluding Gly gives five of 60 tests. The 10,000-draw file is a sensitivity analysis.
+* **S55.** Match identical starting residues at position 12 and positions 2–11. At each of 46 sites, compare Glu and Gln terminal and internal isomers on PE and PET. Average sites within each parent before computing D = δ(PE) − δ(PET). The 19 Glu exchanges with δ(PE) > 0 and δ(PET) < 0 come from 15 parents.
+* **S56.** The 36 parents follow lexicographic sequence order in S55. Connect parents at Hamming distance ≤2 and order the 29 components by first appearance. For each scheme, initialise Python `random.Random(42)` and draw 29 clusters or 36 parents with replacement 20,000 times using `randrange`. Every occurrence of a cluster contributes all its members. Average over parent occurrences. Take the 501st and 19,501st ordered values for each of four statistics. The verifier compares all eight rows against `S56_intervals.csv`. These intervals describe between-parent variation conditional on the fitted predictor.
+* **S57.** In `scale_sensitivity.csv`, the multiplier ratio is PET/PE. Table S57 uses its reciprocal. Count sign agreement in `thresholds.csv` only when both absolute contrasts exceed each threshold.
+* **S63 and S63a.** At each N/Q/S/T site compare the mean of FWY with that of AVILM. For S63, average the 175 site contrasts per polymer. The adjusted estimate uses a regression at each site on an intercept, aromatic indicator, [Kyte–Doolittle hydropathy](https://web.expasy.org/protscale/pscale/Hydropath.Doolittle.html) and side-chain heavy-atom count. The size ranges are disjoint. For S63a, average the FWY effects within each peptide and give each of the 63 eligible peptides equal weight. `S63_weighting.csv` records both estimators.
+
+## Optional analysis of an external scan
+
+```sh
+python -m interpretation.positional --input /path/to/original_predictions.csv.gz --output runs/position --plot
+```
+
+The raw-scan command accepts CSV, CSV.gz or Parquet (PyArrow required). A `source_dataset` column selects `matched_64_PE_PP_PET_counterfactual` unless overridden with `--panel`. Supply all 17 non-identity alternatives in the training alphabet or all 19 canonical alternatives to include the full 20-residue family. The optional `scan_diagnostics` plots cover the restricted alphabet, isomer contrasts and rescaling. The archive command above uses separate discovery and editing inputs for panels e and f.
 
 Each row describes one directed, non-identity substitution. The fitted predictor and its score transformation remain fixed. The primary analysis requires a complete scan for each parent on PE, PP and PET.
 
@@ -21,19 +51,4 @@ Each row describes one directed, non-identity substitution. The fitted predictor
 | `mutant_score`, `delta_score` | Mutant prediction and mutant minus parent prediction, both on the corresponding calibrated source scale. |
 | `wildtype_score`, `mutant_sequence` | Optional checks on score arithmetic and edit identity. |
 
-Parents must use the training alphabet. Supply all 17 alternatives per site on that alphabet or all 19 canonical alternatives. The script rejects missing or duplicated observations. The primary analysis excludes Cys and Pro. A complete 20-residue archive also produces a separate historical sensitivity table pooling Gly/Pro and including Cys in the polar class.
-
-## Outputs
-
-| Study component | Files and interpretation |
-|---|---|
-| Fig. 4a,b and Table S58 | `matched_sites.csv` and `matched.csv` compare FWY with AVILM at identical N/Q/S/T sites. Means are taken over replacements, sites and then parents. The adjusted coefficient comes from a per-site linear fit to an intercept, aromatic indicator, [Kyte–Doolittle hydropathy](https://web.expasy.org/protscale/pscale/Hydropath.Doolittle.html) and side-chain heavy-atom count. The two size ranges are disjoint, so this adjustment extrapolates. |
-| Fig. 4c,d and Table S33 | `primary72_500.csv` and `primary72_10000.csv` give both the original bootstrap depth and the higher-resolution check. `legacy72.csv` uses all canonical replacements when supplied. `primary_classes.csv` gives parent-weighted class means. |
-| Fig. 4e and Table S55 | `isomer_sites.csv` and `parents.csv` pair identical starting residues at position 12 and positions 2–11. Each Glu or Gln contrast equals the terminal mutant score minus its internal counterpart. The double difference D is the PE contrast minus the PET contrast. |
-| Table S56 | `clusters2.csv` and `clusters1.csv` use connected components of parents at Hamming distances up to two and one, respectively. `thresholds.csv` counts sign agreements where both absolute D values exceed each threshold. Exact ties have no sign. |
-| Fig. 4f and Table S57 | `scale_sensitivity.csv` varies the relative PET multiplier. `parents.csv` gives the positive breakpoint for each parallel response. Use repeatable `--ratio` arguments for additional positive multipliers. |
-| Provenance and optional graphics | `analysis.json` records the input SHA-256, software versions, seeds and retained sample sizes. `--plot` writes `fig4.png` and `fig4.svg`. |
-
-For the terminal contrasts, internal sites are averaged within a parent and exact edit before pooling by replacement class. The same parent draws are used for all polymers. The two-sided centred bootstrap compares the absolute deviation of each bootstrap mean from the observed mean with the magnitude of the observed mean, adding one to the exceedance count and the number of valid draws. The 36 within-polymer and 36 between-polymer contrasts share one Benjamini–Hochberg adjustment. Each requires at least five contributing parents. Seed 42 controls parent resampling. The first 500 of 10,000 draws give the plotted terminal contrasts.
-
-Parent sequences ending in Glu or Gln cannot supply both non-identity focal replacements and are excluded from the paired analysis. For each clustering threshold the bootstrap draws whole clusters with replacement 20,000 times using seed 20261217. Every sampled parent receives the multiplicity of its cluster. The intervals describe between-background variation conditional on a fixed predictor. The calculations do not provide independent adsorption or simulation evidence.
+The complete analysis requires at least five parents per terminal contrast and non-zero paired contrasts for S56. Outputs include parent sequences. Check redistribution terms before sharing results.

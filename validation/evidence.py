@@ -39,18 +39,23 @@ def directions(data):
             "Unknown split")
     require(data.panel.isin(["S43", "S47", "S51"]).all() and
             not data[["family", "surface"]].isna().any().any(), "Unknown group")
-    for col in ["aa1", "aa2"]:
-        require(data[col].str.fullmatch(DOMAIN, na=False).all(), "Expected in-domain edits")
-    for row in data.itertuples():
-        h = sum(a != b for a, b in zip(row.aa1, row.aa2))
-        if row.panel == "S51":
-            require(h == 2 and sorted(row.aa1) == sorted(row.aa2), "Invalid swap")
-        else:
-            require(h == 1, "Expected single substitution")
+    if {"aa1", "aa2"} <= set(data):
+        validate_edits(data)
+    else:
+        # Public sequence IDs permit grouping and pairing, not sequence reconstruction.
+        for col in ("aa1_key", "aa2_key"):
+            require(col in data and data[col].str.fullmatch("[0-9a-f]{64}", na=False).all(),
+                    f"Missing or invalid SHA-256 column {col}")
+        require((data.aa1_key != data.aa2_key).all(), "A directed edit must have distinct keys")
+        require("in18" in data and data.in18.eq(True).all(), "Unexpected alphabet flag")
     train = (data.p1 == "train") | (data.p2 == "train")
     test = (data.p1 == "test") & (data.p2 == "test")
-    data = data.assign(partition=np.select([train, test], ["includes_train", "both_test"],
-                                           default="validation_no_train"))
+    exposure = np.select([train, test], ["includes_train", "both_test"],
+                         default="validation_no_train")
+    for field, expected in [("training", train), ("both_test", test), ("partition", exposure)]:
+        if field in data:
+            require(data[field].eq(expected).all(), f"Inconsistent {field} annotation")
+    data = data.assign(partition=exposure)
     rows = []
     for (panel, family), block in data.groupby(["panel", "family"]):
         groups = list(block.groupby("surface"))
@@ -61,6 +66,56 @@ def directions(data):
                 rows.append(dict(table=panel, family=family, surface=surface, subset=subset,
                                  **direction_stats(part)))
     return pd.DataFrame(rows)
+
+
+def validate_edits(data):
+    for col in ["aa1", "aa2"]:
+        require(data[col].str.fullmatch(DOMAIN, na=False).all(), "Expected in-domain edits")
+    for row in data.itertuples():
+        h = sum(a != b for a, b in zip(row.aa1, row.aa2))
+        if row.panel == "S51":
+            require(h == 2 and sorted(row.aa1) == sorted(row.aa2), "Invalid swap")
+        else:
+            require(h == 1, "Expected single substitution")
+
+
+def positions(data):
+    """Table S52 point estimates. Keep the two directed class contrasts separate."""
+    for key in ["u_terminal_key", "v_interior_key", "background_key"]:
+        require(data[key].str.fullmatch("[0-9a-f]{64}", na=False).all(), f"Invalid {key}")
+    require((data.u_terminal_key != data.v_interior_key).all(), "Duplicate isomers")
+    require(np.isfinite(data.source_difference).all(), "Non-finite source difference")
+    require(data.position.between(2, 11).all(), "Unexpected internal position")
+    acid = data.b.isin(list("DE"))
+    polar = data.b.isin(list("NQST"))
+    require(((acid & data.replacement_class.eq("acidic")) |
+             (polar & data.replacement_class.eq("polar"))).all(), "Unexpected residue class")
+    require(~((acid & data.a.isin(list("DE"))) | (polar & data.a.isin(list("NQST")))).any(),
+            "Within-class exchange")
+    groups = {"D/E vs other": acid, "N/Q/S/T vs other": polar,
+              "D/E vs N/Q/S/T": acid & data.a.isin(list("NQST"))}
+    groups.update({f"{b}/{a}": (data.b == b) & (data.a == a)
+                   for b in "DE" for a in "NQST"})
+    rows = []
+    for name, mask in groups.items():
+        subset = data[mask]
+        require(len(subset) > 0, f"Missing contrast {name}")
+        changes = subset.groupby(["background_key", "a", "b"]).source_difference.mean()
+        values = changes.groupby(level=0).mean()
+        rows.append(dict(terminal_minus_interior=name, pairs=len(subset),
+                         backgrounds=len(values), mean=values.mean(), median=values.median(),
+                         positive=(values > 0).sum(), negative=(values < 0).sum()))
+    return pd.DataFrame(rows)
+
+
+def join_profiles(panel, profiles):
+    profiles = profiles.rename(columns={"peptide": "sequence", "polymer": "surface",
+                                       "final_rows": "numeric_rows"})
+    joined = panel.merge(profiles, on=["sequence", "surface"], how="outer", validate="1:1")
+    require(len(joined) == 192 and joined.job.nunique() == 192, "Inconsistent job keys")
+    require(np.allclose(joined.raw_local, joined.observed_local_score, rtol=0, atol=1e-8),
+            "Local minima differ between matched panel and profiles")
+    return joined
 
 
 def historical(data):
@@ -121,8 +176,11 @@ def reference(data, eligibility, predictions):
     require(len(paired) == 6, "Expected six paired measurements")
     rows = []
     for polymer in ["PE", "PP"]:
-        require(np.allclose(data[polymer], data["score_" + polymer], atol=1e-4, rtol=0),
-                "Scores differ between prediction and comparison files")
+        if "score_" + polymer in data:
+            match = np.allclose(data[polymer], data["score_" + polymer], atol=1e-4, rtol=0)
+        else:
+            match = data[polymer].round(2).eq(data[polymer + "_score_display"]).all()
+        require(match, "Scores differ between prediction and comparison files")
         designed = paired[paired.published_name.str.match("EDL|MCTS")]
         require(len(designed) == 4, "Design subset mismatch")
         for subset, block in [("all", paired), ("designed only", designed)]:
@@ -133,19 +191,39 @@ def reference(data, eligibility, predictions):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("panel", choices=["directions", "historical", "reference"])
+    p.add_argument("panel", choices=["directions", "historical", "positions", "reference"])
     p.add_argument("input", type=Path)
     p.add_argument("out", type=Path)
     p.add_argument("--eligibility", type=Path)
     p.add_argument("--predictions", type=Path)
+    p.add_argument("--profiles", type=Path, help="Table S44 original job row counts")
+    p.add_argument("--forces", type=Path, help="Table S60 external paired forces in pN")
     args = p.parse_args()
+    if args.profiles and args.panel != "historical":
+        p.error("--profiles applies only to historical")
+    if args.forces and args.panel != "reference":
+        p.error("--forces applies only to reference")
     data = pd.read_csv(args.input)
+    if args.profiles:
+        data = join_profiles(data, pd.read_csv(args.profiles))
     if args.panel == "reference":
         if not (args.eligibility and args.predictions):
             p.error("reference requires --eligibility and --predictions")
-        result = reference(data, pd.read_csv(args.eligibility), pd.read_csv(args.predictions))
+        eligibility = pd.read_csv(args.eligibility)
+        if args.forces:
+            forces = pd.read_csv(args.forces, usecols=["published_name", "force_PE_pN", "force_PP_pN"])
+            measured = eligibility[eligibility.eligible & eligibility.ref41_SMFM.eq("Yes")]
+            require(len(forces) == 6 and set(forces.published_name) == set(measured.published_name),
+                    "Supply exactly the six measured eligible identifiers")
+            require(np.isfinite(forces[["force_PE_pN", "force_PP_pN"]]).all().all(),
+                    "Incomplete force records")
+            data = data.merge(forces, on="published_name", how="left", validate="1:1")
+        if not {"force_PE_pN", "force_PP_pN"} <= set(data):
+            p.error("Missing forces. Supply --forces from the external experimental workbook.")
+        result = reference(data, eligibility, pd.read_csv(args.predictions))
     else:
-        result = {"directions": directions, "historical": historical}[args.panel](data)
+        result = {"directions": directions, "historical": historical,
+                  "positions": positions}[args.panel](data)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     result.to_csv(args.out, index=False)
 

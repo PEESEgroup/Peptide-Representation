@@ -1,4 +1,4 @@
-"""Evaluate frozen downstream withholding folds for Tables S17a,c, S50 and S60.
+"""Evaluate frozen downstream withholding folds for Tables S17a–c and S50.
 
 The encoder saw every polymer. The target was withheld from downstream fitting.
 """
@@ -111,7 +111,7 @@ def summaries(folds: pd.DataFrame, draws: pd.DataFrame) -> dict[str, pd.DataFram
     per_target["offset_min"] = grouped.offset_rmse.min()
     per_target["offset_max"] = grouped.offset_rmse.max()
     per_target = per_target.reset_index()
-    tables = {"S17a": folds, "anchor_draws": draws, "S60_by_target": per_target}
+    tables = {"S17a": folds, "anchor_draws": draws, "anchor_by_target": per_target}
     macro = []
     for scope, targets in [("primary", SURFACES[:-1]), ("all", SURFACES)]:
         baseline = folds[folds.surface.isin(targets)]
@@ -133,21 +133,35 @@ def summaries(folds: pd.DataFrame, draws: pd.DataFrame) -> dict[str, pd.DataFram
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--folds", type=Path, required=True, help="Train34B result root")
-    parser.add_argument("--anchors", type=Path, required=True, help="Train35A result root")
+    inputs = parser.add_mutually_exclusive_group(required=True)
+    inputs.add_argument("--folds", type=Path, help="Train34B result root")
+    inputs.add_argument("--tables", type=Path, help="Supporting/Prediction_Calibration directory")
+    parser.add_argument("--anchors", type=Path, help="Train35A result root")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.output.exists() and any(args.output.iterdir()):
         parser.error("Choose a new or empty output directory")
+    if bool(args.folds) != bool(args.anchors):
+        parser.error("Use --folds and --anchors together, or --tables alone")
+    if args.tables:
+        diagnostics = pd.read_csv(args.tables / "S17a.csv").set_index("surface")
+        if not diagnostics.index.is_unique or set(diagnostics.index) != set(SURFACES):
+            parser.error("Expected six distinct S17a targets")
+        records = pd.read_csv(args.tables / "Train35A_draw_logs.csv")
     folds, draws = [], []
     for surface in SURFACES:
-        folder = f"LOSO_{surface}"
-        predictions = args.folds / folder / f"predicted_scores_{folder}.csv"
-        scores = pd.read_csv(predictions, usecols=["Sequence", "surface", "Score", "predicted_score"])
-        fold = evaluate_fold(scores, surface)
+        if args.tables:
+            fold = {"surface": surface, **diagnostics.loc[surface].to_dict()}
+            fold["queries"] = int(fold["queries"])
+            log = records
+        else:
+            folder = f"LOSO_{surface}"
+            predictions = args.folds / folder / f"predicted_scores_{folder}.csv"
+            scores = pd.read_csv(predictions, usecols=["Sequence", "surface", "Score", "predicted_score"])
+            fold = evaluate_fold(scores, surface)
+            log = pd.read_csv(args.anchors / folder / "predicted_score" / "train35A_results.csv")
         folds.append(fold)
-        log = args.anchors / folder / "predicted_score" / "train35A_results.csv"
-        draws.append(evaluate_draws(pd.read_csv(log), fold))
+        draws.append(evaluate_draws(log, fold))
     tables = summaries(pd.DataFrame(folds), pd.concat(draws, ignore_index=True))
     args.output.mkdir(exist_ok=True, parents=True)
     for name, table in tables.items():

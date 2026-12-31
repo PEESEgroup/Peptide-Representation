@@ -1,5 +1,21 @@
 # PET contact analysis
 
+## Derived frame data in the supporting archive
+
+Use `DATA` for the extracted archive root. The following route requires NumPy and pandas only.
+
+```sh
+python md_analysis/common_window.py DATA/Supporting/Fixed12_MD/MD_frame_metrics.csv runs/contact_tables --from-frames
+```
+
+Production-relative time starts at 0 ps in this table. The program selects the 201 frames from 0 through 2,000 ps for each replica and checks consistency between the minimum distance and occupancy at each cutoff. Compare the 27 rows of `replicas.csv` with `MD_common_2ns_sensitivity.csv`. The nine rows of `medians.csv` report atom-contact fractions, frame occupancies and final distances across three replicas per peptide and cutoff. The reported fractions range from 0 to 1. Multiply by 100 for percentages.
+
+The table route summarises existing frame measurements. It does not read coordinates. Separate tables `S48_PET_contacts.csv` and `S48_shared_water.csv` supply the group and water counts. Supplementary Data 4 covers the full observation windows of 2 or 5 ns.
+
+## Coordinate input
+
+The original trajectories and matching topologies are external to the supporting archive.
+
 ```sh
 python md_analysis/common_window.py inputs.csv runs/contact --water
 ```

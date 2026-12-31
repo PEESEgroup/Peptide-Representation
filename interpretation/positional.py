@@ -1,10 +1,12 @@
-"""Matched 12-mer substitutions and positional isomers for Fig. 4 and Tables S33, S55–S58."""
+"""Matched substitutions and isomers for Tables S33, S55–S58, S63 and S63a."""
 
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
+import math
+import random
 from pathlib import Path
 
 import numpy as np
@@ -22,7 +24,10 @@ SCALE_RANGE = (0.90 / 1.10, 1.10 / 0.90)
 RATIOS = (0.5, SCALE_RANGE[0], 1.0, SCALE_RANGE[1], 2.0)
 THRESHOLDS = (0.0, 0.1, 0.25, 0.5, 1.0, 2.0)
 PARENT_SEED = 42
-CLUSTER_SEED = 20261217
+CLUSTER_SEED = 42
+S56_DRAWS = 20_000
+S56_RANKS = (501, 19_501)  # Ordered values, counting from one.
+S56_METRICS = ("agree", "E_positive", "E_D", "difference")
 
 
 def read_panel(path: Path, panel: str = PANEL) -> pd.DataFrame:
@@ -228,16 +233,66 @@ def hamming_clusters(sequences: pd.Index, distance: int) -> np.ndarray:
     return np.unique(adjacency.argmax(axis=1), return_inverse=True)[1].ravel()
 
 
+def _intervals(parents: pd.DataFrame, groups: np.ndarray, unit: str) -> pd.DataFrame:
+    """Table S56. Draw units in first-parent order and weight each parent occurrence."""
+    values = []
+    for e, q in zip(parents.E_D, parents.Q_D):
+        if not (np.isfinite(e) and np.isfinite(q) and e and q):
+            raise ValueError("S56 requires finite, non-zero paired contrasts")
+        values.append((int((e > 0) == (q > 0)), int(e > 0), e, e - q))
+    units = [np.flatnonzero(groups == g).tolist() for g in range(int(groups.max()) + 1)]
+    n = len(units)
+
+    def means(rows):
+        return tuple(math.fsum(col) / len(rows) for col in zip(*rows))
+
+    # The parent and cluster schemes each start with a new Python RNG.
+    rng = random.Random(CLUSTER_SEED)
+    samples = [[] for _ in S56_METRICS]
+    for _ in range(S56_DRAWS):
+        sample = [values[i] for _ in range(n) for i in units[rng.randrange(n)]]
+        for column, value in zip(samples, means(sample)):
+            column.append(value)
+    rows = []
+    for name, estimate, column in zip(S56_METRICS, means(values), samples):
+        column.sort()
+        lo, hi = (column[rank - 1] for rank in S56_RANKS)
+        rows.append((name, unit, len(values), n, S56_DRAWS, CLUSTER_SEED,
+                     *S56_RANKS, estimate, lo, hi))
+    return pd.DataFrame(rows, columns=[
+        "statistic", "resampling_unit", "n_parents", "n_units", "draws", "seed",
+        "lower_rank", "upper_rank", "estimate", "lower_95", "upper_95",
+    ])
+
+
 def cluster_intervals(parents: pd.DataFrame, distance: int) -> tuple[np.ndarray, pd.DataFrame]:
     groups = hamming_clusters(parents.index, distance)
-    n_groups = int(groups.max()) + 1
-    # Whole clusters share multiplicity. Divide by the actual number of
-    # sampled parents rather than giving small and large clusters equal weight.
-    weights = draw_counts(n_groups, 20_000, CLUSTER_SEED)[:, groups]
-    cols = ["agree", "difference", "E_dPE", "E_dPET", "E_D", "Q_dPE", "Q_dPET", "Q_D"]
-    result = summarise(parents[cols].rename_axis(columns="quantity"), weights)
-    result["clusters"] = n_groups
-    return groups + 1, result
+    return groups + 1, _intervals(parents, groups, "cluster")
+
+
+def s56_intervals(parents: pd.DataFrame) -> pd.DataFrame:
+    # The S55 rows follow lexicographic sequence order, unlike S58's ID order.
+    parents = parents.sort_index()
+    if parents.index.has_duplicates or parents.empty:
+        raise ValueError("Expected one row per parent sequence")
+    clustered = cluster_intervals(parents, 2)[1]
+    individual = _intervals(parents, np.arange(len(parents)), "parent")
+    return pd.concat([clustered, individual], ignore_index=True)
+
+
+def site_contrasts(sites: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """S63 averages over sites. S63a weights each contributing parent equally."""
+    by_site = sites.groupby("surface").agg(
+        sites=("gap", "size"), unadjusted=("gap", "mean"), adjusted=("adjusted", "mean"),
+    )
+    parent_means = sites.groupby(["sequence_id", "surface"]).FWY.mean()
+    by_parent = parent_means.groupby("surface").agg(["size", "mean", "std"])
+    by_parent = by_parent.rename(columns={"size": "parents"})
+    by_parent["substitutions"] = by_site.sites * len(CLASSES["Aromatic"])
+    by_parent["per_edit_mean"] = sites.groupby("surface").FWY.mean()
+    by_site["per_parent_aro"] = by_parent["mean"]
+    return tuple(t.reindex(SURFACES).rename_axis("polymer").reset_index()
+                 for t in (by_site, by_parent))
 
 
 def threshold_counts(parents: pd.DataFrame) -> pd.DataFrame:
@@ -277,6 +332,9 @@ def analyse(df: pd.DataFrame, ratios: list[float]) -> dict[str, pd.DataFrame]:
     results = {
         f"primary72_{n}": joint_tests(terminal, weights[:n]) for n in (500, 10_000)
     }
+    # Repeat the correction on the 60 remaining tests for the S58 sensitivity check.
+    without_gly = terminal.loc[:, terminal.columns.get_level_values("cls") != "Gly"]
+    results["S58_without_gly"] = joint_tests(without_gly, weights[:500])
     if len(df) > len(edits):
         legacy = terminal_effects(classify(df, legacy=True), ids)
         results["legacy72"] = joint_tests(legacy, weights[:500])
@@ -287,6 +345,7 @@ def analyse(df: pd.DataFrame, ratios: list[float]) -> dict[str, pd.DataFrame]:
     by_parent = sites.groupby(["sequence_id", "surface"]).mean().unstack("surface").reindex(ids)
     if (by_parent.count() < 5).any():
         raise ValueError("At least five parents with matched polar sites are required")
+    results["S63_weighting"], results["S63a"] = site_contrasts(sites)
     results["matched_sites"] = sites.reset_index()
     results["matched"] = summarise(by_parent, weights)
     positions, parents = isomer_pairs(edits)
@@ -294,9 +353,8 @@ def analyse(df: pd.DataFrame, ratios: list[float]) -> dict[str, pd.DataFrame]:
     results["scale_sensitivity"] = scale_counts(parents, ratios)
     results["thresholds"] = threshold_counts(parents)
     for distance in (1, 2):
-        groups, estimates = cluster_intervals(parents, distance)
-        parents[f"cluster{distance}"] = groups
-        results[f"clusters{distance}"] = estimates
+        parents[f"cluster{distance}"] = hamming_clusters(parents.index, distance) + 1
+    results["S56_intervals"] = s56_intervals(parents)
     results["parents"] = parents.reset_index()
     return results
 
@@ -308,7 +366,7 @@ def main() -> None:
     parser.add_argument("--panel", default=PANEL, help="Exact source_dataset label")
     parser.add_argument("--ratio", action="append", type=float, default=[],
                         help="Additional relative PET scale, repeatable")
-    parser.add_argument("--plot", action="store_true", help="Also write Figure 4 as SVG and PNG")
+    parser.add_argument("--plot", action="store_true", help="Export supplementary diagnostics as SVG and PNG")
     args = parser.parse_args()
     df = read_panel(args.input, args.panel)
     ratios = sorted(set(RATIOS).union(args.ratio))
@@ -328,7 +386,7 @@ def main() -> None:
     }
     (args.output / "analysis.json").write_text(json.dumps(metadata, indent=2), encoding="utf-8")
     if args.plot:
-        from .figure4 import plot
+        from .diagnostics import plot
 
         plot(results, args.output)
 

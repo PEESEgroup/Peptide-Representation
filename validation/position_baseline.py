@@ -1,4 +1,4 @@
-"""Table S60: additive residue-position regressions, one per polymer.
+"""Table S15b. additive residue-position regressions, one per polymer.
 
 Use the frozen atlas in its ORIGINAL row order. Rebuilding the split after
 filtering PMMA or sorting the sequence strings changes the evaluation keys.
