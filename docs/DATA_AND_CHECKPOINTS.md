@@ -1,6 +1,18 @@
 # Data, checkpoints and access
 
-The companion archive `Zenodo_Data_MH_v5_13.zip` contains data and documentation for manuscript v5.12 and SI v5.13. Access follows the data availability statement in the manuscript. Code is maintained here separately. Record the Git commit and verify the data against `SHA256SUMS.txt` before analysis. Use `SI_CROSSWALK.csv` for the table-to-file index and `FIELD_GUIDE.md` for field definitions.
+## Public dataset
+
+T. Wang and F. You, *Supporting data for “Surface-conditioned modelling of peptide–polymer interactions: positional effects at fixed composition”*, [Zenodo, version 5.13](https://doi.org/10.5281/zenodo.25846329), 2026. DOI [10.5281/zenodo.25846329](https://doi.org/10.5281/zenodo.25846329).
+
+The data accompany manuscript v5.13 and Supplementary Information v5.14. Download `Zenodo_Data_MH_v5_13.zip` (167,739,073 bytes) from the DOI landing page. The SHA-256 digest of the ZIP is
+
+```text
+a86477b76cb6e7e2ace18b0b50e17e829320d267fc4f264803037e20097f6c22
+```
+
+After extraction, use `SHA256SUMS.txt` to verify the files, `SI_CROSSWALK.csv` to locate each figure or table and `FIELD_GUIDE.md` to interpret the variables. The analysis code is maintained separately in this repository.
+
+The authors’ original data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials retain the licences and attribution requirements listed in `THIRD_PARTY_NOTICES.md`. The PepBD_Plastics surface structures retain their MIT licence. The [external workbook for Table S60](https://doi.org/10.1021/acscentsci.5c02193.s002) remains at its source under CC BY-NC 4.0. The Zenodo licence applies to the authors’ data only and grants no licence to the software here.
 
 ## Source atlas
 

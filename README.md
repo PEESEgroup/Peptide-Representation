@@ -20,7 +20,11 @@ The first three checks use the standard library. The test suite uses synthetic e
 
 ## Reanalyse the supporting data
 
-The companion data package for manuscript v5.12 and SI v5.13 contains derived scores, input structures, search summaries and contact data. Use the [data inventory](docs/DATA_AND_CHECKPOINTS.md) to identify the external inputs for each calculation. The following commands read the supplied ZIP without fitting a model or running molecular dynamics.
+Download [the supporting data from Zenodo](https://doi.org/10.5281/zenodo.25846329) (version 5.13, DOI `10.5281/zenodo.25846329`). The archive accompanies manuscript v5.13 and Supplementary Information v5.14. It includes derived scores, input structures, search summaries and contact data.
+
+The authors’ original data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials retain the licences and attribution requirements listed in `THIRD_PARTY_NOTICES.md`. The data licence does not cover the software in this repository.
+
+Use the [data inventory](docs/DATA_AND_CHECKPOINTS.md) to identify the external inputs for each calculation. The following commands read the supplied ZIP without fitting a model or running molecular dynamics.
 
 ```sh
 python -m interpretation.verify_fig4 --archive Zenodo_Data_MH_v5_13.zip

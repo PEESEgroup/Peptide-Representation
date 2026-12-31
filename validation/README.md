@@ -1,6 +1,6 @@
 # Checks against external evidence
 
-Run the commands from the repository root with NumPy and pandas installed. Replace `DATA` with the root of the extracted companion archive. Use new output paths under `runs/`. Only the optional position baseline fits a regression.
+Run the commands from the repository root with NumPy and pandas installed. Download [the v5.13 dataset from Zenodo](https://doi.org/10.5281/zenodo.25846329). Replace `DATA` with the root of the extracted archive. Use new output paths under `runs/`. Only the optional position baseline fits a regression.
 
 ## Checks directly from the archive
 

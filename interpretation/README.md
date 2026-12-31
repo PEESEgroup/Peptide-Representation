@@ -2,7 +2,7 @@
 
 ## Check the deposited predictions
 
-Run from the repository root with NumPy and pandas.
+Download [the v5.13 dataset](https://doi.org/10.5281/zenodo.25846329) and keep the ZIP intact for the commands below. Run from the repository root with NumPy and pandas.
 
 ```sh
 python -m interpretation.verify_fig4 --archive /path/to/Zenodo_Data_MH_v5_13.zip

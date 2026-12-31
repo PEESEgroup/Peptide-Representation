@@ -2,7 +2,7 @@
 
 **Surface-conditioned modelling of peptide–polymer interactions: positional effects at fixed composition**
 
-This index follows manuscript v5.12 and SI v5.13. Table S15c identifies the representation, fit, evaluation set and score scale for each analysis. The [numbered figure directories](../figures/README.md) retain an earlier layout. Paths below refer to the `Supporting/` directory in the companion data package unless linked to code.
+This index links manuscript v5.13 and SI v5.14 to the [supporting dataset on Zenodo (v5.13)](https://doi.org/10.5281/zenodo.25846329). Table S15c identifies the representation, fit, evaluation set and score scale for each analysis. The [numbered figure directories](../figures/README.md) retain an earlier layout. Paths below refer to the `Supporting/` directory in the companion data package unless linked to code.
 
 | Location | Data and code | Scope |
 |---|---|---|
